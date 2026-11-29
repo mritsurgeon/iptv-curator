@@ -10,9 +10,9 @@
   "daily_report_path": "daily_report.md",
   "verification": {
     "http_timeout_sec": 7.0,
-    "ffprobe_timeout_sec": 8.0,
+    "ffprobe_timeout_sec": 12.0,
     "ffmpeg_decode_sec": 2,
-    "ffmpeg_timeout_sec": 10.0,
+    "ffmpeg_timeout_sec": 14.0,
     "max_workers": 25,
     "verify_time_budget_sec": 600.0,
     "health_time_budget_sec": 300.0,

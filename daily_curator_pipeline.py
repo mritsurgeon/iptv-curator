@@ -1063,12 +1063,14 @@ class CuratorPipeline:
         epg_index = epg_res["channels_index"]
 
         # 2. Discover candidates from local playlists + configured providers
-        # Build targeted GitHub Code Search queries for the chosen channels
+        # Build targeted GitHub Code Search & Google Dork queries for the chosen channels
         targeted_gh_queries = []
+        targeted_dork_queries = []
         for entry in entries:
             primary_alias = entry.get("aliases", [entry["name"]])[0]
             if len(primary_alias) >= 3:
                 targeted_gh_queries.append(f'"{primary_alias}"')
+                targeted_dork_queries.append(f'"{primary_alias}" ("m3u8" OR "m3u")')
 
         seeded = self.seed_local_playlists()
         candidates, _, disc_stats = self.discovery_mgr.run_discovery(
@@ -1078,6 +1080,7 @@ class CuratorPipeline:
             incremental=False,
             mode=mode,
             extra_github_queries=targeted_gh_queries[:12],
+            extra_dork_queries=targeted_dork_queries[:17],
         )
         all_candidates = seeded + candidates
 

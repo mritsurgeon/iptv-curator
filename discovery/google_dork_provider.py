@@ -62,6 +62,8 @@ def generate_dynamic_dork_queries(
 
     # 1. Integrate configured queries (single source of truth: config/discovery_queries.json)
     qcfg = queries_config or {}
+    for q in qcfg.get("chosen_channel_dorks", []):
+        _add(q, origin="chosen_channel_dork")
     for q in qcfg.get("general_channel_discovery", []):
         _add(q, origin="config_general")
     for q in qcfg.get("epg_discovery", []):

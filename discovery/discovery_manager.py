@@ -150,6 +150,7 @@ class DiscoveryManager:
         incremental: bool = True,
         mode: str = "incremental",
         extra_github_queries: Optional[List[str]] = None,
+        extra_dork_queries: Optional[List[str]] = None,
     ) -> Tuple[List[CandidateChannel], List[CandidateEPG], Dict[str, Any]]:
         """
         Execute enabled providers steered by EPG-inverted targets & UCB1 Bandit allocation.
@@ -177,6 +178,8 @@ class DiscoveryManager:
                     seen_q.add(q)
                     dedup_q.append(q)
             queries_override.setdefault("platforms", {}).setdefault("github", {})["queries"] = dedup_q
+        if extra_dork_queries:
+            queries_override["chosen_channel_dorks"] = list(extra_dork_queries)
 
         providers: List[BaseDiscoveryProvider] = []
         for src in self.registry.get("sources", []):
