@@ -105,7 +105,7 @@ jobs:
           git add "$OUTPUT_FILE" live_now.m3u upcoming_events.m3u master_sports.m3u multi_sport.m3u english_sports.m3u rugby.m3u football.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 sports_epg.xml channel_catalogue.json channel_health_report.json daily_report.md || true
           if ! git diff --cached --quiet; then
             git commit -m "Chosen channels update: $OUTPUT_FILE [skip ci]"
-            git pull --rebase -X theirs origin main
+            git pull --rebase --autostash -X theirs origin main
             git push origin HEAD:main
           else
             echo "No changes to commit"

@@ -904,24 +904,34 @@ class CuratorPipeline:
         epg_res = self.epg_fetcher.fetch_and_store(epg_sources, self.discovery_mgr.sports_catalogue)
         epg_index = epg_res["channels_index"]
 
-        # Find EPG channels airing any of the requested events (require sports context or >=2 token hits)
+        # Find EPG channels airing any of the requested events (strictly sports-contextualized)
         sport_hint_low = (sport_hint or "").lower()
+        atomic_tokens = {tok for tok in terms if " " not in tok and len(tok) >= 4}
+        epg_noise_re = re.compile(
+            r"\b(news|24|junior|kids|cartoon|disney|nick|movies?|cinema|flix|peach|shopping|gospel|islam|weather|bloomberg|cnbc)\b",
+            re.IGNORECASE,
+        )
         matched_epg_tvg_ids = set()
         matched_channel_names = set()
         for t in terms:
             if len(t) < 4:
                 continue
             for p in self.db.search_programmes_fts(f'"{t}"', limit=50):
+                cid = p["channel_tvg_id"]
+                disp_names = epg_index.get(cid, {}).get("display_names", [])
+                disp_blob = " ".join(disp_names)
+                if NON_SPORTS_EXCLUSION_RE.search(disp_blob) or epg_noise_re.search(disp_blob):
+                    continue
                 blob = f"{p.get('title', '')} {p.get('description', '')} {p.get('category', '')}".lower()
-                hit_count = sum(1 for ev_tok in terms if len(ev_tok) >= 4 and ev_tok in blob)
+                hit_count = sum(1 for tok in atomic_tokens if tok in blob)
                 has_sport_ctx = bool(sport_hint_low and sport_hint_low in blob) or ("sport" in blob)
-                if hit_count >= 2 or (hit_count >= 1 and has_sport_ctx):
-                    cid = p["channel_tvg_id"]
-                    epg_ch = self.db.get_epg_channel(cid)
-                    if epg_ch and float(epg_ch.get("sports_duty_cycle") or 0.0) <= 0.0 and not has_sport_ctx:
-                        continue
+                epg_ch = self.db.get_epg_channel(cid)
+                duty_cycle = float(epg_ch.get("sports_duty_cycle") or 0.0) if epg_ch else 0.0
+                if not has_sport_ctx and duty_cycle < 0.05:
+                    continue
+                if hit_count >= 2 or (hit_count >= 1 and bool(sport_hint_low and sport_hint_low in blob)):
                     matched_epg_tvg_ids.add(cid)
-                    for dn in epg_index.get(cid, {}).get("display_names", []):
+                    for dn in disp_names:
                         matched_channel_names.add(dn.lower())
 
         # 2. Fast discovery across public datasets & GitHub
@@ -933,22 +943,27 @@ class CuratorPipeline:
             mode="incremental",
         )
 
-        # Prioritize exact EPG-matched broadcasters & rugby/international channels first
+        # Prioritize known rugby / international matchday broadcasters & confirmed EPG channels
         priority_broadcasters = (
-            "rugby", "supersport", "itv1", "itv4", "stv", "utv", "virgin media",
-            "tnt sports", "rugbypass", "nations", "s4c", "tf1", "france 2",
-            "canal+", "sky italia", "wowow", "stan sport", "premier sports", "espn",
+            "supersport", "rugby", "premier sports", "tnt sports", "stan sport",
+            "sky sport", "sky italia", "itv1", "itvx", "itv4", "stv", "utv",
+            "s4c", "virgin media", "tf1", "france 2", "9gem", "channel 9",
+            "rugbypass", "rptv", "wowow", "espn", "canal+", "nations",
         )
         target_keywords = terms | matched_channel_names | set(priority_broadcasters)
         targeted = [
             c for c in candidates
-            if (c.tvg_id and c.tvg_id in matched_epg_tvg_ids)
-            or any(k in f"{c.name} {c.group_title} {c.tvg_id}".lower() for k in target_keywords if len(k) >= 4)
+            if not NON_SPORTS_EXCLUSION_RE.search(f"{c.name} {c.group_title}")
+            and not epg_noise_re.search(c.name)
+            and (
+                (c.tvg_id and c.tvg_id in matched_epg_tvg_ids)
+                or any(k in f"{c.name} {c.group_title} {c.tvg_id}".lower() for k in target_keywords if len(k) >= 3)
+            )
         ]
         targeted.sort(
             key=lambda c: (
-                0 if (c.tvg_id and c.tvg_id in matched_epg_tvg_ids) else 1,
                 0 if any(pb in c.name.lower() for pb in priority_broadcasters) else 1,
+                0 if (c.tvg_id and c.tvg_id in matched_epg_tvg_ids) else 1,
             )
         )
         print(f"🎯 [Event Mode] Narrowed {len(candidates)} -> {len(targeted)} targeted candidates. Running full gatekeeper...", flush=True)

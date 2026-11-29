@@ -92,7 +92,7 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "Auto-orchestrate Sports IPTV 2.0 playlists, EPG & dorks [skip ci]"
-            git pull --rebase -X theirs origin main
+            git pull --rebase --autostash -X theirs origin main
             git push origin HEAD:main
           else
             echo "No meaningful changes to commit"

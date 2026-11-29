@@ -64,10 +64,10 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add event_matchday.m3u live_now.m3u upcoming_events.m3u master_sports.m3u rugby.m3u football.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 sports_epg.xml channel_catalogue.json || true
+          git add event_matchday.m3u live_now.m3u upcoming_events.m3u master_sports.m3u english_sports.m3u multi_sport.m3u rugby.m3u football.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 verified_football.m3u8 verified_rugby.m3u8 verified_cricket.m3u8 verified_combat.m3u8 verified_motorsport.m3u8 sports_epg.xml channel_catalogue.json channel_health_report.json source_registry.json sports_calendar.json daily_report.md || true
           if ! git diff --cached --quiet; then
             git commit -m "Matchday fast update: ${{ github.event.inputs.events }} [skip ci]"
-            git pull --rebase -X theirs origin main
+            git pull --rebase --autostash -X theirs origin main
             git push origin HEAD:main
           else
             echo "No changes to commit"
