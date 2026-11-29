@@ -817,6 +817,7 @@ class CuratorPipeline:
                     ("sports.m3u", "master_sports.m3u"),
                     ("english_sports.m3u", "english_sports.m3u"),
                     ("live_now.m3u", "live_now.m3u"),
+                    ("chosen_channels.m3u", "chosen_channels.m3u"),
                     ("sports_epg.xml", "sports_epg.xml"),
                     ("channel_catalogue.json", "channel_catalogue.json"),
                 ]
@@ -1403,6 +1404,7 @@ def main():
             mode=args.chosen_mode,
             fallback_sport=args.fallback_sport,
         )
+        pipeline.sync_cloud_and_firetv(get_github_token())
         print(json.dumps(summary, indent=2))
         return
 
