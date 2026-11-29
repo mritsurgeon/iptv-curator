@@ -945,12 +945,13 @@ class CuratorPipeline:
         )
 
         # Prioritize known rugby / international matchday broadcasters & confirmed EPG channels
-        priority_broadcasters = (
-            "supersport", "rugby", "premier sports", "tnt sports", "stan sport",
-            "sky sport", "sky italia", "itv1", "itvx", "itv4", "stv", "utv",
-            "s4c", "virgin media", "tf1", "france 2", "9gem", "channel 9",
-            "rugbypass", "rptv", "wowow", "espn", "canal+", "nations",
+        tier0_broadcasters = (
+            "supersport", "rugby", "rugbypass", "rptv", "stan sport", "premier sports",
+            "tnt sports", "sky sport", "sky italia", "itv1", "itvx", "itv4", "stv", "utv",
+            "s4c", "virgin media", "tf1", "wowow", "nations",
         )
+        tier1_broadcasters = ("espn", "canal+", "france 2", "9gem", "channel 9")
+        priority_broadcasters = tier0_broadcasters + tier1_broadcasters
         target_keywords = terms | matched_channel_names | set(priority_broadcasters)
         targeted = [
             c for c in candidates
@@ -961,12 +962,36 @@ class CuratorPipeline:
                 or any(k in f"{c.name} {c.group_title} {c.tvg_id}".lower() for k in target_keywords if len(k) >= 3)
             )
         ]
+
+        def _broadcaster_bucket(c: CandidateChannel) -> str:
+            low = c.name.lower()
+            for pb in priority_broadcasters:
+                if pb in low:
+                    return pb
+            return "other"
+
         targeted.sort(
             key=lambda c: (
-                0 if any(pb in c.name.lower() for pb in priority_broadcasters) else 1,
                 0 if (c.tvg_id and c.tvg_id in matched_epg_tvg_ids) else 1,
+                0 if any(pb in c.name.lower() for pb in tier0_broadcasters) else (
+                    1 if any(pb in c.name.lower() for pb in tier1_broadcasters) else 2
+                ),
             )
         )
+        # Prevent high-volume multi-sport feeds (e.g. ESPN LatAm, Canal+ SK) from starving other broadcasters
+        balanced_targeted: List[CandidateChannel] = []
+        overflow: List[CandidateChannel] = []
+        bucket_counts: Dict[str, int] = {}
+        for c in targeted:
+            b = _broadcaster_bucket(c)
+            cap = 25 if b in tier0_broadcasters else 12
+            if bucket_counts.get(b, 0) < cap:
+                balanced_targeted.append(c)
+                bucket_counts[b] = bucket_counts.get(b, 0) + 1
+            else:
+                overflow.append(c)
+        balanced_targeted.extend(overflow)
+        targeted = balanced_targeted
         print(f"🎯 [Event Mode] Narrowed {len(candidates)} -> {len(targeted)} targeted candidates. Running full gatekeeper...", flush=True)
 
         # 3. Full mandatory stream-opening gatekeeper on top 250 targeted candidates
@@ -983,10 +1008,18 @@ class CuratorPipeline:
         target_sport_low = (sport_hint or "rugby").lower()
 
         def _is_event_or_sport(ch: Dict[str, Any]) -> bool:
-            return (
-                ch.get("epg", {}).get("tvg_id") in matched_epg_tvg_ids
-                or any(s.get("sport", "").lower() == target_sport_low for s in ch.get("sports", []))
-            )
+            if ch.get("epg", {}).get("tvg_id") in matched_epg_tvg_ids:
+                return True
+            if any(s.get("sport", "").lower() == target_sport_low for s in ch.get("sports", [])):
+                return True
+            if target_sport_low == "rugby":
+                ch_low = f"{ch.get('name', '')} {ch.get('broadcaster', '')}".lower()
+                if any(
+                    re.search(rf"(?<![a-z0-9]){re.escape(pb)}(?![a-z0-9])", ch_low)
+                    for pb in priority_broadcasters
+                ):
+                    return True
+            return False
 
         english_event_channels = [
             ch for ch in primary
