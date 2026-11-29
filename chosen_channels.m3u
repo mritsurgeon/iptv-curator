@@ -1,36 +1,33 @@
 #EXTM3U url-tvg="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml" x-tvg-url="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 #PLAYLIST:Chosen Sports Channels
 
-#EXTINF:-1 tvg-id="RUGBY.za" tvg-name="SuperSport Rugby" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/south-africa/supersport-rugby-za.png" group-title="Chosen - SuperSport Rugby (DStv Ch. 211)",SuperSport Rugby
-http://alternator.pro:80/live/Rozder276/Rozder27678/75452.ts
-
 #EXTINF:-1 tvg-id="Channel9.il" tvg-name="Channel 9" group-title="Chosen - Nine",Channel 9
 https://contact.gostreaming.tv/Con-11/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN (United States) HD (720p)" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English" group-title="Chosen - ESPN",ESPN (United States) HD (720p)
+#EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS MAIN EVENT HD)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4002.png" tvg-language="English" group-title="Chosen - Sky / Sky Sport Now",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS MAIN EVENT HD)
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=394553&extension=ts&play_token=CaSzHJN8u7
+
+#EXTINF:-1 tvg-id="SkySpMainEvHD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4002.png" tvg-language="English" group-title="Chosen - Sky / Sky Sport Now",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS MAIN EVENTS HEVC HD)
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312033&extension=ts&play_token=jl2EeUqYOW
+
+#EXTINF:-1 tvg-id="SkySp.F1.uk" tvg-name="SKY Sports F1 HD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1306.png" tvg-language="English" group-title="Chosen - Sky / Sky Sport Now",SKY Sports F1 HD
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Chosen - Sky / Sky Sport Now",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD)
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 HD (IRELAND))" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Chosen - Premier Sports",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 HD (IRELAND))
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312720&extension=ts&play_token=S4MtLhzga2
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Chosen - Premier Sports",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 FHD (UK))" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Chosen - Premier Sports",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 FHD (UK))
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312730&extension=ts&play_token=6O0l3sdc1S
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="29/11 03:00 AM | Real Madrid - Deportivo Alavés (USA┃ ESPN HD)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Chosen - ESPN",29/11 03:00 AM | Real Madrid - Deportivo Alavés (USA┃ ESPN HD)
+http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858554&extension=ts&play_token=EDeBF3AWLY
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" group-title="Chosen - ESPN",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (United States) HD (720p)" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English" group-title="Chosen - ESPN",ESPN 2 (United States) HD (720p)
-http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 1" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English" group-title="Chosen - ESPN",ESPN 1
-http://alternator.pro:80/live/Rozder276/Rozder27678/25466.ts
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 Latin America Colombia (1080p)" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Chosen - ESPN",ESPN 2 Latin America Colombia (1080p)
-http://38.211.118.56:50002/play/a0fa/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" group-title="Chosen - ESPN",ESPN 2
-http://alternator.pro:80/live/Rozder276/Rozder27678/25465.ts
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" group-title="Chosen - ESPN",ESPN 3
-http://alternator.pro:80/live/Rozder276/Rozder27678/25464.ts
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Brazil" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" group-title="Chosen - ESPN",ESPN Brazil
-http://181.78.197.59:8000/play/a07z/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Premium HD (1080p)" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" group-title="Chosen - ESPN",ESPN Premium HD (1080p)
-http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN4 Brazil" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" group-title="Chosen - ESPN",ESPN4 Brazil
-http://181.78.197.59:8000/play/a07n/index.m3u8
 
