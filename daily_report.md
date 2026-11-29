@@ -1,46 +1,28 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-11-29T18:38:33.844586+00:00`
+Generated (UTC): `2026-11-29T18:43:47.131203+00:00`
 
 ## Summary
 - **Total sources scanned**: 13
-- **New candidate streams discovered**: 25000
-- **Channels successfully verified (working)**: 10 (delta vs previous: -12)
-- **Channels failing playback (inactive)**: 43
-- **Channels requiring authentication**: 123
-- **English / English + Other channels**: 8
-- **Channels with matched EPG**: 8
+- **New candidate streams discovered**: 20000
+- **Channels successfully verified (working)**: 3 (delta vs previous: -13)
+- **Channels failing playback (inactive)**: 165
+- **Channels requiring authentication**: 4
+- **English / English + Other channels**: 1
+- **Channels with matched EPG**: 1
 - **Stale EPG sources**: 0
 - **Deactivated in health check**: 0
 - **Restored in health check**: 0
 
 ## Channels by Sport
-- Football: 7
-- Motorsport: 5
-- Rugby: 4
-- Cricket: 2
-- Combat Sports: 2
-- Tennis: 2
+- Combat Sports: 1
+- Football: 1
 
 ## Channels by Language
-- Unknown: 168
-- English: 8
+- Unknown: 171
+- English: 1
 
 ## Top Competitions
-- Rugby Championship: 4
-- United Rugby Championship: 3
-- Investec Champions Cup: 3
-- EPCR Challenge Cup: 3
-- Top 14: 3
-- Copa América: 3
-- CONCACAF Gold Cup: 3
-- La Liga: 3
-- Serie A: 3
-- NASCAR Cup Series: 3
-- English Premier League: 3
-- Big Bash League: 2
-- WBA: 2
-- WBC: 2
-- IBF: 2
+- GLORY Kickboxing: 1
 
 ## Most Reliable Sources
 - **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
@@ -51,41 +33,35 @@ Generated (UTC): `2026-11-29T18:38:33.844586+00:00`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
 - **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `532`
 - **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19410`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `15857`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `7069`
 - **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2184`
 
 ## Borderline Candidates Requiring Review (2)
-- Channel 9 (score: 0.0, lang: Unknown)
-- ESPN (score: 0.0, lang: Unknown)
+- MUTV (score: 0.0, lang: Unknown)
+- Rugby Pass TV (score: 0.0, lang: Unknown)
 
 ## Proposed New Competitions (Pending Review)
-- Premier League (seen 3x)
-- Greatest  Football Premier Sports Cup (seen 3x)
-- Liga Football United Rugby Championship (seen 3x)
-- Weekend Live English Premier League (seen 2x)
-- Aston Villa English Premier League (seen 2x)
-- Spurs English Premier League (seen 2x)
-- The Premier League (seen 2x)
-- Big Interview English Premier League (seen 1x)
-- Football Best Premier League (seen 1x)
-- Peter Schmeichel English Premier League (seen 1x)
+- Day Review English Premier League (seen 1x)
+- Football UEFA Champions League (seen 1x)
+- Football UEFA Youth League (seen 1x)
+- Premier League English Premier League (seen 1x)
+- Football  Football UEFA Champions League (seen 1x)
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `local_seed`: 9 working / 9 unique (verify: 100.0%, dup: 11%, rej: 0%)
-- `iptv_org_api_channels`: 2 working / 19410 unique (verify: 20.0%, dup: 3%, rej: 0%)
-- `iptv_org_sports`: 1 working / 532 unique (verify: 33.3%, dup: 0%, rej: 0%)
-- `github_code_search`: 0 working / 15492 unique (verify: 0.0%, dup: 0%, rej: 2%)
+- `iptv_org_api_channels`: 5 working / 19410 unique (verify: 21.7%, dup: 6%, rej: 0%)
+- `iptv_org_sports`: 1 working / 532 unique (verify: 25.0%, dup: 4%, rej: 1%)
+- `github_code_search`: 0 working / 5325 unique (verify: 0.0%, dup: 23%, rej: 4%)
 - `free_tv_iptv`: 0 working / 2165 unique (verify: 0.0%, dup: 45%, rej: 0%)
 
 ### Top Contributing Repositories
-- `BuddyChewChew/My-Streams`: 0 working / 100 channels (verify: 0.0%)
-- `gambler65/kongresi1908`: 0 working / 29 channels (verify: 0.0%)
-- `woshishiq1/hipy-drpy2`: 0 working / 22 channels (verify: 0.0%)
-- `MarkMCFC/NewDadProxy`: 0 working / 20 channels (verify: 0.0%)
-- `arquerido/mych`: 0 working / 19 channels (verify: 0.0%)
+- `kereydoncic/SSSS`: 0 working / 65 channels (verify: 0.0%)
+- `mdarafat1570/M3u-Channel-Test-Cli`: 0 working / 37 channels (verify: 0.0%)
+- `dhasap/dhanytv`: 0 working / 21 channels (verify: 0.0%)
+- `KaneenApp/NeuroSources`: 0 working / 16 channels (verify: 0.0%)
+- `amudy17/iptv-list`: 0 working / 13 channels (verify: 0.0%)
 
-- **Channels with multiple independent origins**: 51
+- **Channels with multiple independent origins**: 20
 - **Channels with unknown stream provenance**: 0
 - **Stopped / disabled sources**: 4
 
