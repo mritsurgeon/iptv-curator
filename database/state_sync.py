@@ -152,14 +152,18 @@ def pull_state_branch(db_path: str = "data/iptv_curator.db", branch: str = "stat
             text=True,
         )
         if res.returncode != 0:
-            # Fetch directly from origin
-            subprocess.run(["git", "fetch", "--depth=2", "origin", branch], capture_output=True)
+            # Fetch directly from origin into local ref so clone --branch succeeds
+            subprocess.run(
+                ["git", "fetch", "--depth=2", "origin", f"+refs/heads/{branch}:refs/heads/{branch}"],
+                capture_output=True,
+            )
             res = subprocess.run(
                 ["git", "clone", "--depth", "2", "--branch", branch, "--single-branch", ".", tmp],
                 capture_output=True,
                 text=True,
             )
             if res.returncode != 0:
+                print(f"⚠️ Failed to restore state branch '{branch}': {res.stderr.strip()}")
                 return False
 
         gz_p = os.path.join(tmp, "iptv_curator.db.gz")
