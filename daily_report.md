@@ -1,12 +1,12 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-11-29T18:43:47.131203+00:00`
+Generated (UTC): `2026-11-29T18:55:18.841236+00:00`
 
 ## Summary
 - **Total sources scanned**: 13
-- **New candidate streams discovered**: 20000
-- **Channels successfully verified (working)**: 3 (delta vs previous: -13)
-- **Channels failing playback (inactive)**: 165
-- **Channels requiring authentication**: 4
+- **New candidate streams discovered**: 25000
+- **Channels successfully verified (working)**: 4 (delta vs previous: +1)
+- **Channels failing playback (inactive)**: 189
+- **Channels requiring authentication**: 140
 - **English / English + Other channels**: 1
 - **Channels with matched EPG**: 1
 - **Stale EPG sources**: 0
@@ -18,7 +18,7 @@ Generated (UTC): `2026-11-29T18:43:47.131203+00:00`
 - Football: 1
 
 ## Channels by Language
-- Unknown: 171
+- Unknown: 332
 - English: 1
 
 ## Top Competitions
@@ -33,7 +33,7 @@ Generated (UTC): `2026-11-29T18:43:47.131203+00:00`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
 - **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `532`
 - **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19410`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `7069`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `15857`
 - **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2184`
 
 ## Borderline Candidates Requiring Review (2)
@@ -49,20 +49,21 @@ Generated (UTC): `2026-11-29T18:43:47.131203+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `iptv_org_api_channels`: 5 working / 19410 unique (verify: 21.7%, dup: 6%, rej: 0%)
+- `iptv_org_api_channels`: 6 working / 19410 unique (verify: 25.0%, dup: 6%, rej: 0%)
 - `iptv_org_sports`: 1 working / 532 unique (verify: 25.0%, dup: 4%, rej: 1%)
-- `github_code_search`: 0 working / 5325 unique (verify: 0.0%, dup: 23%, rej: 4%)
+- `github_code_search`: 0 working / 20793 unique (verify: 0.0%, dup: 8%, rej: 2%)
 - `free_tv_iptv`: 0 working / 2165 unique (verify: 0.0%, dup: 45%, rej: 0%)
+- `official_broadcasters_catalogue`: 0 working / 327 unique (verify: 0.0%, dup: 0%, rej: 0%)
 
 ### Top Contributing Repositories
+- `BuddyChewChew/My-Streams`: 0 working / 96 channels (verify: 0.0%)
 - `kereydoncic/SSSS`: 0 working / 65 channels (verify: 0.0%)
+- `gambler65/kongresi1908`: 0 working / 55 channels (verify: 0.0%)
 - `mdarafat1570/M3u-Channel-Test-Cli`: 0 working / 37 channels (verify: 0.0%)
-- `dhasap/dhanytv`: 0 working / 21 channels (verify: 0.0%)
-- `KaneenApp/NeuroSources`: 0 working / 16 channels (verify: 0.0%)
-- `amudy17/iptv-list`: 0 working / 13 channels (verify: 0.0%)
+- `dhasap/dhanytv`: 0 working / 20 channels (verify: 0.0%)
 
-- **Channels with multiple independent origins**: 20
-- **Channels with unknown stream provenance**: 0
+- **Channels with multiple independent origins**: 60
+- **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
 ### Contributing EPG Sources
