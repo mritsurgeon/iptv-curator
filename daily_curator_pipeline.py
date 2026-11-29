@@ -248,6 +248,13 @@ class CuratorPipeline:
         local_files = [
             os.path.join(self.base_dir, "verified_premier_sports.m3u8"),
             os.path.join(self.base_dir, "master_sports.m3u"),
+            os.path.join(self.base_dir, "chosen_channels.m3u"),
+            os.path.join(self.base_dir, "event_matchday.m3u"),
+            os.path.join(self.base_dir, "rugby.m3u"),
+            os.path.join(self.base_dir, "football.m3u"),
+            os.path.join(self.base_dir, "cricket.m3u"),
+            os.path.join(self.base_dir, "tennis.m3u"),
+            os.path.join(self.base_dir, "combat_sports.m3u"),
         ] + glob.glob(os.path.join(self.base_dir, "verified_*.m3u8"))
 
         seeded: List[CandidateChannel] = []
