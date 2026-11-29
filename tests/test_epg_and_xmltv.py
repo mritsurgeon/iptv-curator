@@ -105,6 +105,21 @@ class TestEPGAndXMLTV(unittest.TestCase):
             self.assertIn("Rugby", ev_map)
             self.assertIn("United Rugby Championship", ev_map["Rugby"])
 
+    def test_word_boundary_broadcaster_matching_prevents_false_positives(self):
+        matcher = EPGMatcher(
+            {
+                "STV.HD.uk": {"display_names": ["STV HD"], "icon": "", "epg_source": "UK1", "is_stale": False},
+                "UTV.uk": {"display_names": ["UTV"], "icon": "", "epg_source": "UK1", "is_stale": False},
+            },
+            broadcaster_catalogue_path="config/broadcaster_catalogue.json",
+        )
+        # Substring collisions must NOT match STV or UTV
+        self.assertEqual(matcher.match("LSTV HD | TH Lạng Sơn")["status"], "unmatched")
+        self.assertEqual(matcher.match("MUTV HD")["status"], "unmatched")
+        # Genuine word-bounded channel names MUST still match
+        self.assertEqual(matcher.match("STV HD")["tvg_id"], "STV.HD.uk")
+        self.assertEqual(matcher.match("UK: UTV HD")["tvg_id"], "UTV.uk")
+
 
 if __name__ == "__main__":
     unittest.main()

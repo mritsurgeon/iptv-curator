@@ -67,7 +67,8 @@ jobs:
           git add event_matchday.m3u live_now.m3u upcoming_events.m3u master_sports.m3u rugby.m3u football.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 sports_epg.xml channel_catalogue.json || true
           if ! git diff --cached --quiet; then
             git commit -m "Matchday fast update: ${{ github.event.inputs.events }} [skip ci]"
-            git push
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
           else
             echo "No changes to commit"
           fi

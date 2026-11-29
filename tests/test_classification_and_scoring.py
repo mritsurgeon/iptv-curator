@@ -1,5 +1,7 @@
 """Tests for language detection, multi-sport classification, competition mapping & scoring."""
 
+import os
+import tempfile
 import unittest
 
 from catalogue.channel_catalogue import select_primary_channels
@@ -7,6 +9,9 @@ from classification.channel_scorer import ChannelScorer
 from classification.competition_mapper import CompetitionMapper
 from classification.language_detector import LanguageDetector
 from classification.sports_classifier import SportsClassifier
+from database.database import DatabaseManager
+from playlist.master_builder import build_master_playlist
+from playlist.sport_builder import build_sport_playlists
 
 
 class TestClassificationAndScoring(unittest.TestCase):
@@ -140,6 +145,112 @@ class TestClassificationAndScoring(unittest.TestCase):
         self.assertIn("cr_too_low", review_ids)
         promoted = next(r for r in primary if r["channel_id"] == "cr_borderline")
         self.assertTrue(promoted["verification"].get("scarcity_promoted"))
+
+    def test_multi_sport_grouping_and_no_epg_bleed_into_non_sports(self):
+        # Non-sports channels must NOT be misclassified via EPG description keywords
+        for ch_name in ("Bloomberg", "FX Movie Channel", "Comet", "The Nest"):
+            res = self.sports.classify(
+                ch_name,
+                epg_programmes=[
+                    {"title": "Evening Show", "description": "Formula 1 race fight UFC wrestling", "competition": ""}
+                ],
+            )
+            self.assertFalse(res["is_sports"], f"{ch_name} should not be classified as sports")
+
+        # Generic sports fallback must map to Multi-Sport, never hardcoded Football
+        gen = self.sports.classify("Global Sports Network HD")
+        self.assertTrue(gen["is_sports"])
+        self.assertEqual(gen["sports"][0]["sport"], "Multi-Sport")
+        self.assertEqual(gen["channel_category"], "multi_sport")
+
+        # Working channel with Unknown language & no EPG passes relaxed primary threshold (>= 45)
+        relaxed = self.scorer.score(
+            sports_relevance=0.7,
+            primary_language="Unknown",
+            playback_ok=True,
+            success_count=1,
+            failure_count=0,
+            latency_ms=400.0,
+            epg_matched=False,
+            source_reliability=0.75,
+        )
+        self.assertGreaterEqual(relaxed["total"], 45.0)
+        self.assertTrue(relaxed["include_in_primary"])
+
+        # Master playlist groups multi-sport networks as "Multi-Sport" and FTA as "FTA / Occasional Sports"
+        channels = [
+            {
+                "channel_id": "espn_1",
+                "name": "ESPN",
+                "sports": [
+                    {"sport": "Combat Sports", "competitions": ["UFC"], "confidence": 0.9},
+                    {"sport": "Football", "competitions": ["UEFA Champions League"], "confidence": 0.9},
+                ],
+                "stream": {"url": "https://cdn.test/espn.m3u8"},
+                "epg": {},
+                "language": {"primary": "English"},
+                "verification": {"channel_role": "dedicated_sports"},
+            },
+            {
+                "channel_id": "sky_f1",
+                "name": "Sky Sports F1",
+                "sports": [{"sport": "Motorsport", "competitions": ["Formula 1"], "confidence": 0.95}],
+                "stream": {"url": "https://cdn.test/f1.m3u8"},
+                "epg": {},
+                "language": {"primary": "English"},
+                "verification": {"channel_role": "dedicated_sports"},
+            },
+            {
+                "channel_id": "itv1",
+                "name": "ITV1",
+                "sports": [{"sport": "Rugby", "competitions": ["Nations Championship"], "confidence": 0.8}],
+                "stream": {"url": "https://cdn.test/itv1.m3u8"},
+                "epg": {},
+                "language": {"primary": "English"},
+                "verification": {"channel_role": "occasional_sports_fta"},
+            },
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            build_master_playlist(channels, base_dir=tmp)
+            sport_counts = build_sport_playlists(channels, base_dir=tmp)
+
+            with open(os.path.join(tmp, "master_sports.m3u"), "r", encoding="utf-8") as f:
+                master_txt = f.read()
+            self.assertIn('group-title="Multi-Sport",ESPN', master_txt)
+            self.assertIn('group-title="Motorsport - Open Wheel & Endurance",Sky Sports F1', master_txt)
+            self.assertIn('group-title="FTA / Occasional Sports",ITV1', master_txt)
+
+            # ESPN appears in multi_sport.m3u AND both combat_sports.m3u & football.m3u
+            self.assertEqual(sport_counts["multi_sport.m3u"], 1)
+            self.assertEqual(sport_counts["combat_sports.m3u"], 1)
+            self.assertEqual(sport_counts["football.m3u"], 1)
+
+    def test_provider_balanced_candidate_queue(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = DatabaseManager(os.path.join(tmp, "queue.db"))
+            items = []
+            for i in range(5):
+                items.append({
+                    "url": f"https://gh.test/{i}.m3u8",
+                    "name": f"GH Sports {i}",
+                    "provider_id": "github_code_search",
+                    "triage_status": "high_relevance",
+                    "priority_score": 0.95,
+                })
+            for i in range(2):
+                items.append({
+                    "url": f"https://iptvorg.test/{i}.m3u8",
+                    "name": f"IPTV Org Sports {i}",
+                    "provider_id": "iptv_org_sports",
+                    "triage_status": "high_relevance",
+                    "priority_score": 0.80,
+                })
+            db.enqueue_candidates(items)
+            pulled = db.fetch_queued_candidates("high_relevance", limit=4)
+            providers = [p["provider_id"] for p in pulled]
+            # Round-robin ensures iptv_org_sports gets slots alongside github_code_search
+            self.assertEqual(providers.count("iptv_org_sports"), 2)
+            self.assertEqual(providers.count("github_code_search"), 2)
 
 
 if __name__ == "__main__":

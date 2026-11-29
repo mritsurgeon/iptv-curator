@@ -17,6 +17,7 @@ from datetime import datetime, timezone
 import glob
 import json
 import os
+import re
 import subprocess
 import time
 import urllib.request
@@ -74,6 +75,121 @@ def test_stream_health(ch: Dict[str, str]) -> Optional[VerificationResultRecord]
     """Backward-compatible wrapper around the unified stream-opening gatekeeper."""
     res = validate_stream_opening(ch["url"])
     return res if (res.is_accessible and not res.requires_auth and res.playback_ok) else None
+
+
+def _derive_channel_aliases(raw_name: str) -> List[str]:
+    """Derive clean search/match aliases from a user-supplied channel label."""
+    aliases: List[str] = []
+    seen = set()
+
+    def _add(val: str) -> None:
+        cleaned = re.sub(r"\s+", " ", val.strip()).lower()
+        if cleaned and len(cleaned) >= 2 and cleaned not in seen:
+            seen.add(cleaned)
+            aliases.append(cleaned)
+
+    # Split slash-separated variants like "ITV1 / ITVX" or "TF1 / TF1+"
+    parts = [p.strip() for p in re.split(r"\s*/\s*", raw_name) if p.strip()]
+    for part in parts:
+        # Extract parenthetical hints like "(DStv Ch. 201)" -> "dstv 201", "dstv ch 201"
+        parens = re.findall(r"\(([^)]+)\)", part)
+        base = re.sub(r"\s*\([^)]*\)", "", part).strip()
+        if base:
+            _add(base)
+        for p_txt in parens:
+            p_norm = re.sub(r"[^a-zA-Z0-9\s]", " ", p_txt)
+            _add(p_norm)
+            nums = re.findall(r"\b(\d{2,4})\b", p_txt)
+            if "dstv" in p_txt.lower():
+                for n in nums:
+                    _add(f"dstv {n}")
+    return aliases
+
+
+def load_chosen_channel_entries(
+    channels_csv: str = "",
+    channels_file: str = "",
+    base_dir: str = BASE_DIR,
+) -> List[Dict[str, Any]]:
+    """
+    Build structured chosen channel entries from a comma/newline-separated string
+    and/or a JSON config file (default: config/chosen_channels.json).
+    """
+    default_file = os.path.join(base_dir, "config", "chosen_channels.json")
+    cfg_path = channels_file or default_file
+    cfg_entries: List[Dict[str, Any]] = []
+    if cfg_path and os.path.exists(cfg_path):
+        with open(cfg_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        cfg_entries = data.get("channels", [])
+
+    # Index known config entries by lowercase name & alias for enrichment
+    known_by_key: Dict[str, Dict[str, Any]] = {}
+    for entry in cfg_entries:
+        known_by_key[entry["name"].strip().lower()] = entry
+        for al in entry.get("aliases", []):
+            known_by_key[al.strip().lower()] = entry
+
+    if not channels_csv or not channels_csv.strip():
+        return cfg_entries
+
+    raw_items = [
+        item.strip()
+        for item in re.split(r"[,;\n]+", channels_csv)
+        if item.strip()
+    ]
+    result: List[Dict[str, Any]] = []
+    seen_names = set()
+    for raw in raw_items:
+        key = raw.lower()
+        if key in seen_names:
+            continue
+        seen_names.add(key)
+
+        matched_cfg = known_by_key.get(key)
+        derived = _derive_channel_aliases(raw)
+        if not matched_cfg:
+            for d in derived:
+                if d in known_by_key:
+                    matched_cfg = known_by_key[d]
+                    break
+
+        aliases: List[str] = []
+        seen_al = set()
+        for al in (matched_cfg.get("aliases", []) if matched_cfg else []) + derived:
+            a_low = al.strip().lower()
+            if a_low and a_low not in seen_al:
+                seen_al.add(a_low)
+                aliases.append(a_low)
+
+        result.append(
+            {
+                "name": raw,
+                "region": matched_cfg.get("region", "") if matched_cfg else "",
+                "aliases": aliases or [key],
+            }
+        )
+    return result
+
+
+def match_chosen_channel(text: str, entries: List[Dict[str, Any]]) -> Optional[Dict[str, Any]]:
+    """
+    Match candidate or channel metadata text against chosen channel entries
+    using alphanumeric boundary guards so short names (e.g. 'Nine', 'S4C', 'TF1')
+    do not produce false positives.
+    """
+    if not text:
+        return None
+    haystack = text.lower()
+    for entry in entries:
+        for alias in entry.get("aliases", []):
+            al = alias.strip().lower()
+            if not al:
+                continue
+            pattern = rf"(?<![a-z0-9]){re.escape(al)}(?![a-z0-9])"
+            if re.search(pattern, haystack):
+                return entry
+    return None
 
 
 class CuratorPipeline:
@@ -166,6 +282,7 @@ class CuratorPipeline:
         self,
         candidates: List[CandidateChannel],
         epg_channels_index: Optional[Dict[str, Any]] = None,
+        allow_non_sports: bool = False,
     ) -> Dict[str, int]:
         """
         Zero-cost 3-tier pre-gatekeeper triage:
@@ -207,7 +324,7 @@ class CuratorPipeline:
             )
 
             has_neg = bool(NON_SPORTS_EXCLUSION_RE.search(f"{meta['name']} {cand.group_title}"))
-            if has_neg and not pre_sports["is_sports"] and duty_cycle <= 0.0:
+            if not allow_non_sports and has_neg and not pre_sports["is_sports"] and duty_cycle <= 0.0:
                 self.db.add_exclusion(cand.stream_url, "pre_triage_non_sports")
                 self.db.record_endpoint_provenance(
                     endpoint_url=cand.stream_url,
@@ -249,16 +366,21 @@ class CuratorPipeline:
             event_boost = 1.0 if (epg_m["tvg_id"] and epg_m["tvg_id"] in upcoming_epg_ids) else 0.0
             epg_hit = 1.0 if epg_m["status"] == "matched" else 0.0
 
-            if pre_sports["is_sports"] or duty_cycle >= 0.05:
+            if allow_non_sports:
+                triage_status = "high_relevance"
+                s_triage = max(pre_sports["relevance_score"], duty_cycle, 0.85)
+                counts["high_relevance"] += 1
+                priority = 1.0
+            elif pre_sports["is_sports"] or duty_cycle >= 0.05:
                 triage_status = "high_relevance"
                 s_triage = max(pre_sports["relevance_score"], duty_cycle)
                 counts["high_relevance"] += 1
+                priority = round(0.35 * src_rel + 0.30 * s_triage + 0.25 * event_boost + 0.10 * epg_hit, 4)
             else:
                 triage_status = "unknown_candidate"
                 s_triage = 0.25
                 counts["unknown_candidate"] += 1
-
-            priority = round(0.35 * src_rel + 0.30 * s_triage + 0.25 * event_boost + 0.10 * epg_hit, 4)
+                priority = round(0.35 * src_rel + 0.30 * s_triage + 0.25 * event_boost + 0.10 * epg_hit, 4)
             to_queue.append(
                 {
                     "url": cand.stream_url,
@@ -283,6 +405,7 @@ class CuratorPipeline:
         candidates: List[CandidateChannel],
         epg_channels_index: Optional[Dict[str, Any]] = None,
         time_budget_sec: Optional[float] = None,
+        allow_non_sports: bool = False,
     ) -> Dict[str, Any]:
         """
         Optimised pipeline stage:
@@ -291,10 +414,14 @@ class CuratorPipeline:
           3. Run mandatory stream-opening gatekeeper within time_budget_sec; unfinished items stay queued!
         """
         budget = time_budget_sec if time_budget_sec is not None else self.verify_time_budget_sec
-        triage_stats = self.triage_and_enqueue(candidates, epg_channels_index=epg_channels_index)
+        triage_stats = self.triage_and_enqueue(
+            candidates,
+            epg_channels_index=epg_channels_index,
+            allow_non_sports=allow_non_sports,
+        )
 
-        high_q = self.db.fetch_queued_candidates("high_relevance", limit=400)
-        unk_q = self.db.fetch_queued_candidates("unknown_candidate", limit=100)
+        high_q = self.db.fetch_queued_candidates("high_relevance", limit=700)
+        unk_q = self.db.fetch_queued_candidates("unknown_candidate", limit=150)
 
         # Interleave: prioritize high_relevance while reserving 15% of budget for unknown exploration
         ordered_queue: List[Dict[str, Any]] = []
@@ -412,7 +539,7 @@ class CuratorPipeline:
                     epg_programmes=progs,
                 )
 
-                if not sports_res["is_sports"] and duty_cycle < 0.05:
+                if not allow_non_sports and not sports_res["is_sports"] and duty_cycle < 0.05:
                     stats["excluded_non_sports"] += 1
                     self.db.add_exclusion(url, "non_sports_content")
                     self.db.record_candidate_trace(
@@ -426,7 +553,11 @@ class CuratorPipeline:
                     )
                     continue
 
-                effective_sports_rel = max(sports_res["relevance_score"], min(1.0, duty_cycle * 1.2))
+                effective_sports_rel = max(
+                    sports_res["relevance_score"],
+                    min(1.0, duty_cycle * 1.2),
+                    0.6 if allow_non_sports else 0.0,
+                )
                 channel_role = "dedicated_sports" if (duty_cycle >= 0.5 or sports_res["relevance_score"] >= 0.75) else "occasional_sports_fta"
 
                 for sugg in sports_res.get("suggested_competitions", []):
@@ -741,12 +872,20 @@ class CuratorPipeline:
         import re
         from playlist.master_builder import write_m3u
 
-        stop_words = {"new", "the", "and", "live", "cup", "open", "tour", "test", "match", "sports", "sport"}
+        stop_words = {
+            "new", "the", "and", "live", "cup", "open", "tour", "test", "match",
+            "sports", "sport", "stream", "streams", "watch", "final", "finals",
+            "free", "online", "today", "channel", "channels", "media", "play",
+            "plus", "union", "south", "north", "west", "east",
+        }
         event_list = [e.strip() for e in events_csv.split(",") if e.strip()]
         terms = set()
         for ev in event_list:
-            terms.add(ev.lower())
-            for tok in re.split(r"\b(?:vs?\.?|and|&)\b|[\s:,-]+", ev.lower()):
+            ev_clean = re.sub(r"\b(?:live|stream|streams|watch|free|online|today)\b", "", ev.lower())
+            ev_clean = re.sub(r"\s+", " ", ev_clean).strip()
+            if len(ev_clean) >= 4:
+                terms.add(ev_clean)
+            for tok in re.split(r"\b(?:vs?\.?|and|&)\b|[\s:,-]+", ev_clean):
                 if len(tok) >= 4 and tok not in stop_words:
                     terms.add(tok)
         if sport_hint:
@@ -754,25 +893,33 @@ class CuratorPipeline:
 
         print(f"🎯 [Event Mode] Targeting: {event_list} (terms: {sorted(terms)})", flush=True)
 
-        # 1. Fast regional EPG sync (UK1, IE1, ZA1)
+        # 1. Fast regional EPG sync across all enabled regional feeds (UK1, IE1, ZA1, US2, AU1)
         epg_sources = [
             {"url": s["base_url"], "source_name": s["name"], "fmt": "xml.gz"}
             for s in self.db.get_all_sources()
-            if s.get("source_id") in ("epgshare01_uk1", "epgshare01_ie1", "epgshare01_za1") and s.get("enabled")
+            if s.get("source_type") == "epg_source"
+            and s.get("enabled")
+            and s["base_url"].endswith((".xml", ".gz"))
         ]
         epg_res = self.epg_fetcher.fetch_and_store(epg_sources, self.discovery_mgr.sports_catalogue)
         epg_index = epg_res["channels_index"]
 
-        # Find EPG channels airing any of the requested events
+        # Find EPG channels airing any of the requested events (require sports context or >=2 token hits)
+        sport_hint_low = (sport_hint or "").lower()
         matched_epg_tvg_ids = set()
         matched_channel_names = set()
         for t in terms:
             if len(t) < 4:
                 continue
             for p in self.db.search_programmes_fts(f'"{t}"', limit=50):
-                blob = f"{p.get('title', '')} {p.get('description', '')}".lower()
-                if any(ev_tok in blob for ev_tok in terms if len(ev_tok) >= 4):
+                blob = f"{p.get('title', '')} {p.get('description', '')} {p.get('category', '')}".lower()
+                hit_count = sum(1 for ev_tok in terms if len(ev_tok) >= 4 and ev_tok in blob)
+                has_sport_ctx = bool(sport_hint_low and sport_hint_low in blob) or ("sport" in blob)
+                if hit_count >= 2 or (hit_count >= 1 and has_sport_ctx):
                     cid = p["channel_tvg_id"]
+                    epg_ch = self.db.get_epg_channel(cid)
+                    if epg_ch and float(epg_ch.get("sports_duty_cycle") or 0.0) <= 0.0 and not has_sport_ctx:
+                        continue
                     matched_epg_tvg_ids.add(cid)
                     for dn in epg_index.get(cid, {}).get("display_names", []):
                         matched_channel_names.add(dn.lower())
@@ -786,8 +933,12 @@ class CuratorPipeline:
             mode="incremental",
         )
 
-        # Prioritize exact EPG-matched broadcasters & rugby channels first
-        priority_broadcasters = ("rugby", "supersport", "itv1", "itv4", "stv", "utv", "virgin media", "tnt sports", "rugbypass", "nations", "s4c")
+        # Prioritize exact EPG-matched broadcasters & rugby/international channels first
+        priority_broadcasters = (
+            "rugby", "supersport", "itv1", "itv4", "stv", "utv", "virgin media",
+            "tnt sports", "rugbypass", "nations", "s4c", "tf1", "france 2",
+            "canal+", "sky italia", "wowow", "stan sport", "premier sports", "espn",
+        )
         target_keywords = terms | matched_channel_names | set(priority_broadcasters)
         targeted = [
             c for c in candidates
@@ -806,23 +957,54 @@ class CuratorPipeline:
         proc = self.process_candidates(targeted[:250], epg_channels_index=epg_index, time_budget_sec=240.0)
         build_res = self.build_outputs(discovery_stats=disc_stats, epg_stats=epg_res["stats"])
 
-        # 4. Write dedicated event_matchday.m3u from verified primary channels matching targets
+        # 4. Write dedicated event_matchday.m3u: English first, with other-language same-sport fallback
         primary = self.catalogue_mgr.get_primary_channels(
             min_score=float(self.scorer.thresholds.get("acceptable_min", 60)),
             scarce_sport_min=float(self.scorer.thresholds.get("scarce_sport_min", 45)),
             scarce_sport_min_channels=int(self.scorer.thresholds.get("scarce_sport_min_channels", 3)),
             scarce_sport_min_confidence=float(self.scorer.thresholds.get("scarce_sport_min_confidence", 0.6)),
         )
-        event_channels = [
+        target_sport_low = (sport_hint or "rugby").lower()
+
+        def _is_event_or_sport(ch: Dict[str, Any]) -> bool:
+            return (
+                ch.get("epg", {}).get("tvg_id") in matched_epg_tvg_ids
+                or any(s.get("sport", "").lower() == target_sport_low for s in ch.get("sports", []))
+            )
+
+        english_event_channels = [
             ch for ch in primary
-            if (ch.get("epg", {}).get("tvg_id") in matched_epg_tvg_ids)
-            or any(s.get("sport", "").lower() == (sport_hint.lower() or "rugby") for s in ch.get("sports", []))
+            if _is_event_or_sport(ch)
+            and ch.get("language", {}).get("primary") in ("English", "English + Other")
         ]
+        # Fallback: include working verified non-English channels for the same event/sport
+        # (also checking full catalogue so non-English streams aren't dropped solely for language score)
+        all_working = [
+            ch for ch in self.catalogue_mgr.load_catalogue().get("channels", [])
+            if ch.get("verification", {}).get("playback_status") == "working"
+            and ch.get("stream", {}).get("url")
+            and _is_event_or_sport(ch)
+        ]
+        english_ids = {ch["channel_id"] for ch in english_event_channels}
+        fallback_event_channels = [
+            ch for ch in all_working
+            if ch["channel_id"] not in english_ids
+        ]
+        fallback_event_channels.sort(
+            key=lambda ch: -float(ch.get("verification", {}).get("score", 0.0))
+        )
+        fallback_ids = {ch["channel_id"] for ch in fallback_event_channels}
+        event_channels = english_event_channels + fallback_event_channels
+
         ev_path = os.path.join(self.base_dir, "event_matchday.m3u")
         ev_cnt = write_m3u(
             ev_path,
             event_channels,
-            lambda ch: f"MATCHDAY - {sport_hint or 'Sports'}",
+            lambda ch: (
+                f"MATCHDAY - {sport_hint or 'Sports'} (Fallback - {ch.get('language', {}).get('primary', 'Other Language')})"
+                if ch["channel_id"] in fallback_ids
+                else f"MATCHDAY - {sport_hint or 'Sports'}"
+            ),
             playlist_title=f"Matchday: {', '.join(event_list)}",
         )
         return {
@@ -831,6 +1013,185 @@ class CuratorPipeline:
             "targeted_candidates": len(targeted),
             "processing": proc,
             "event_matchday.m3u": ev_cnt,
+            "english_channels": len(english_event_channels),
+            "fallback_other_language_channels": len(fallback_event_channels),
+            "build": build_res,
+        }
+
+    def run_chosen_channels(
+        self,
+        channels_csv: str = "",
+        channels_file: str = "",
+        output_file: str = "chosen_channels.m3u",
+        mode: str = "incremental",
+        fallback_sport: str = "",
+    ) -> Dict[str, Any]:
+        """
+        Targeted discovery, mandatory stream verification, and M3U playlist build
+        for a user-chosen channel list (from CLI --channels or config/chosen_channels.json).
+        Still enforces the full mandatory validate_stream_opening() gatekeeper!
+        """
+        from playlist.master_builder import write_m3u
+
+        entries = load_chosen_channel_entries(
+            channels_csv=channels_csv,
+            channels_file=channels_file,
+            base_dir=self.base_dir,
+        )
+        if not entries:
+            raise ValueError("No chosen channels provided or found in config/chosen_channels.json")
+
+        print(
+            f"⭐ [Chosen Channels Mode] Targeting {len(entries)} channels: "
+            f"{[e['name'] for e in entries]}",
+            flush=True,
+        )
+
+        # 1. Sync enabled regional EPG feeds for metadata & EPG enrichment
+        epg_sources = [
+            {"url": s["base_url"], "source_name": s["name"], "fmt": "xml.gz"}
+            for s in self.db.get_all_sources()
+            if s.get("source_type") == "epg_source"
+            and s.get("enabled")
+            and s["base_url"].endswith((".xml", ".gz"))
+        ]
+        epg_res = (
+            self.epg_fetcher.fetch_and_store(epg_sources, self.discovery_mgr.sports_catalogue)
+            if epg_sources
+            else {"channels_index": {}, "stats": {}}
+        )
+        epg_index = epg_res["channels_index"]
+
+        # 2. Discover candidates from local playlists + configured providers
+        # Build targeted GitHub Code Search queries for the chosen channels
+        targeted_gh_queries = []
+        for entry in entries:
+            primary_alias = entry.get("aliases", [entry["name"]])[0]
+            if len(primary_alias) >= 3:
+                targeted_gh_queries.append(f'"{primary_alias}"')
+
+        seeded = self.seed_local_playlists()
+        candidates, _, disc_stats = self.discovery_mgr.run_discovery(
+            max_results_per_provider=25 if mode == "incremental" else self.max_results_per_provider,
+            dataset_retrieval_limit=0,
+            candidate_ingestion_limit=25000,
+            incremental=False,
+            mode=mode,
+            extra_github_queries=targeted_gh_queries[:12],
+        )
+        all_candidates = seeded + candidates
+
+        entry_order = {e["name"]: idx for idx, e in enumerate(entries)}
+        by_entry: Dict[int, List[CandidateChannel]] = {i: [] for i in range(len(entries))}
+        for cand in all_candidates:
+            blob = f"{cand.name} {cand.tvg_name} {cand.tvg_id} {cand.broadcaster}"
+            matched = match_chosen_channel(blob, entries)
+            if matched:
+                by_entry[entry_order[matched["name"]]].append(cand)
+
+        # Round-robin across all chosen channels so high-volume channels (e.g. ESPN/Sky)
+        # never starve lower-volume ones (e.g. SuperSport Rugby, Sky Italia, WOWOW)
+        targeted: List[CandidateChannel] = []
+        max_len = max((len(v) for v in by_entry.values()), default=0)
+        for pos in range(max_len):
+            for idx in range(len(entries)):
+                bucket = by_entry[idx]
+                if pos < len(bucket):
+                    targeted.append(bucket[pos])
+        print(
+            f"⭐ [Chosen Channels Mode] Narrowed {len(all_candidates)} -> {len(targeted)} "
+            f"matching candidates. Running full gatekeeper...",
+            flush=True,
+        )
+
+        # 3. Run mandatory stream-opening gatekeeper (preserving user-chosen FTA channels)
+        proc = self.process_candidates(
+            targeted[:300],
+            epg_channels_index=epg_index,
+            time_budget_sec=300.0,
+            allow_non_sports=True,
+        )
+        build_res = self.build_outputs(discovery_stats=disc_stats, epg_stats=epg_res["stats"])
+
+        # 4. Build dedicated chosen_channels.m3u from verified active catalogue channels
+        all_catalogue = self.catalogue_mgr.load_catalogue().get("channels", [])
+        chosen_matches = []
+        matched_counts: Dict[str, int] = {e["name"]: 0 for e in entries}
+
+        for ch in all_catalogue:
+            ver = ch.get("verification", {})
+            if ver.get("playback_status") != "working":
+                continue
+            if not ch.get("stream", {}).get("url"):
+                continue
+
+            aliases_str = " ".join(ch.get("aliases", []))
+            blob = (
+                f"{ch.get('name', '')} {aliases_str} "
+                f"{ch.get('epg', {}).get('tvg_id', '')} {ch.get('broadcaster', '')}"
+            )
+            matched = match_chosen_channel(blob, entries)
+            if matched:
+                matched_counts[matched["name"]] += 1
+                chosen_matches.append((entry_order[matched["name"]], -float(ver.get("score", 0.0)), matched, ch))
+
+        chosen_matches.sort(
+            key=lambda item: (
+                item[0],
+                0 if item[3].get("language", {}).get("primary") in ("English", "English + Other") else 1,
+                item[1],
+            )
+        )
+        matched_map = {ch["channel_id"]: matched for _, _, matched, ch in chosen_matches}
+        ordered_channels = [ch for _, _, _, ch in chosen_matches]
+
+        # Same-sport other-language fallback: if no English chosen channels were found and
+        # fallback_sport is specified, append verified working channels of that same sport.
+        has_english_chosen = any(
+            ch.get("language", {}).get("primary") in ("English", "English + Other")
+            for ch in ordered_channels
+        )
+        fallback_channels: List[Dict[str, Any]] = []
+        fallback_ids = set()
+        if fallback_sport and not has_english_chosen:
+            fb_sport_low = fallback_sport.strip().lower()
+            existing_ids = {ch["channel_id"] for ch in ordered_channels}
+            for ch in all_catalogue:
+                if ch["channel_id"] in existing_ids:
+                    continue
+                ver = ch.get("verification", {})
+                if ver.get("playback_status") != "working" or not ch.get("stream", {}).get("url"):
+                    continue
+                if any(s.get("sport", "").lower() == fb_sport_low for s in ch.get("sports", [])):
+                    fallback_channels.append(ch)
+            fallback_channels.sort(
+                key=lambda ch: -float(ch.get("verification", {}).get("score", 0.0))
+            )
+            fallback_ids = {ch["channel_id"] for ch in fallback_channels}
+            ordered_channels.extend(fallback_channels)
+
+        out_path = output_file if os.path.isabs(output_file) else os.path.join(self.base_dir, output_file)
+        written = write_m3u(
+            out_path,
+            ordered_channels,
+            lambda ch: (
+                f"Fallback - {fallback_sport} ({ch.get('language', {}).get('primary', 'Other Language')})"
+                if ch["channel_id"] in fallback_ids
+                else f"Chosen - {matched_map[ch['channel_id']]['name']}"
+            ),
+            playlist_title="Chosen Sports Channels",
+        )
+
+        return {
+            "requested_channels": [e["name"] for e in entries],
+            "targeted_candidates": len(targeted),
+            "processing": proc,
+            "matched_by_channel": matched_counts,
+            "missing_channels": [name for name, cnt in matched_counts.items() if cnt == 0],
+            "fallback_sport": fallback_sport,
+            "fallback_channels_added": len(fallback_channels),
+            "output_file": os.path.basename(out_path),
+            "written_channels": written,
             "build": build_res,
         }
 
@@ -978,12 +1339,53 @@ def main():
         default="Rugby",
         help="Sport hint used with --event mode (default: Rugby)",
     )
+    parser.add_argument(
+        "--channels",
+        type=str,
+        default="",
+        help="Comma-separated chosen channel list to discover, verify, and build into a dedicated M3U",
+    )
+    parser.add_argument(
+        "--channels-file",
+        type=str,
+        default="",
+        help="Path to JSON chosen channels config (e.g. config/chosen_channels.json)",
+    )
+    parser.add_argument(
+        "--chosen-output",
+        type=str,
+        default="chosen_channels.m3u",
+        help="Output M3U filename for --channels / --channels-file mode (default: chosen_channels.m3u)",
+    )
+    parser.add_argument(
+        "--chosen-mode",
+        choices=["incremental", "deep"],
+        default="incremental",
+        help="Discovery mode for chosen channels run (default: incremental)",
+    )
+    parser.add_argument(
+        "--fallback-sport",
+        type=str,
+        default="",
+        help="Optional sport name for other-language fallback if no English chosen channels are verified (e.g. Rugby)",
+    )
     args = parser.parse_args()
 
     pipeline = CuratorPipeline()
     if args.inspect_channel:
         info = inspect_channel_provenance(pipeline.db, args.inspect_channel)
         print(json.dumps(info or {"error": "channel_not_found", "query": args.inspect_channel}, indent=2))
+        return
+
+    if args.channels or args.channels_file:
+        summary = pipeline.run_chosen_channels(
+            channels_csv=args.channels,
+            channels_file=args.channels_file,
+            output_file=args.chosen_output,
+            mode=args.chosen_mode,
+            fallback_sport=args.fallback_sport,
+        )
+        print(json.dumps(summary, indent=2))
         return
 
     if args.event:

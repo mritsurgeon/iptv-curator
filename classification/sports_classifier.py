@@ -8,14 +8,16 @@ from typing import Any, Dict, List, Optional
 NON_SPORTS_EXCLUSION_RE = re.compile(
     r"\b(movies?|cinemas?|films?|novelas?|series|cooking|chef|kitchen|"
     r"cartoons?|disney|nickelodeon|weather|shopping|gospel|radio|poker|chess|"
-    r"e-?sports?|fishing|hunting)\b",
+    r"e-?sports?|fishing|hunting|bloomberg|cnbc|finance|comet|the\s*nest)\b",
     re.IGNORECASE,
 )
 
 # Channels that legitimately carry multiple flagship sports across competitions
 MULTI_SPORT_FLAGSHIP_RE = re.compile(
-    r"\b(supersport\s*grandstand|sky\s*sports\s*main\s*event|tnt\s*sports\s*[1-4]|"
-    r"espn\s*[12]?|fox\s*sports\s*[12]|eurosport\s*[12]?|sabc\s*sport)\b",
+    r"\b(supersport\s*(?:grandstand|action|variety|maximum)|sky\s*sports?\s*(?:main\s*event|action|arena|mix|now|nz|uno|italia|[1-5])|"
+    r"tnt\s*sports\s*[1-4]|premier\s*sports?\s*[12]?|espn\s*[123u]?|fox\s*sports?\s*[12]|"
+    r"bein\s*sports?(?:\s*xtra|\s*[1-9])?|eurosport\s*[12]?|sabc\s*sport|"
+    r"stan\s*sport|nbc\s*sports?(?:\s*now)?|cbs\s*sports?(?:\s*network)?|dazn|tsn\s*[1-5]?|sportsnet)\b",
     re.IGNORECASE,
 )
 
@@ -64,18 +66,23 @@ class SportsClassifier:
         """
         prog_text = ""
         if epg_programmes:
+            # Use programme titles & structured competitions (not noisy long descriptions
+            # that cause movie/news channels to match words like "race" or "fight")
             prog_text = " ".join(
-                f"{p.get('title', '')} {p.get('description', '')} {p.get('competition', '')}"
+                f"{p.get('title', '')} {p.get('competition', '')} {p.get('sport', '')}"
                 for p in epg_programmes[:15]
             )
 
         clean_ext = re.sub(r'tvg-logo="[^"]*"', "", extinf)
         clean_ext = re.sub(r"https?://\S+", "", clean_ext)
         name_low = name.lower().strip()
-        full_text = f"{name} {broadcaster} {group_title} {clean_ext} {prog_text}".lower()
+        identity_text = f"{name} {broadcaster} {group_title} {clean_ext}".lower()
         is_multi_flagship = bool(MULTI_SPORT_FLAGSHIP_RE.search(name_low))
+        explicit_sports_name = bool(re.search(r"\bsports?\b", name_low)) or is_multi_flagship
 
-        has_non_sports = bool(NON_SPORTS_EXCLUSION_RE.search(f"{name} {group_title}"))
+        has_non_sports = bool(NON_SPORTS_EXCLUSION_RE.search(f"{name} {group_title}")) and not explicit_sports_name
+
+        full_text = f"{identity_text} {prog_text}".lower()
 
         matched_sports: List[Dict[str, Any]] = []
         max_conf = 0.0
@@ -136,22 +143,36 @@ class SportsClassifier:
                 )
                 max_conf = max(max_conf, conf)
 
-        # General multi-sport flagship fallback
+        # General multi-sport flagship / generic sports fallback (never force into Football!)
         if not matched_sports and not has_non_sports:
-            if re.search(r"\b(supersport|sky sports|tnt sports|espn|fox sports|bein sports|tsn|sportsnet|dazn|eurosport)\b", full_text):
-                matched_sports.append({"sport": "Football", "competitions": [], "confidence": 0.55})
+            if is_multi_flagship or re.search(
+                r"\b(supersport|sky sports?|tnt sports|premier sports?|espn|fox sports?|bein sports?|tsn|sportsnet|dazn|eurosport|stan sport|nbc sports?|cbs sports?)\b",
+                identity_text,
+            ):
+                matched_sports.append({"sport": "Multi-Sport", "competitions": [], "confidence": 0.70})
+                max_conf = 0.70
+            elif re.search(r"\b(sports?|live match|matchday)\b", identity_text):
+                matched_sports.append({"sport": "Multi-Sport", "competitions": [], "confidence": 0.55})
                 max_conf = 0.55
-            elif re.search(r"\b(sports?|live match)\b", full_text):
-                matched_sports.append({"sport": "Football", "competitions": [], "confidence": 0.40})
-                max_conf = 0.40
 
         if has_non_sports and max_conf < 0.7:
             return {
                 "is_sports": False,
                 "sports": [],
                 "relevance_score": 0.0,
+                "channel_category": "non_sports",
                 "suggested_competitions": [],
             }
+
+        distinct_sports = {s["sport"] for s in matched_sports}
+        if not matched_sports:
+            channel_category = "non_sports"
+        elif is_multi_flagship or len(distinct_sports) >= 2 or distinct_sports == {"Multi-Sport"}:
+            channel_category = "multi_sport"
+        elif not explicit_sports_name and prog_text:
+            channel_category = "occasional_sports_fta"
+        else:
+            channel_category = "dedicated_sport"
 
         suggestions: List[str] = []
         known_lower = {
@@ -168,5 +189,6 @@ class SportsClassifier:
             "is_sports": bool(matched_sports),
             "sports": matched_sports,
             "relevance_score": round(max_conf, 2),
+            "channel_category": channel_category,
             "suggested_competitions": list(dict.fromkeys(suggestions))[:5],
         }

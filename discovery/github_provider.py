@@ -3,6 +3,8 @@
 import concurrent.futures
 import os
 import re
+import subprocess
+import time
 import urllib.parse
 from typing import Any, Dict, List, Optional, Set
 
@@ -84,6 +86,13 @@ class GitHubProvider(BaseDiscoveryProvider):
     ):
         super().__init__(source_config, queries_config)
         self.token = token or os.environ.get("GIST_PAT") or os.environ.get("GITHUB_TOKEN")
+        if not self.token:
+            try:
+                self.token = subprocess.check_output(
+                    ["gh", "auth", "token"], stderr=subprocess.DEVNULL, timeout=3
+                ).decode().strip() or None
+            except Exception:
+                self.token = None
 
     def discover(self, max_results: int = 30) -> DiscoveryResult:
         queries = self.queries_config.get("platforms", {}).get("github", {}).get("queries", [])
@@ -95,6 +104,7 @@ class GitHubProvider(BaseDiscoveryProvider):
             headers["Authorization"] = f"Bearer {self.token}"
 
         raw_urls: Set[str] = set()
+        raw_url_query: Dict[str, str] = {}
         epg_urls: List[CandidateEPG] = []
 
         for q in queries:
@@ -102,17 +112,26 @@ class GitHubProvider(BaseDiscoveryProvider):
                 break
             try:
                 if self.token:
-                    url = (
-                        f"https://api.github.com/search/code?q="
-                        f"{urllib.parse.quote(q)}+extension:m3u+extension:m3u8"
-                        f"&sort=indexed&order=desc&per_page=10"
-                    )
-                    data = http_get_json(url, headers=headers, timeout=8)
-                    for item in data.get("items", []):
-                        html_url = item.get("html_url", "")
-                        raw_url = html_url.replace("github.com", "raw.githubusercontent.com").replace("/blob/", "/")
-                        if raw_url:
-                            raw_urls.add(raw_url)
+                    # Search .m3u and .m3u8 separately (GitHub ANDs multiple extension: qualifiers -> 0 hits!)
+                    for ext in ("m3u", "m3u8"):
+                        if len(raw_urls) >= max_results:
+                            break
+                        url = (
+                            f"https://api.github.com/search/code?q="
+                            f"{urllib.parse.quote(q)}+extension:{ext}"
+                            f"&per_page=10"
+                        )
+                        try:
+                            data = http_get_json(url, headers=headers, timeout=8)
+                        except Exception:
+                            continue
+                        for item in data.get("items", []):
+                            html_url = item.get("html_url", "")
+                            raw_url = html_url.replace("github.com", "raw.githubusercontent.com").replace("/blob/", "/")
+                            if raw_url and raw_url not in raw_urls:
+                                raw_urls.add(raw_url)
+                                raw_url_query[raw_url] = q
+                        time.sleep(0.4)
                 else:
                     repo_url = f"https://api.github.com/search/repositories?q={urllib.parse.quote(q)}&sort=stars&order=desc&per_page=5"
                     data = http_get_json(repo_url, headers=headers, timeout=8)
@@ -127,7 +146,9 @@ class GitHubProvider(BaseDiscoveryProvider):
                             for node in tree.get("tree", []):
                                 path = node.get("path", "")
                                 if path.lower().endswith((".m3u", ".m3u8")):
-                                    raw_urls.add(f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}")
+                                    ru = f"https://raw.githubusercontent.com/{full_name}/{branch}/{path}"
+                                    raw_urls.add(ru)
+                                    raw_url_query.setdefault(ru, q)
                                 elif path.lower().endswith((".xml", ".xml.gz")) and "epg" in path.lower():
                                     epg_urls.append(
                                         CandidateEPG(
@@ -148,7 +169,7 @@ class GitHubProvider(BaseDiscoveryProvider):
             try:
                 txt = http_get_text(u, timeout=8)
                 if "#EXTINF" in txt:
-                    return parse_m3u_to_candidates(txt, self.source_id, u)
+                    return parse_m3u_to_candidates(txt, self.source_id, u, discovery_query=raw_url_query.get(u, ""))
             except Exception:
                 pass
             return [], []

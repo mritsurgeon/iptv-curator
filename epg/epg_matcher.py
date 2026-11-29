@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 from typing import Any, Dict, List, Optional
 
 from playlist_parser import normalize_name
@@ -62,10 +63,10 @@ class EPGMatcher:
                 "match_method": "exact_id",
             }
 
-        # 2. Config-driven canonical broadcaster mapping (longest key match first)
+        # 2. Config-driven canonical broadcaster mapping (longest key match first, word-bounded)
         low_name = name.lower()
         for key in sorted(self.broadcasters.keys(), key=len, reverse=True):
-            if key in low_name:
+            if re.search(rf"(?<![a-z0-9]){re.escape(key)}(?![a-z0-9])", low_name):
                 cmeta = self.broadcasters[key]
                 cid = cmeta["tvg_id"]
                 in_live_epg = cid in self.index

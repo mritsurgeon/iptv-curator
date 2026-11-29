@@ -413,12 +413,30 @@ class DatabaseManager:
             return len(items)
 
     def fetch_queued_candidates(self, triage_status: str, limit: int = 100) -> List[Dict[str, Any]]:
+        """
+        Fetch queued candidates using round-robin fairness across providers
+        (ordered by priority_score DESC within each provider) so high-volume,
+        low-yield sources cannot starve reliable public datasets.
+        """
         with self._connect() as conn:
             rows = conn.execute(
                 """
-                SELECT * FROM candidate_queue
-                WHERE triage_status = ?
-                ORDER BY priority_score DESC, enqueued_at ASC
+                WITH ranked AS (
+                    SELECT
+                        *,
+                        ROW_NUMBER() OVER (
+                            PARTITION BY COALESCE(provider_id, '')
+                            ORDER BY priority_score DESC, enqueued_at ASC
+                        ) AS provider_rank
+                    FROM candidate_queue
+                    WHERE triage_status = ?
+                )
+                SELECT
+                    url, name, feed_id, provider_id, tvg_id, tvg_name,
+                    tvg_logo, group_title, broadcaster, extinf,
+                    triage_status, priority_score, enqueued_at
+                FROM ranked
+                ORDER BY provider_rank ASC, priority_score DESC, enqueued_at ASC
                 LIMIT ?
                 """,
                 (triage_status, limit),

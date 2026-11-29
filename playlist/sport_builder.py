@@ -4,6 +4,7 @@ import os
 from typing import Any, Dict, List
 
 from classification.competition_mapper import CompetitionMapper
+from classification.sports_classifier import MULTI_SPORT_FLAGSHIP_RE
 from playlist.master_builder import DEFAULT_EPG_URL, write_m3u
 
 SPORT_OUTPUT_MAP = {
@@ -34,6 +35,15 @@ def build_sport_playlists(
             ch for ch in channels
             if any(s.get("sport") == sport_name for s in ch.get("sports", []))
         ]
+        # Prefer English first; keep other-language streams of the same sport right below as fallbacks
+        matching.sort(
+            key=lambda ch: (
+                0 if ch.get("language", {}).get("primary") == "English"
+                else (1 if ch.get("language", {}).get("primary") == "English + Other"
+                      else (2 if ch.get("language", {}).get("primary") == "Unknown" else 3)),
+                -float(ch.get("verification", {}).get("score", 0.0)),
+            )
+        )
 
         def resolve_grp(ch: Dict[str, Any], sname: str = sport_name) -> str:
             for s in ch.get("sports", []):
@@ -60,6 +70,21 @@ def build_sport_playlists(
                 playlist_title=title,
                 epg_url=epg_url,
             )
+
+    # Dedicated Multi-Sport Networks playlist (channels carrying 2+ sports or flagship networks)
+    multi_sport_channels = [
+        ch for ch in channels
+        if len({s.get("sport") for s in ch.get("sports", []) if s.get("sport") and s.get("sport") != "Multi-Sport"}) >= 2
+        or any(s.get("sport") == "Multi-Sport" for s in ch.get("sports", []))
+        or bool(MULTI_SPORT_FLAGSHIP_RE.search(ch.get("name", "")))
+    ]
+    counts["multi_sport.m3u"] = write_m3u(
+        os.path.join(base_dir, "multi_sport.m3u"),
+        multi_sport_channels,
+        lambda ch: "Multi-Sport",
+        playlist_title="Multi-Sport Networks",
+        epg_url=epg_url,
+    )
 
     return counts
 

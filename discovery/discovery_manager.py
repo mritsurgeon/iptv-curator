@@ -149,6 +149,7 @@ class DiscoveryManager:
         candidate_ingestion_limit: int = 5000,
         incremental: bool = True,
         mode: str = "incremental",
+        extra_github_queries: Optional[List[str]] = None,
     ) -> Tuple[List[CandidateChannel], List[CandidateEPG], Dict[str, Any]]:
         """
         Execute enabled providers steered by EPG-inverted targets & UCB1 Bandit allocation.
@@ -158,14 +159,24 @@ class DiscoveryManager:
         epg_targets = self.epg_inverted.discover_targets()
         self.get_feedback_queries()
 
-        # Allocate top GitHub queries via UCB1 Bandit
+        # Allocate top GitHub queries via UCB1 Bandit (prepend any targeted queries)
         gh_all_queries = self.db.get_search_queries("github_code_search")
         selected_gh = self.bandit.select_queries(gh_all_queries, budget=10 if mode == "deep" else 6)
         queries_override = json.loads(json.dumps(self.queries))
+        gh_queries: List[str] = []
+        if extra_github_queries:
+            gh_queries.extend(extra_github_queries)
         if selected_gh:
-            queries_override.setdefault("platforms", {}).setdefault("github", {})["queries"] = [
-                q["query_text"] for q in selected_gh
-            ]
+            gh_queries.extend([q["query_text"] for q in selected_gh])
+        if gh_queries:
+            # Deduplicate preserving order
+            seen_q: Set[str] = set()
+            dedup_q = []
+            for q in gh_queries:
+                if q not in seen_q:
+                    seen_q.add(q)
+                    dedup_q.append(q)
+            queries_override.setdefault("platforms", {}).setdefault("github", {})["queries"] = dedup_q
 
         providers: List[BaseDiscoveryProvider] = []
         for src in self.registry.get("sources", []):

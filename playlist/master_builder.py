@@ -4,6 +4,7 @@ import os
 from typing import Any, Dict, List
 
 from classification.competition_mapper import CompetitionMapper
+from classification.sports_classifier import MULTI_SPORT_FLAGSHIP_RE
 
 DEFAULT_EPG_URL = "https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 
@@ -72,8 +73,27 @@ def build_master_playlist(
 
     def resolve_group(ch: Dict[str, Any]) -> str:
         sports = ch.get("sports", [])
+        name = ch.get("name", "")
+        channel_role = ch.get("verification", {}).get("channel_role", "")
+
         if not sports:
-            return "Sports"
+            return "Multi-Sport" if MULTI_SPORT_FLAGSHIP_RE.search(name) else "Sports"
+
+        sport_names = [s.get("sport", "") for s in sports if s.get("sport")]
+        distinct_sports = {s for s in sport_names if s != "Multi-Sport"}
+
+        # Multi-sport networks belong in Multi-Sport in the master playlist
+        # rather than being arbitrarily locked to whichever sport tied for #1.
+        if (
+            len(distinct_sports) >= 2
+            or "Multi-Sport" in sport_names
+            or MULTI_SPORT_FLAGSHIP_RE.search(name)
+        ):
+            return "Multi-Sport"
+
+        if channel_role == "occasional_sports_fta":
+            return "FTA / Occasional Sports"
+
         top = sorted(sports, key=lambda s: s.get("confidence", 0.0), reverse=True)[0]
         return mapper.get_playlist_group(top.get("sport", ""), top.get("competitions", []))
 

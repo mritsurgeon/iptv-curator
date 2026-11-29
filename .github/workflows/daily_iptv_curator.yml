@@ -88,11 +88,12 @@ jobs:
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add live_now.m3u upcoming_events.m3u sports_epg.xml google_dorks.txt || true
           if [ "$BEFORE_HASH" != "$AFTER_HASH" ] || [ -z "$BEFORE_HASH" ]; then
-            git add master_sports.m3u english_sports.m3u football.m3u rugby.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 verified_football.m3u8 verified_rugby.m3u8 verified_cricket.m3u8 verified_combat.m3u8 verified_motorsport.m3u8 channel_catalogue.json channel_health_report.json source_registry.json sports_calendar.json daily_report.md || true
+            git add master_sports.m3u multi_sport.m3u english_sports.m3u football.m3u rugby.m3u cricket.m3u tennis.m3u combat_sports.m3u verified_premier_sports.m3u8 verified_football.m3u8 verified_rugby.m3u8 verified_cricket.m3u8 verified_combat.m3u8 verified_motorsport.m3u8 channel_catalogue.json channel_health_report.json source_registry.json sports_calendar.json daily_report.md || true
           fi
           if ! git diff --cached --quiet; then
             git commit -m "Auto-orchestrate Sports IPTV 2.0 playlists, EPG & dorks [skip ci]"
-            git push
+            git pull --rebase -X theirs origin main
+            git push origin HEAD:main
           else
             echo "No meaningful changes to commit"
           fi
