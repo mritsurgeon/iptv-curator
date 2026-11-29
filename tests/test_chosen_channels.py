@@ -275,6 +275,58 @@ class TestChosenChannels(unittest.TestCase):
             self.assertIn("https://mock.test/canal_rugby_fr.m3u8", content)
             self.assertIn("Fallback - Rugby", content)
 
+    def test_failed_mirror_does_not_wipe_existing_active_channel(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            shutil.copytree("config", os.path.join(tmp, "config"))
+
+            def mock_verify(url: str) -> VerificationResultRecord:
+                now = datetime.now(timezone.utc).isoformat()
+                if "dead_mirror" in url:
+                    return VerificationResultRecord(
+                        url=url, checked_at=now, is_accessible=False, requires_auth=False,
+                        has_video=False, has_audio=False, playback_ok=False,
+                        stream_format="hls", failure_reason="http_error_404",
+                    )
+                return VerificationResultRecord(
+                    url=url, checked_at=now, is_accessible=True, requires_auth=False,
+                    has_video=True, has_audio=True, playback_ok=True,
+                    stream_format="hls", resolution="1080p (50fps)",
+                    video_codec="h264", audio_codec="aac", audio_languages=["eng"],
+                    latency_ms=150.0, fps=50,
+                )
+
+            pipe = CuratorPipeline(base_dir=tmp, validator=StreamValidator(validator_fn=mock_verify))
+
+            # 1. Verify working SuperSport Rugby stream
+            pipe.process_candidates(
+                [
+                    CandidateChannel(
+                        name="SuperSport Rugby",
+                        stream_url="https://mock.test/ss_rugby_good.m3u8",
+                        source_id="github_code_search",
+                        source_url="https://mock.test/good.m3u",
+                    )
+                ],
+                epg_channels_index={},
+            )
+            # 2. Now test a dead mirror with the exact same channel name
+            pipe.process_candidates(
+                [
+                    CandidateChannel(
+                        name="SuperSport Rugby",
+                        stream_url="https://mock.test/ss_rugby_dead_mirror.m3u8",
+                        source_id="github_code_search",
+                        source_url="https://mock.test/bad.m3u",
+                    )
+                ],
+                epg_channels_index={},
+            )
+
+            active = pipe.db.get_all_channels(status="active")
+            self.assertEqual(len(active), 1)
+            self.assertEqual(active[0]["name"], "SuperSport Rugby")
+            self.assertGreater(float(active[0]["score"]), 40.0)
+
 
 if __name__ == "__main__":
     unittest.main()

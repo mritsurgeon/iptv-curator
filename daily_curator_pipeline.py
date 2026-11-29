@@ -436,6 +436,7 @@ class CuratorPipeline:
                 unk_idx += 1
 
         dedup = ChannelDeduplicator(self.db.get_all_channels())
+        active_channel_ids = {c["channel_id"] for c in self.db.get_all_channels(status="active")}
         epg_matcher = EPGMatcher(epg_channels_index or {}, self.broadcaster_cat_path)
         sources_map = {s["source_id"]: s for s in self.db.get_all_sources()}
         now = datetime.now(timezone.utc).isoformat()
@@ -492,17 +493,19 @@ class CuratorPipeline:
                         rejection_stage="stream_verification",
                         rejection_reason=vr.failure_reason or "verification_failed",
                     )
-                    self.db.upsert_channel(
-                        ChannelRecord(
-                            channel_id=cid,
-                            name=meta["name"],
-                            aliases=meta["aliases"],
-                            broadcaster=meta["broadcaster"],
-                            status="inactive",
-                            first_discovered=now,
-                            last_updated=now,
+                    # Never overwrite an already-active verified channel when a dead mirror URL fails
+                    if cid not in active_channel_ids:
+                        self.db.upsert_channel(
+                            ChannelRecord(
+                                channel_id=cid,
+                                name=meta["name"],
+                                aliases=meta["aliases"],
+                                broadcaster=meta["broadcaster"],
+                                status="inactive",
+                                first_discovered=now,
+                                last_updated=now,
+                            )
                         )
-                    )
                     self.db.upsert_endpoint(
                         StreamEndpointRecord(
                             url=url,
@@ -627,6 +630,7 @@ class CuratorPipeline:
                     channel_id=cid,
                     provider_id=item.get("provider_id", ""),
                 )
+                active_channel_ids.add(cid)
                 stats["verified"] += 1
 
             self.db.remove_queued_candidates(processed_urls)
@@ -1443,6 +1447,7 @@ def main():
 
     if args.event:
         summary = pipeline.run_event_targeted(args.event, sport_hint=args.sport)
+        pipeline.sync_cloud_and_firetv(get_github_token())
         print(json.dumps(summary, indent=2))
         return
 
