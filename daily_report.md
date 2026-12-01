@@ -1,49 +1,49 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-11-30T08:50:38.012359+00:00`
+Generated (UTC): `2026-12-01T02:53:56.165935+00:00`
 
 ## Summary
-- **Total sources scanned**: 13
+- **Total sources scanned**: 14
 - **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 67 (delta vs previous: +37)
-- **Channels failing playback (inactive)**: 786
-- **Channels requiring authentication**: 218
-- **English / English + Other channels**: 305
-- **Channels with matched EPG**: 201
+- **Channels successfully verified (working)**: 155 (delta vs previous: +88)
+- **Channels failing playback (inactive)**: 1003
+- **Channels requiring authentication**: 263
+- **English / English + Other channels**: 766
+- **Channels with matched EPG**: 583
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 0
-- **Restored in health check**: 0
+- **Deactivated in health check**: 3
+- **Restored in health check**: 3
 
 ## Channels by Sport
-- Football: 307
-- Combat Sports: 156
-- Motorsport: 126
-- Rugby: 93
-- Tennis: 85
-- Multi-Sport: 66
-- Cricket: 31
+- Football: 819
+- Combat Sports: 534
+- Motorsport: 324
+- Tennis: 259
+- Rugby: 233
+- Cricket: 113
+- Multi-Sport: 77
 
 ## Channels by Language
-- Unknown: 764
-- English: 299
-- English + Other: 6
-- Other Language: 2
+- English: 745
+- Unknown: 648
+- English + Other: 21
+- Other Language: 7
 
 ## Top Competitions
-- Africa Cup of Nations (AFCON): 123
-- UEFA Champions League: 112
-- Ligue 1: 99
-- WBC: 98
-- WBA: 97
-- CAF Champions League: 97
-- CAF Confederation Cup: 97
-- AFC Asian Cup: 96
-- Copa Libertadores: 96
-- WBO: 88
-- IBF: 87
-- Top Rank: 73
-- UFC: 67
-- PFL: 62
-- Formula 1: 59
+- WBC: 305
+- WBA: 303
+- UEFA Champions League: 264
+- WBO: 250
+- IBF: 249
+- Africa Cup of Nations (AFCON): 248
+- Ligue 1: 203
+- PFL: 199
+- CAF Champions League: 197
+- CAF Confederation Cup: 197
+- AFC Asian Cup: 196
+- Copa Libertadores: 196
+- UFC: 161
+- Queensberry Promotions: 158
+- Top Rank: 146
 
 ## Most Reliable Sources
 - **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
@@ -52,47 +52,48 @@ Generated (UTC): `2026-11-30T08:50:38.012359+00:00`
 - **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
 - **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `536`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19435`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `13001`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `538`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19399`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `13892`
 - **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2184`
 
-## Borderline Candidates Requiring Review (0)
+## Borderline Candidates Requiring Review (1)
+- Dens Learning & Knowledge (DensTV) (score: 0.0, lang: Unknown)
 
 ## Proposed New Competitions (Pending Review)
-- Premier League (seen 5x)
+- Premier League (seen 6x)
+- Rugby Nations Championship Nations Championship (seen 4x)
 - Rugby English Football League (seen 4x)
+- Nations Championship Nations Championship (seen 4x)
 - Greatest  Football Premier Sports Cup (seen 3x)
 - Liga Football United Rugby Championship (seen 3x)
-- Rugby Nations Championship Nations Championship (seen 3x)
 - Highlights  Football Nations Championship (seen 3x)
 - Nations Championship Rugby Nations Championship (seen 3x)
-- Nations Championship Nations Championship (seen 3x)
 - Football UEFA Champions League (seen 2x)
 - Weekend Live English Premier League (seen 2x)
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 55 working / 43530 unique (verify: 2.2%, dup: 8%, rej: 7%)
-- `iptv_org_api_channels`: 49 working / 19442 unique (verify: 64.5%, dup: 6%, rej: 1%)
-- `local_seed`: 26 working / 26 unique (verify: 100.0%, dup: 54%, rej: 0%)
-- `iptv_org_sports`: 16 working / 537 unique (verify: 66.7%, dup: 4%, rej: 2%)
-- `free_tv_iptv`: 0 working / 2165 unique (verify: 0.0%, dup: 45%, rej: 0%)
+- `github_code_search`: 164 working / 51719 unique (verify: 4.7%, dup: 11%, rej: 8%)
+- `iptv_org_api_channels`: 76 working / 19484 unique (verify: 64.4%, dup: 6%, rej: 1%)
+- `local_seed`: 25 working / 26 unique (verify: 96.2%, dup: 54%, rej: 0%)
+- `iptv_org_sports`: 17 working / 540 unique (verify: 58.6%, dup: 4%, rej: 2%)
+- `google_dork_discovery`: 0 working / 2206 unique (verify: 0.0%, dup: 98%, rej: 1%)
 
 ### Top Contributing Repositories
-- `doms9/iptv`: 48 working / 83 channels (verify: 23.1%)
-- `wliqi495-create/jaychou123`: 12 working / 13 channels (verify: 92.3%)
-- `BuddyChewChew/My-Streams`: 7 working / 103 channels (verify: 6.8%)
-- `iptv-org/iptv`: 3 working / 7 channels (verify: 23.1%)
-- `Aetherstream/Builds`: 2 working / 12 channels (verify: 16.7%)
+- `doms9/iptv`: 85 working / 138 channels (verify: 23.4%)
+- `nsm-lab/iptv`: 46 working / 78 channels (verify: 45.1%)
+- `mariotronik/Mariozap`: 22 working / 34 channels (verify: 64.7%)
+- `wliqi495-create/jaychou123`: 17 working / 22 channels (verify: 77.3%)
+- `BuddyChewChew/My-Streams`: 11 working / 107 channels (verify: 10.3%)
 
-- **Channels with multiple independent origins**: 320
+- **Channels with multiple independent origins**: 439
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
 ### Contributing EPG Sources
-- EPGShare01 UK1 XMLTV Feed: 2503 programmes across 487 channels (`active`)
+- EPGShare01 UK1 XMLTV Feed: 2846 programmes across 487 channels (`active`)
 - EPGShare01 IE1 XMLTV Feed: 2564 programmes across 175 channels (`active`)
-- EPGShare01 ZA1 XMLTV Feed: 1860 programmes across 145 channels (`active`)
-- EPGShare01 US2 XMLTV Feed: 4350 programmes across 792 channels (`active`)
-- EPGShare01 AU1 XMLTV Feed: 2073 programmes across 345 channels (`active`)
+- EPGShare01 ZA1 XMLTV Feed: 1835 programmes across 145 channels (`active`)
+- EPGShare01 US2 XMLTV Feed: 7604 programmes across 792 channels (`active`)
+- EPGShare01 AU1 XMLTV Feed: 2466 programmes across 345 channels (`active`)

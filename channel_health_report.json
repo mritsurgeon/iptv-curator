@@ -1,49 +1,61 @@
 {
-  "generated_at_utc": "2026-11-30T08:50:37.684959+00:00",
-  "total_channels": 1071,
+  "generated_at_utc": "2026-12-01T02:53:55.709900+00:00",
+  "total_channels": 1421,
   "by_verification_status": {
-    "working": 67,
-    "inactive": 786,
-    "auth_required": 218
+    "working": 155,
+    "inactive": 1003,
+    "auth_required": 263
   },
   "by_sport": {
-    "Rugby": 93,
-    "Combat Sports": 156,
-    "Football": 307,
-    "Tennis": 85,
-    "Motorsport": 126,
-    "Cricket": 31,
-    "Multi-Sport": 66
+    "Football": 819,
+    "Tennis": 259,
+    "Combat Sports": 534,
+    "Motorsport": 324,
+    "Rugby": 233,
+    "Cricket": 113,
+    "Multi-Sport": 77
   },
   "by_language": {
-    "English": 299,
-    "English + Other": 6,
-    "Other Language": 2,
-    "Unknown": 764
+    "English": 745,
+    "English + Other": 21,
+    "Other Language": 7,
+    "Unknown": 648
   },
   "by_broadcaster": {
-    "Sky Sports": 150,
-    "Tennis Channel": 18,
-    "beIN Sports": 138,
-    "Unspecified": 452,
-    "CBS Sports": 4,
-    "ESPN": 85,
-    "Fox Sports": 19,
-    "NBC Sports": 7,
+    "CBS Sports": 5,
+    "ESPN": 95,
+    "Sky Sports": 161,
+    "Tennis Channel": 20,
+    "beIN Sports": 197,
+    "Fox Sports": 23,
+    "Unspecified": 633,
     "Premier Sports": 39,
-    "Sportsnet": 8,
-    "TSN": 3,
+    "NBC Sports": 7,
+    "TNT Sports": 55,
+    "TSN": 6,
+    "DAZN": 103,
     "SuperSport": 38,
-    "TNT Sports": 39,
-    "Willow Cricket": 2,
+    "Willow Cricket": 4,
     "ITV Sport": 4,
-    "DAZN": 63,
-    "Eurosport": 2
+    "Sportsnet": 10,
+    "Eurosport": 21
   },
-  "auth_required_count": 218,
-  "inactive_count": 786,
-  "review_candidates": [],
+  "auth_required_count": 263,
+  "inactive_count": 1003,
+  "review_candidates": [
+    {
+      "channel_id": "denslearningknowledgedenstv_5dfb568f8f",
+      "name": "Dens Learning & Knowledge (DensTV)",
+      "score": 0.0,
+      "language": "Unknown"
+    }
+  ],
   "auth_required_channels": [
+    {
+      "channel_id": "espn1_f5f8698152",
+      "name": "ESPN 1",
+      "url": "http://alternator.pro:80/live/Rozder276/Rozder27678/25466.ts"
+    },
     {
       "channel_id": "espn1mx_eaef37c84f",
       "name": "ESPN 1 MX",
@@ -60,6 +72,11 @@
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn"
     },
     {
+      "channel_id": "espn2nl_bf4288c47a",
+      "name": "ESPN 2 HD NL",
+      "url": "https://zekonew.newkso.ru/zeko/premium386/mono.m3u8"
+    },
+    {
       "channel_id": "espn2mx_a94e60e605",
       "name": "ESPN 2 MX",
       "url": "https://ondemand.st/papi/tv/dlhd/926/playlist.m3u8"
@@ -68,6 +85,11 @@
       "channel_id": "espn2us_2da50934b8",
       "name": "ESPN 2 US",
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn2"
+    },
+    {
+      "channel_id": "espn3nl_234b7049c2",
+      "name": "ESPN 3 HD NL",
+      "url": "https://ondemand.st/papi/tv/dlhd/888/playlist.m3u8"
     },
     {
       "channel_id": "espn3mx_7a4a4ac27a",
@@ -83,6 +105,11 @@
       "channel_id": "espnargentina_0d12596b70",
       "name": "ESPN Argentina",
       "url": "https://ondemand.st/papi/tv/dlhd/149/playlist.m3u8"
+    },
+    {
+      "channel_id": "espnbrasil_1566b1307b",
+      "name": "ESPN Brasil",
+      "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
     },
     {
       "channel_id": "espndeportsus_f4ddbbf3e6",
@@ -110,14 +137,29 @@
       "url": "https://zekonew.newkso.ru/zeko/premium44/mono.m3u8"
     },
     {
+      "channel_id": "espnnewsus_f0f48972b4",
+      "name": "Espn News Us HD",
+      "url": "https://elif.eromaxe.com/zeynep/93us55espnews"
+    },
+    {
       "channel_id": "premiersports1ireland_af49cad3ff",
       "name": "Premier Sports 1 HD (ireland)",
       "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     },
     {
+      "channel_id": "premiersports1uk_7af800e3ec",
+      "name": "Premier Sports 1 HD [UK]",
+      "url": "http://fr01.spr24.net/24259/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
       "channel_id": "premiersports2ireland_270a3c035f",
       "name": "Premier Sports 2 HD (ireland)",
       "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps2"
+    },
+    {
+      "channel_id": "premiersports2uk_715a1e290b",
+      "name": "Premier Sports 2 HD [UK]",
+      "url": "http://fr01.spr24.net/24260/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "skysportsactionnfl_ad5ceff005",
@@ -135,19 +177,34 @@
       "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/824"
     },
     {
+      "channel_id": "sportusespnnews_e69563a403",
+      "name": "SPORT: US: ESPN News",
+      "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/823"
+    },
+    {
       "channel_id": "sportusespnu_32c54037cd",
       "name": "SPORT: US: ESPN U",
       "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/961"
     },
     {
       "channel_id": "skysportsactionuk_a8f1a6909a",
-      "name": "Sky Sports Action UK",
+      "name": "Sky Sports Action [UK]",
       "url": "https://ondemand.st/papi/tv/dlhd/37/playlist.m3u8"
     },
     {
+      "channel_id": "skysportscricket_bba4054601",
+      "name": "Sky Sports Cricket HEVC",
+      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukcric"
+    },
+    {
       "channel_id": "skysportsf1uk_23237e3b4d",
-      "name": "Sky Sports F1 UK",
+      "name": "Sky Sports F1 [UK]",
       "url": "https://ondemand.st/papi/tv/dlhd/60/playlist.m3u8"
+    },
+    {
+      "channel_id": "skysportsmainevent_cabaf4ca62",
+      "name": "Sky Sports Main Event",
+      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukmain"
     },
     {
       "channel_id": "sprtnlespnnederland1_af6003775b",
@@ -155,9 +212,24 @@
       "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/39149"
     },
     {
+      "channel_id": "sprtnlespnnederland2_39403aba75",
+      "name": "Sprt: NL: ESPN Nederland 2",
+      "url": "http://localiptv.site:85/CSiptv1230/Hsu378whWh28qAueh/39150"
+    },
+    {
       "channel_id": "sprtnlespnnederland3_ab89dbab5e",
       "name": "Sprt: NL: ESPN Nederland 3",
       "url": "http://localiptv.site:85/CSiptv1230/Hsu378whWh28qAueh/39151"
+    },
+    {
+      "channel_id": "sprtnlespnnederland4_df546ee34b",
+      "name": "Sprt: NL: ESPN Nederland 4",
+      "url": "http://localiptv.site:85/CSiptv1230/Hsu378whWh28qAueh/39152"
+    },
+    {
+      "channel_id": "sprtnlespnnederland5_f08f23f85b",
+      "name": "Sprt: NL: ESPN Nederland 5",
+      "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/39153"
     },
     {
       "channel_id": "supersportgrandstand_765fff610f",
@@ -170,166 +242,71 @@
       "url": "http://alternator.pro:80/live/Rozder276/Rozder27678/75452.ts"
     },
     {
-      "channel_id": "tvasports2_6d27230447",
-      "name": "TVA Sports 2 HD",
-      "url": "https://elif.eromaxe.com/zeynep/112ca56fg6hfetv2"
+      "channel_id": "btsportespnuk_befea68bf7",
+      "name": "BT Sport ESPN HD [UK]",
+      "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
-      "channel_id": "skysportstennisuk_d021c6c4de",
-      "name": "Sky Sports Tennis UK",
-      "url": "https://ondemand.st/papi/tv/dlhd/46/playlist.m3u8"
+      "channel_id": "espnpremiumar_eec582fc6b",
+      "name": "ESPN PREMIUM AR",
+      "url": "http://zonacero.lat:8080/OFpHbmFtYVJ3cjlGWjB6R08xRkpFdTlJQWNKWmlVOTBLSisvTHhGaktOcz0"
     },
     {
-      "channel_id": "tf1_54f1643535",
-      "name": "TF1",
-      "url": "http://localiptv.site:85/CSiptv1230/Hsu378whWh28qAueh/36063"
+      "channel_id": "espnpremiumopc2_74018efcab",
+      "name": "ESPN PREMIUM OPC2",
+      "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8"
     },
     {
-      "channel_id": "tf1france_2827f831e2",
-      "name": "TF1 France",
-      "url": "https://ondemand.st/papi/tv/dlhd/469/playlist.m3u8"
+      "channel_id": "laligaespanyolvsgetafeespn3strmx_5b4e2a93f9",
+      "name": "[LaLiga] Espanyol vs Getafe | ESPN 3 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?token=d80351262b56885ec032e41382988310f982485f-fa-1796047207-1795993207"
     },
     {
-      "channel_id": "bbcfirst_b3894b8053",
-      "name": "Bbc First",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/11962.m3u8"
+      "channel_id": "nflclevelandbrownsvslasvegasraid_fbb763cd8f",
+      "name": "[NFL] Cleveland Browns vs Las Vegas Raiders | ESPN 2 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=feb9010d07fabdd02578cc233a715b71f80701e4-5a-1796056209-1796002209"
     },
     {
-      "channel_id": "sportsnet360_074e9388a5",
-      "name": "Sportsnet 360 FHD",
-      "url": "https://elif.eromaxe.com/zeynep/8600ca956666sn3"
+      "channel_id": "nfltampabaybuccaneersvscarolinap_7a1c98934d",
+      "name": "[NFL] Tampa Bay Buccaneers vs Carolina Panthers | ESPN 2 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=eaaf4d3dc8bcf65146792944179a445cf6a29399-75-1796047211-1795993211"
     },
     {
-      "channel_id": "sportsneteast_64fe267cf3",
-      "name": "Sportsnet East FHD",
-      "url": "https://elif.eromaxe.com/zeynep/8600ca956666sne"
+      "channel_id": "serieacagliarivsacmilanespn2strm_959b5e5614",
+      "name": "[Serie A] Cagliari vs AC Milan | ESPN 2 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=8b617f1c72cb23de59fee07d0b3a6e3ec8f6bebb-4e-1796047208-1795993208"
     },
     {
-      "channel_id": "sportsnetontario_bcc8c9d115",
-      "name": "Sportsnet Ontario FHD",
-      "url": "https://elif.eromaxe.com/zeynep/8600ca956666snon"
+      "channel_id": "serieacagliarivsacmilanespn2arst_e1c57ebd7b",
+      "name": "[Serie A] Cagliari vs AC Milan | ESPN 2 AR (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=8038072db0a9031c066f09c322d21f78bd255bb2-44-1796047208-1795993208"
     },
     {
-      "channel_id": "sportsnetpacific_20ebffafcf",
-      "name": "Sportsnet Pacific FHD",
-      "url": "https://elif.eromaxe.com/zeynep/8600ca956666snp"
+      "channel_id": "seriealeccevsatalantaespn2strmxh_015633e3c6",
+      "name": "[Serie A] Lecce vs Atalanta | ESPN 2 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=8e086c358d0f4130c5d0b03feda6f16aa4d3cbb6-91-1796047207-1795993207"
     },
     {
-      "channel_id": "sportsnetwest_807a7763e9",
-      "name": "Sportsnet West FHD",
-      "url": "https://elif.eromaxe.com/zeynep/8600ca956666snw"
+      "channel_id": "seriealeccevsatalantaespn2arstrm_407d960031",
+      "name": "[Serie A] Lecce vs Atalanta | ESPN 2 AR (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn2ar/index.m3u8?token=818ac107d942cf1ff2941c00a7bbbf4153f4994b-79-1796047208-1795993208"
     },
     {
-      "channel_id": "skysportsfootballuk_c435100ecc",
-      "name": "Sky Sports Football UK",
-      "url": "https://linear027-gb-dash1-prd-ak.cdn.skycdp.com/016a/Content/DASH_003_720_120/Live/channel(skysportsfootball)/manifest_720.mpd"
+      "channel_id": "superliggztepevstrabzonsporespn5_b00f66c5d2",
+      "name": "[Super Lig] G\u00f6ztepe vs Trabzonspor | ESPN 5 (STRMXHD)",
+      "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=cc99784aacc55a5fc40145d948a2ec4f8ac367c7-0f-1796047210-1795993210"
     },
     {
-      "channel_id": "s4cuk_72477da7d8",
-      "name": "S4C UK",
-      "url": "https://dokko1new.newkso.ru/dokko1/premium670/mono.m3u8"
-    },
-    {
-      "channel_id": "uks4c_b39a4da9c4",
-      "name": "|UK| S4C \u1d34\u1d30",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/124177.m3u8"
-    },
-    {
-      "channel_id": "eurosport1_e0a1b8b5c2",
-      "name": "Eurosport 1 HD",
-      "url": "https://elif.eromaxe.com/zeynep/66it545666s56es1"
-    },
-    {
-      "channel_id": "eurosport2_6cde969608",
-      "name": "Eurosport 2 HD",
-      "url": "https://elif.eromaxe.com/zeynep/66fr13546s56es2"
-    },
-    {
-      "channel_id": "premiersportsireland1_d0af56d369",
-      "name": "Premier Sports Ireland 1",
-      "url": "https://ddy6new.newkso.ru/ddy6/premium771/mono.m3u8"
-    },
-    {
-      "channel_id": "premiersportsireland2_c0a74364b1",
-      "name": "Premier Sports Ireland 2",
-      "url": "https://zekonew.newkso.ru/zeko/premium799/mono.m3u8"
-    },
-    {
-      "channel_id": "sportukpremiersports_af059996a0",
-      "name": "SPORT: UK: Premier Sports",
-      "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/772"
-    },
-    {
-      "channel_id": "skysports1de_2fc794cbc2",
-      "name": "Sky Sports 1 DE",
-      "url": "https://ondemand.st/papi/tv/dlhd/240/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysports2de_01292d4a4e",
-      "name": "Sky Sports 2 DE",
-      "url": "https://ondemand.st/papi/tv/dlhd/241/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportf1italy_aff5916009",
-      "name": "Sky Sport F1 Italy",
-      "url": "https://ondemand.st/papi/tv/dlhd/577/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportmotogpitaly_47a99a7e49",
-      "name": "Sky Sport MotoGP Italy",
-      "url": "https://ondemand.st/papi/tv/dlhd/575/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportbundesliga1_94e78b99a8",
-      "name": "Sky Sport Bundesliga 1 HD",
-      "url": "https://ondemand.st/papi/tv/dlhd/558/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportbundesliga2_f105f89c23",
-      "name": "Sky Sport Bundesliga 2",
-      "url": "https://ondemand.st/papi/tv/dlhd/946/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportbundesliga3_b06897846e",
-      "name": "Sky Sport Bundesliga 3",
-      "url": "https://ondemand.st/papi/tv/dlhd/947/playlist.m3u8"
+      "channel_id": "beinsports1_783353cb04",
+      "name": "Bein Sports 1 HD",
+      "url": "https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd"
     }
   ],
   "inactive_channels": [
     {
-      "channel_id": "sportsnetone_cc2cc18160",
-      "name": "Sportsnet One",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135277.m3u8"
-    },
-    {
-      "channel_id": "sportsnetworld_70367a3b3d",
-      "name": "Sportsnet World",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/135279.m3u8"
-    },
-    {
-      "channel_id": "tsn2_86e59f3fe7",
-      "name": "TSN 2 HD",
-      "url": "http://40.160.24.55/TSN_2/index.m3u8"
-    },
-    {
-      "channel_id": "tsn3_c09e31a771",
-      "name": "TSN 3 HD",
-      "url": "http://40.160.24.55/TSN_3/index.m3u8"
-    },
-    {
-      "channel_id": "tsn5_1c61c6c75c",
-      "name": "TSN 5",
-      "url": "http://40.160.24.55/TSN_5/index.m3u8"
-    },
-    {
-      "channel_id": "beinsportsmax9_8de393381e",
-      "name": "beIN Sports MAX 9",
-      "url": "https://ch.iptvmate.net/268c2326a223b2509f9973b93ee4afdb.m3u8"
-    },
-    {
-      "channel_id": "beinsportsmax8_5534db5d8c",
-      "name": "beIN Sports Max 8",
-      "url": "https://ch.iptvmate.net/13e3f5f135aa5b6da6bbd5bca9892faf.m3u8"
+      "channel_id": "skysportspremierleague_af8bf1c363",
+      "name": "Sky Sports Premier League",
+      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
     },
     {
       "channel_id": "espnclassic_11f4281053",
@@ -369,7 +346,7 @@
     {
       "channel_id": "btsportespn_b7a02fe9ed",
       "name": "BT SPORT ESPN",
-      "url": "http://1.qqtv.nl:8080/live/qqtv2qqtv2/UTibNqVKFI2/265923.ts"
+      "url": "http://landiptv.live:8080/EDGARDO/203040/138284"
     },
     {
       "channel_id": "btsportespnuhd_baafc5de43",
@@ -379,12 +356,12 @@
     {
       "channel_id": "dstvsupersportgrandstand_d820fc04b2",
       "name": "DSTV SuperSport Grandstand",
-      "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/115582"
+      "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/115571"
     },
     {
       "channel_id": "dstvsupersportrugby_0423319b46",
       "name": "DSTV SuperSport Rugby",
-      "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/115592"
+      "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/115606"
     },
     {
       "channel_id": "espn2livetv_8e9d6e827e",
@@ -402,9 +379,29 @@
       "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_Live_TV&token=14db82fb14db82fb14db82fb14db82fb"
     },
     {
+      "channel_id": "espnnews_9492709a5c",
+      "name": "ESPN News FHD",
+      "url": "http://clientbox.tv:80/dS9UVq4chH87174/uPuCyuP0Xn/10710"
+    },
+    {
       "channel_id": "espnnewslivetv_f7e6fbb036",
       "name": "ESPN News Live TV",
       "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_News_Live_TV&token=8a168ca38a168ca38a168ca38a168ca3"
+    },
+    {
+      "channel_id": "espnsecnetwork_599e29630c",
+      "name": "ESPN Sec Network HD",
+      "url": "http://clientbox.tv:80/dS9UVq4chH87174/uPuCyuP0Xn/15286"
+    },
+    {
+      "channel_id": "espnlonghornnetwork_6fa5c0fd08",
+      "name": "Espn Longhorn Network",
+      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/33018.m3u8"
+    },
+    {
+      "channel_id": "foxsports1us_dad96a1b11",
+      "name": "FOX SPORTS 1 US",
+      "url": "http://rhsbjv7k.tvclub.xyz/iptv/FAGK589PV9BQAG/7322/index.m3u8"
     },
     {
       "channel_id": "foxsports1usa_02452e2d92",
@@ -422,14 +419,14 @@
       "url": "https://ch.iptvmate.net/cf5ddcc08f1d9aaa26c546c4c02973c7.m3u8"
     },
     {
-      "channel_id": "premiersports1uk_7af800e3ec",
-      "name": "Premier Sports 1 UK",
-      "url": "https://ott.udptv.xyz/stream/skyie/premiersports1/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664"
+      "channel_id": "premiersports1_6f4ceb39fb",
+      "name": "Premier Sports 1 HD",
+      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/300847.m3u8"
     },
     {
-      "channel_id": "premiersports2uk_715a1e290b",
-      "name": "Premier Sports 2 UK",
-      "url": "https://ott.udptv.xyz/stream/skyie/premiersports2/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664"
+      "channel_id": "premiersports2_d41e40bea1",
+      "name": "Premier Sports 2 HD",
+      "url": "https://ott.udptv.net/stream/iptv/premiersports2/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664"
     },
     {
       "channel_id": "safdstvsupersportgrandstandl_8f9d707511",
@@ -477,11 +474,6 @@
       "url": "http://landiptv.live:8080/EDGARDO/203040/128428"
     },
     {
-      "channel_id": "sportskysportsarena_1b7f17ebd1",
-      "name": "SPORT: Sky Sports Arena HD",
-      "url": "http://landiptv.live:8080/EDGARDO/203040/93234"
-    },
-    {
       "channel_id": "sportskysportscricket_958ce061a7",
       "name": "SPORT: Sky Sports Cricket HD",
       "url": "http://landiptv.live:8080/EDGARDO/203040/74772"
@@ -497,19 +489,9 @@
       "url": "http://landiptv.live:8080/EDGARDO/203040/91444"
     },
     {
-      "channel_id": "sportusespnnews_e69563a403",
-      "name": "SPORT: US: ESPN News",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/823"
-    },
-    {
-      "channel_id": "skysportsarenauk_14dd7bb512",
-      "name": "Sky Sports Arena UK",
-      "url": "https://webhdrunns.mizhls.ru/lb/premium36/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
-    },
-    {
       "channel_id": "skysportscricketuk_d1f8b99bf9",
-      "name": "Sky Sports Cricket UK",
-      "url": "https://ott.udptv.xyz/stream/skyuk/skysportscricket/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664"
+      "name": "Sky Sports Cricket [UK]",
+      "url": "http://fr01.spr24.net/24233/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "skysportsf1uhduk_1e58419274",
@@ -523,28 +505,53 @@
     },
     {
       "channel_id": "skysportsmaineventuk_1a60d19bb8",
-      "name": "Sky Sports Main Event UK",
-      "url": "https://ott.udptv.xyz/stream/skyuk/skysportsmainevent/master.m3u8?u=cocked&p=dd0abb52723d22acc0f97fe0336480feaa88a37ecda55a138a8d5e0ee14b0664"
-    },
-    {
-      "channel_id": "sprtnlespnnederland2_39403aba75",
-      "name": "Sprt: NL: ESPN Nederland 2",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/39150"
-    },
-    {
-      "channel_id": "sprtnlespnnederland4_df546ee34b",
-      "name": "Sprt: NL: ESPN Nederland 4",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/39152"
-    },
-    {
-      "channel_id": "sprtnlespnnederland5_f08f23f85b",
-      "name": "Sprt: NL: ESPN Nederland 5",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/39153"
+      "name": "Sky Sports Main Event [UK]",
+      "url": "http://fr01.spr24.net/24225/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "supersportcricket_3e8d9c238b",
       "name": "SuperSport Cricket",
       "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium368%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportfootball_a03405b12c",
+      "name": "SuperSport Football",
+      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium56%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportlaliga_5e9d6ea157",
+      "name": "SuperSport LaLiga",
+      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fddy6new.newkso.ru%2Fddy6%2Fpremium415%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportmotorsport_f85de44261",
+      "name": "SuperSport Motorsport",
+      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium424%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportpsl_7cacb44343",
+      "name": "SuperSport PSL",
+      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium413%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportpremierleague_04dd4e9334",
+      "name": "SuperSport Premier League",
+      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fddy6new.newkso.ru%2Fddy6%2Fpremium414%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
+    },
+    {
+      "channel_id": "supersportrugbylivetv_1c9509fe2b",
+      "name": "SuperSport Rugby Live TV",
+      "url": "https://bee.188766.xyz/bee?id=beesport&pid=SuperSport_Rugby_Live_TV&token=66973824669738246697382466973824"
+    },
+    {
+      "channel_id": "ukbtsportespn_c3edcd3b0c",
+      "name": "UK@ BT Sport Espn HD",
+      "url": "http://izgemma.ddns.net:8000/office/QazWsxEdc/10759"
+    },
+    {
+      "channel_id": "ukskysportsactionbackup_e57b7f4dc8",
+      "name": "UK@ Sky Sports Action (Backup)",
+      "url": "http://izgemma.ddns.net:8000/office/QazWsxEdc/38018"
     }
   ]
 }
