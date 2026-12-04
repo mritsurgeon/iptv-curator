@@ -1,53 +1,65 @@
 {
-  "generated_at_utc": "2026-12-02T21:56:29.127033+00:00",
-  "total_channels": 2001,
+  "generated_at_utc": "2026-12-04T02:01:19.613253+00:00",
+  "total_channels": 2383,
   "by_verification_status": {
-    "working": 168,
-    "auth_required": 448,
-    "inactive": 1385
+    "working": 281,
+    "auth_required": 621,
+    "inactive": 1481
   },
   "by_sport": {
-    "Tennis": 414,
-    "Combat Sports": 779,
-    "Football": 1180,
-    "Motorsport": 557,
-    "Cricket": 126,
-    "Rugby": 307,
-    "Multi-Sport": 78
+    "Football": 1285,
+    "Motorsport": 585,
+    "Rugby": 339,
+    "Combat Sports": 859,
+    "Tennis": 464,
+    "Cricket": 140,
+    "Multi-Sport": 208
   },
   "by_language": {
-    "English": 1012,
-    "English + Other": 26,
-    "Other Language": 10,
-    "Unknown": 953
+    "English": 1083,
+    "English + Other": 28,
+    "Unknown": 1228,
+    "Other Language": 44
   },
   "by_broadcaster": {
-    "ESPN": 182,
-    "Tennis Channel": 26,
-    "beIN Sports": 227,
-    "Fox Sports": 48,
-    "Unspecified": 948,
     "CBS Sports": 5,
-    "Sky Sports": 195,
+    "Fox Sports": 48,
+    "Sky Sports": 197,
+    "Tennis Channel": 26,
+    "Willow Cricket": 6,
+    "beIN Sports": 271,
+    "ESPN": 197,
+    "Unspecified": 1234,
     "Premier Sports": 44,
     "NBC Sports": 7,
-    "TNT Sports": 60,
+    "DAZN": 130,
     "TSN": 6,
-    "SuperSport": 51,
+    "TNT Sports": 61,
+    "Eurosport": 82,
+    "SuperSport": 52,
     "ITV Sport": 5,
-    "Willow Cricket": 6,
-    "DAZN": 126,
-    "Sportsnet": 10,
-    "Eurosport": 55
+    "Sportsnet": 12
   },
-  "auth_required_count": 448,
-  "inactive_count": 1385,
+  "auth_required_count": 621,
+  "inactive_count": 1481,
   "review_candidates": [
     {
-      "channel_id": "denslearningknowledgedenstv_5dfb568f8f",
-      "name": "Dens Learning & Knowledge (DensTV)",
-      "score": 0.0,
+      "channel_id": "bicolor_b4f0c2e8f0",
+      "name": "Bicolor+ (720p)",
+      "score": 59.6,
       "language": "Unknown"
+    },
+    {
+      "channel_id": "africa24sport_521ee31d09",
+      "name": "Africa 24 Sport (1080p)",
+      "score": 59.1,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "canalgolf_b61c708240",
+      "name": "Canal+ Golf",
+      "score": 57.1,
+      "language": "Other Language"
     }
   ],
   "auth_required_channels": [
@@ -62,24 +74,29 @@
       "url": "http://89.187.179.148:826/1368/gXwiagaXda/96965"
     },
     {
-      "channel_id": "btsportespnuk_befea68bf7",
-      "name": "BT Sport ESPN HD [UK]",
-      "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
+      "channel_id": "discovery_c2c45258cc",
+      "name": "Discovery",
+      "url": "http://fr01.spr24.net/22340/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "710espnseattlekiro_26990db803",
+      "name": "710 ESPN Seattle \u2013 KIRO",
+      "url": "http://14013.live.streamtheworld.com:80/KIROAM_SC"
+    },
+    {
+      "channel_id": "710espnseattlekirofmhd2_fa6577f5fb",
+      "name": "710 ESPN Seattle \u2013 KIRO-FM-HD2",
+      "url": "http://14533.live.streamtheworld.com:80/KIROAMAAC_SC"
     },
     {
       "channel_id": "beinsports1_783353cb04",
-      "name": "Bein Sports 1_",
+      "name": "BEIN SPORTS 1",
       "url": "https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd"
     },
     {
-      "channel_id": "beinsports2_7a020b2003",
-      "name": "Bein Sports 2",
-      "url": "https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd"
-    },
-    {
-      "channel_id": "beinsports3_c282f9f33f",
-      "name": "Bein Sports 3",
-      "url": "https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd"
+      "channel_id": "btsportespnuk_befea68bf7",
+      "name": "BT Sport ESPN HD [UK]",
+      "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "espn1_f5f8698152",
@@ -100,6 +117,11 @@
       "channel_id": "espn1us_52e9173492",
       "name": "ESPN 1 US",
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn"
+    },
+    {
+      "channel_id": "espn2br_1a9e413686",
+      "name": "ESPN 2 HD BR",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19061/index.m3u8"
     },
     {
       "channel_id": "espn2nl_bf4288c47a",
@@ -137,6 +159,16 @@
       "url": "https://ondemand.st/papi/tv/dlhd/928/playlist.m3u8"
     },
     {
+      "channel_id": "espn6br_6f4ea07069",
+      "name": "ESPN 6 HD BR",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19057/index.m3u8"
+    },
+    {
+      "channel_id": "espn7hd_8487d1deab",
+      "name": "ESPN 7HD",
+      "url": "http://181.188.216.5:18000/play/a0i6/index.m3u8"
+    },
+    {
       "channel_id": "espnargentina_0d12596b70",
       "name": "ESPN Argentina",
       "url": "https://ondemand.st/papi/tv/dlhd/149/playlist.m3u8"
@@ -145,6 +177,11 @@
       "channel_id": "espnbrasil_1566b1307b",
       "name": "ESPN Brasil",
       "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
+    },
+    {
+      "channel_id": "espnco_3c6b908782",
+      "name": "ESPN CO",
+      "url": "http://181.188.216.5:18000/play/a0nv/index.m3u8"
     },
     {
       "channel_id": "espndeportsus_f4ddbbf3e6",
@@ -170,6 +207,11 @@
       "channel_id": "espnus_5cb006ed37",
       "name": "ESPN HD US",
       "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19156/index.m3u8"
+    },
+    {
+      "channel_id": "espnhonolulukkea_4c58ca6e97",
+      "name": "ESPN Honolulu \u2013 KKEA",
+      "url": "http://16643.live.streamtheworld.com:80/KKEAAM_AAC_SC"
     },
     {
       "channel_id": "espnnewsus_f0f48972b4",
@@ -202,14 +244,49 @@
       "url": "https://ddy6new.newkso.ru/ddy6/premium149/mono.m3u8"
     },
     {
+      "channel_id": "espnnewsusa_8d57edd596",
+      "name": "Espn News HD USA",
+      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/19154/index.m3u8"
+    },
+    {
+      "channel_id": "foxsportsnewsau_1f8999f1e2",
+      "name": "FOX SPORTS NEWS (AU)",
+      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/6119/index.m3u8"
+    },
+    {
+      "channel_id": "foxsports505au_297bab3307",
+      "name": "FOX Sports 505 AU",
+      "url": "https://ondemand.st/papi/tv/dlhd/823/playlist.m3u8"
+    },
+    {
       "channel_id": "foxsports506au_cc5ec2cf17",
-      "name": "Fox Sports 506 HD AU",
-      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19143/index.m3u8"
+      "name": "FOX Sports 506 AU",
+      "url": "https://ondemand.st/papi/tv/dlhd/824/playlist.m3u8"
+    },
+    {
+      "channel_id": "foxsports1mx_70cda7292d",
+      "name": "Fox Sports 1 MX",
+      "url": "https://ondemand.st/papi/tv/dlhd/929/playlist.m3u8"
+    },
+    {
+      "channel_id": "foxsports1usa_02452e2d92",
+      "name": "Fox Sports 1 USA",
+      "url": "https://ondemand.st/papi/tv/dlhd/39/playlist.m3u8"
+    },
+    {
+      "channel_id": "hkfoxsports1asia_e56f23448e",
+      "name": "HK | Fox Sports 1 Asia",
+      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
     },
     {
       "channel_id": "itv4uk_b24510237a",
-      "name": "ITV 4 [UK]",
-      "url": "http://fr01.spr24.net/15812/index.m3u8?token=BQF9PmuRpcxUqR"
+      "name": "ITV 4 UK",
+      "url": "https://ondemand.st/papi/tv/dlhd/353/playlist.m3u8"
+    },
+    {
+      "channel_id": "itv41uk_9a8c04907d",
+      "name": "ITV4 +1 UK",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
     },
     {
       "channel_id": "premiersports1_6f4ceb39fb",
@@ -222,6 +299,11 @@
       "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     },
     {
+      "channel_id": "premiersports150uk_e75e56b05d",
+      "name": "Premier Sports 1 HD 50 UK",
+      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/2160/index.m3u8"
+    },
+    {
       "channel_id": "premiersports1uk_7af800e3ec",
       "name": "Premier Sports 1 HD [UK]",
       "url": "http://fr01.spr24.net/24259/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -230,82 +312,12 @@
       "channel_id": "premiersports2ireland_270a3c035f",
       "name": "Premier Sports 2 HD (ireland)",
       "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps2"
-    },
-    {
-      "channel_id": "premiersports2uk_715a1e290b",
-      "name": "Premier Sports 2 HD [UK]",
-      "url": "http://fr01.spr24.net/24260/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "skysportsactionnfl_ad5ceff005",
-      "name": "SKY Sports Action / NFL SD",
-      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukac"
-    },
-    {
-      "channel_id": "sportusespn1_1bc4e9838e",
-      "name": "SPORT: US: ESPN 1",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/960"
-    },
-    {
-      "channel_id": "sportusespn2_20d72a8499",
-      "name": "SPORT: US: ESPN 2",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/824"
-    },
-    {
-      "channel_id": "sportusespnnews_e69563a403",
-      "name": "SPORT: US: ESPN News",
-      "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/823"
-    },
-    {
-      "channel_id": "sportusespnu_32c54037cd",
-      "name": "SPORT: US: ESPN U",
-      "url": "http://localiptv.site:85/FlexAdult/a38DUGGhFc/961"
-    },
-    {
-      "channel_id": "skysportsactionuk_a8f1a6909a",
-      "name": "Sky Sports Action HD UK",
-      "url": "https://ondemand.st/papi/tv/dlhd/37/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportscricket_bba4054601",
-      "name": "Sky Sports Cricket HD",
-      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukcric"
-    },
-    {
-      "channel_id": "skysportscricketuk_d1f8b99bf9",
-      "name": "Sky Sports Cricket HD UK",
-      "url": "http://8a94bd8e.amazzin.pw/iptv/V57A5TWNAYHS5G/7343/index.m3u8"
-    },
-    {
-      "channel_id": "skysportsf1uk_23237e3b4d",
-      "name": "Sky Sports F1 UK_",
-      "url": "https://ondemand.st/papi/tv/dlhd/60/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportsmainevent_cabaf4ca62",
-      "name": "Sky Sports Main Event HD",
-      "url": "https://7pal.short.gy/skspmaine"
-    },
-    {
-      "channel_id": "skysportsmaineventuk_1a60d19bb8",
-      "name": "Sky Sports Main Event HD UK",
-      "url": "http://8a94bd8e.amazzin.pw/iptv/V57A5TWNAYHS5G/7337/index.m3u8"
-    },
-    {
-      "channel_id": "skysportspremierleagueuk_f07e5a0c07",
-      "name": "Sky Sports Premier League HD UK",
-      "url": "http://8a94bd8e.amazzin.pw/iptv/V57A5TWNAYHS5G/7335/index.m3u8"
-    },
-    {
-      "channel_id": "sprtnlespnnederland1_af6003775b",
-      "name": "Sprt: NL: ESPN Nederland 1",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/39149"
     }
   ],
   "inactive_channels": [
     {
       "channel_id": "skysportspremierleague_af8bf1c363",
-      "name": "Sky Sports Premier League HD",
+      "name": "SKY SPORTS PREMIER LEAGUE",
       "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
     },
     {
@@ -354,9 +366,89 @@
       "url": "http://1.qqtv.nl:8080/live/qqtv2qqtv2/UTibNqVKFI2/395599.ts"
     },
     {
+      "channel_id": "1005espnmadison_98cc6dd670",
+      "name": "100.5 ESPN Madison",
+      "url": "http://stream.abacast.net/direct/goodkarma-wtlxfmaac-ibc2"
+    },
+    {
+      "channel_id": "101espn_1c7506f5e7",
+      "name": "101 ESPN",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WXOSFMAAC.aac"
+    },
+    {
+      "channel_id": "1011espnpeoria_cd388a4cad",
+      "name": "101.1 ESPN Peoria",
+      "url": "https://ice24.securenetsystems.net/WZPN"
+    },
+    {
+      "channel_id": "1035espnsouthernillinoiswxlt_1f83c90d88",
+      "name": "103.5 ESPN Southern Illinois \u2013 WXLT",
+      "url": "http://ice23.securenetsystems.net/WXLT"
+    },
+    {
+      "channel_id": "1045theteamespnradio_187c959315",
+      "name": "104.5 The Team ESPN Radio",
+      "url": "https://live.amperwave.net/manifest/townsquare-wtmmfmaac-hlsc3.m3u8"
+    },
+    {
+      "channel_id": "1050espndecatur_1b7d61ca16",
+      "name": "1050 ESPN Decatur",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WDZAMAAC.aac"
+    },
+    {
+      "channel_id": "1230espn_d6a631da56",
+      "name": "1230 ESPN",
+      "url": "https://live.amperwave.net/manifest/townsquare-kexoamaac-hlsc3.m3u8"
+    },
+    {
+      "channel_id": "1460espnyakima_fdf87035df",
+      "name": "1460 ESPN Yakima",
+      "url": "https://live.amperwave.net/manifest/townsquare-kutiamaac-hlsc3.m3u8"
+    },
+    {
+      "channel_id": "1500espnkstp_e5f2b32d88",
+      "name": "1500 ESPN (KSTP)",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
+    },
+    {
       "channel_id": "3pmsupersportgrandstand_b90dbe04ec",
       "name": "3PM: SuperSport Grandstand",
       "url": "http://starott.vip:8080/HK63Ukja4y36/BXhr8vneDEPs/115576"
+    },
+    {
+      "channel_id": "540espnmilwaukee_65be886fd3",
+      "name": "540 ESPN Milwaukee",
+      "url": "https://live.wostreaming.net/manifest/goodkarma-wktifmaac-hlsc2.m3u8"
+    },
+    {
+      "channel_id": "600espnelpaso_2c165e2ddd",
+      "name": "600 ESPN El Paso",
+      "url": "https://live.amperwave.net/manifest/townsquare-krodamaac-hlsc3.m3u8"
+    },
+    {
+      "channel_id": "700espn_efbc14e3b4",
+      "name": "700 ESPN",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KXLXAMAAC_SC"
+    },
+    {
+      "channel_id": "710espn_3205571f55",
+      "name": "710 ESPN",
+      "url": "https://bonneville.cdnstream1.com/2642_48.aac?aw_0_1st.playerid=Tuner"
+    },
+    {
+      "channel_id": "730thegameespncharlotte_5452690baf",
+      "name": "730 The Game ESPN Charlotte",
+      "url": "https://ice10.securenetsystems.net/WZGV"
+    },
+    {
+      "channel_id": "850espnclevelandwknr_c7009d53f8",
+      "name": "850 ESPN Cleveland \u2013 WKNR",
+      "url": "http://3.82.160.137/goodkarma-wknramaac-ibc2?session-id=2de8f474f4934446168ca740fa13b868"
+    },
+    {
+      "channel_id": "860espn_8b064f1001",
+      "name": "860 ESPN",
+      "url": "https://ais-sa1.streamon.fm/7796_96k.aac"
     },
     {
       "channel_id": "afssespn2_06b58f363f",
@@ -384,6 +476,16 @@
       "url": "http://m3u.hydr0.io:25461/live/RENO87/AaBbCc54321/528.m3u8"
     },
     {
+      "channel_id": "btsportsespn_474415eb79",
+      "name": "BT Sports ESPN HD",
+      "url": "http://xc1.asmhosting.solutions:80/live/555555555/555555555/12123.m3u8"
+    },
+    {
+      "channel_id": "brasilfoxsports1_0e7e0657ec",
+      "name": "Brasil | FOX Sports 1",
+      "url": "http://iptv.wtf:80/live/arqxoxjd/ba6626FuzH/19523.m3u8"
+    },
+    {
       "channel_id": "brazilespnbr_d2e10e3db5",
       "name": "Brazil ESPN HD BR",
       "url": "http://rhsbjv7k.tvclub.xyz/iptv/FAGK589PV9BQAG/19056/index.m3u8"
@@ -409,149 +511,59 @@
       "url": "http://skyott.pro:8080/Dh37373dhd/NXt1ugv7bV/1134"
     },
     {
+      "channel_id": "espnmexico3_21b0b883da",
+      "name": "ESPN  Mexico 3 SD",
+      "url": "http://cineflex.cc:8080/live/65dq6ypreq61/X7d5ABLWdsE5/f8fc0582-34ec-435b-9ca0-31d8ffbbf2c0.m3u8"
+    },
+    {
+      "channel_id": "espnhq_87dfcd2252",
+      "name": "ESPN + HQ",
+      "url": "http://iptv.wtf:80/live/arqxoxjd/ba6626FuzH/11337.m3u8"
+    },
+    {
+      "channel_id": "espn12201470kmal_703577b3c3",
+      "name": "ESPN 1220/1470 \u2013 KMAL",
+      "url": "http://ice23.securenetsystems.net/KGIR"
+    },
+    {
+      "channel_id": "espn1240wton_5714d9516d",
+      "name": "ESPN 1240 \u2013 WTON",
+      "url": "http://ice7.securenetsystems.net/WTONAM"
+    },
+    {
+      "channel_id": "espn1490wsww_8288d48a7b",
+      "name": "ESPN 1490 \u2013 WSWW",
+      "url": "http://espn.edge-1.cis.abacast.net/espn-network-cloud.m3u8"
+    },
+    {
+      "channel_id": "espn1510amkcte_10fd71cc1e",
+      "name": "ESPN 1510 AM \u2013 KCTE",
+      "url": "http://34.83.135.79/unionbroadcasting-kcteamaac-ibc2?session-id=98ef83f8e1c5a0a78a26905e175f1fd6"
+    },
+    {
+      "channel_id": "espn2full_37fa9256a7",
+      "name": "ESPN 2 Full HD",
+      "url": "http://iptv.wtf:80/live/arqxoxjd/ba6626FuzH/16262.m3u8"
+    },
+    {
+      "channel_id": "espn260fps_85429f0101",
+      "name": "ESPN 2 HD [60 FPS]",
+      "url": "http://iptv.wtf:80/live/arqxoxjd/ba6626FuzH/20173.m3u8"
+    },
+    {
+      "channel_id": "espn2hq_7ef32d0b13",
+      "name": "ESPN 2 HQ",
+      "url": "http://iptv.wtf:80/live/arqxoxjd/ba6626FuzH/11336.m3u8"
+    },
+    {
       "channel_id": "espn2livetv_8e9d6e827e",
       "name": "ESPN 2 Live TV",
       "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_2_Live_TV&token=88a1566e88a1566e88a1566e88a1566e"
     },
     {
-      "channel_id": "espnuhd_4754547af8",
-      "name": "ESPN 4K UHD",
-      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/2518130.m3u8"
-    },
-    {
-      "channel_id": "espn8theocho_5ec28fb71e",
-      "name": "ESPN 8: The Ocho",
-      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/2521995.m3u8"
-    },
-    {
-      "channel_id": "espnextra_0892c6ad90",
-      "name": "ESPN EXTRA",
-      "url": "http://216.155.91.47:8000/play/a0r6/index.m3u8"
-    },
-    {
-      "channel_id": "espnlivetv_b4880737d5",
-      "name": "ESPN Live TV",
-      "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_Live_TV&token=14db82fb14db82fb14db82fb14db82fb"
-    },
-    {
-      "channel_id": "espnnba_2bc30f01ca",
-      "name": "ESPN NBA",
-      "url": "http://rhsbjv7k.tvclub.xyz/iptv/FAGK589PV9BQAG/19156/index.m3u8"
-    },
-    {
-      "channel_id": "espnnews_9492709a5c",
-      "name": "ESPN News HD",
-      "url": "http://clientbox.tv:80/dS9UVq4chH87174/uPuCyuP0Xn/10710"
-    },
-    {
-      "channel_id": "espnnewslivetv_f7e6fbb036",
-      "name": "ESPN News Live TV",
-      "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_News_Live_TV&token=8a168ca38a168ca38a168ca38a168ca3"
-    },
-    {
-      "channel_id": "espnpremiumopc3_6e33a38c4b",
-      "name": "ESPN PREMIUM OPC3",
-      "url": "http://liketv.xyz:80/live/alerua5897/24681012/7247.m3u8"
-    },
-    {
-      "channel_id": "espnsecnetwork_599e29630c",
-      "name": "ESPN Sec Network HD",
-      "url": "http://clientbox.tv:80/dS9UVq4chH87174/uPuCyuP0Xn/15286"
-    },
-    {
-      "channel_id": "espnlonghornnetwork_6fa5c0fd08",
-      "name": "Espn Longhorn Network",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/33018.m3u8"
-    },
-    {
-      "channel_id": "foxsports505au_297bab3307",
-      "name": "FOX Sports 505 AU",
-      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fwindnew.newkso.ru%2Fwind%2Fpremium823%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
-    },
-    {
-      "channel_id": "foxsports1full_601a3d4e74",
-      "name": "Fox Sports 1 FULL HD",
-      "url": "https://ch.iptvmate.net/ce7960c91143b7767fe421fd40314fb2.m3u8"
-    },
-    {
-      "channel_id": "foxsports1us_dad96a1b11",
-      "name": "Fox Sports 1 HD US",
-      "url": "http://rhsbjv7k.tvclub.xyz/iptv/FAGK589PV9BQAG/7322/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports1usa_02452e2d92",
-      "name": "Fox Sports 1 USA",
-      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium39%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
-    },
-    {
-      "channel_id": "foxsports503au_20ca766257",
-      "name": "Fox Sports 503 HD AU",
-      "url": "http://drewlive24.duckdns.org:4123?url=https%3A%2F%2Fzekonew.newkso.ru%2Fzeko%2Fpremium821%2Fmono.m3u8&data=T3JpZ2luPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5enxSZWZlcmVyPWh0dHBzOi8vZm9yY2VkdG9wbGF5Lnh5ei98VXNlci1hZ2VudD1Nb3ppbGxhLzUuMCAoV2luZG93cyBOVCAxMC4wOyBXaW42NDsgeDY0OyBydjoxMzkuMCkgR2Vja28vMjAxMDAxMDEgRmlyZWZveC8xMzkuMA%3D%3D"
-    },
-    {
-      "channel_id": "itv4_6b780ea469",
-      "name": "ITV4",
-      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/1783480.m3u8"
-    },
-    {
-      "channel_id": "mysastrofoxsports1_69931734ce",
-      "name": "MYS | Astro Fox Sports 1 FHD",
-      "url": "http://b1g.ooo:80/live/Ada/Ada/57512.m3u8"
-    },
-    {
-      "channel_id": "nbcsportsboston_c1d773f6a8",
-      "name": "NBC Sports Boston HD",
-      "url": "http://clientbox.tv:80/dS9UVq4chH87174/uPuCyuP0Xn/111251"
-    },
-    {
-      "channel_id": "nlespnsports1_e84ffb8345",
-      "name": "NL| ESPN SPORTS 1 FHD",
-      "url": "http://extraott.com:80/live/7921751389/6097373662/3308.m3u8"
-    },
-    {
-      "channel_id": "nlespnsports2_5046c1bc83",
-      "name": "NL| ESPN SPORTS 2 FHD",
-      "url": "http://extraott.com:80/live/7921751389/6097373662/3307.m3u8"
-    },
-    {
-      "channel_id": "nlespnsports3_e474d7a5ef",
-      "name": "NL| ESPN SPORTS 3 FHD",
-      "url": "http://extraott.com:80/live/7921751389/6097373662/3306.m3u8"
-    },
-    {
-      "channel_id": "nlespnsports4_0e5896cf3e",
-      "name": "NL| ESPN SPORTS 4 FHD",
-      "url": "http://extraott.com:80/live/7921751389/6097373662/3305.m3u8"
-    },
-    {
-      "channel_id": "nbcsportsphiladelphiaplus_911c29567a",
-      "name": "Nbc Sports Philadelphia Plus",
-      "url": "http://starott.vip:8080/live/HK63Ukja4y36/BXhr8vneDEPs/33237.m3u8"
-    },
-    {
-      "channel_id": "netherlandsespn1nl_bedb6b207e",
-      "name": "Netherlands ESPN 1 HD NL",
-      "url": "http://rhsbjv7k.tvclub.xyz/iptv/FAGK589PV9BQAG/19201/index.m3u8"
-    },
-    {
-      "channel_id": "premiersports1uhd_20bdca0058",
-      "name": "PREMIER SPORTS 1 | UHD",
-      "url": "https://ch.iptvmate.net/a3d307d25b5c65a0e39b85b30460d95c.m3u8"
-    },
-    {
-      "channel_id": "premiersports2uhd_4003064e1b",
-      "name": "PREMIER SPORTS 2 UHD",
-      "url": "https://ch.iptvmate.net/cf5ddcc08f1d9aaa26c546c4c02973c7.m3u8"
-    },
-    {
-      "channel_id": "premiersports151_7da758685f",
-      "name": "Premier Sports 1 FHD 5.1",
-      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/1855349.m3u8"
-    },
-    {
-      "channel_id": "premiersports251_2a85d99c0f",
-      "name": "Premier Sports 2 FHD 5.1",
-      "url": "https://p13.cx:443/C3ntr4M1n1str4/p38ZmSvGWU/1855350.m3u8"
+      "channel_id": "espn2mexico_f7f217e8df",
+      "name": "ESPN 2 MEXICO HD",
+      "url": "http://cineflex.cc:8080/live/65dq6ypreq61/X7d5ABLWdsE5/818feeb0-3a97-4cc7-9567-1734904483f6.m3u8"
     }
   ]
 }
