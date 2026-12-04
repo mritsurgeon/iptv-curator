@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-04T14:04:51.557994+00:00",
+  "generated_at_utc": "2026-12-04T23:27:15.463547+00:00",
   "total_channels": 2532,
   "by_verification_status": {
-    "working": 276,
-    "auth_required": 667,
-    "inactive": 1589
+    "working": 273,
+    "inactive": 1589,
+    "auth_required": 670
   },
   "by_sport": {
     "Football": 1143,
@@ -40,7 +40,7 @@
     "ITV Sport": 5,
     "Sportsnet": 12
   },
-  "auth_required_count": 667,
+  "auth_required_count": 670,
   "inactive_count": 1589,
   "review_candidates": [
     {
@@ -57,6 +57,11 @@
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "crimeinvestigation_907c824b38",
+      "name": "Crime + Investigation",
+      "url": "http://fr01.spr24.net/20128/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
     {
       "channel_id": "fetv_ca6de0613f",
       "name": "FETV",
@@ -213,6 +218,11 @@
       "url": "https://ondemand.st/papi/tv/dlhd/353/playlist.m3u8"
     },
     {
+      "channel_id": "nbcsportsboston_c1d773f6a8",
+      "name": "NBC Sports Boston",
+      "url": "https://ondemand.st/papi/tv/dlhd/754/playlist.m3u8"
+    },
+    {
       "channel_id": "premiersports1_6f4ceb39fb",
       "name": "Premier Sports 1 HD",
       "url": "http://9tl7o5bs.rostelekom.xyz/iptv/LQ3H9GP9M7UA6M/2160/index.m3u8"
@@ -296,19 +306,14 @@
       "channel_id": "supersportcricket_3e8d9c238b",
       "name": "SuperSport Cricket",
       "url": "https://ondemand.st/papi/tv/dlhd/368/playlist.m3u8"
-    },
-    {
-      "channel_id": "supersportgrandstand_765fff610f",
-      "name": "SuperSport Grandstand",
-      "url": "https://zekonew.newkso.ru/zeko/premium412/mono.m3u8"
-    },
-    {
-      "channel_id": "supersportlaliga_5e9d6ea157",
-      "name": "SuperSport LaLiga",
-      "url": "https://ondemand.st/papi/tv/dlhd/415/playlist.m3u8"
     }
   ],
   "inactive_channels": [
+    {
+      "channel_id": "dazndartsxplutotv_8ec7e5c11d",
+      "name": "DAZN Darts x Pluto TV",
+      "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8"
+    },
     {
       "channel_id": "beinsports1turk_dc9522fac1",
       "name": "beIN Sports 1 Turk (1080p)",
@@ -553,11 +558,6 @@
       "channel_id": "espn2livetv_8e9d6e827e",
       "name": "ESPN 2 Live TV",
       "url": "https://bee.188766.xyz/bee?id=beesport&pid=ESPN_2_Live_TV&token=88a1566e88a1566e88a1566e88a1566e"
-    },
-    {
-      "channel_id": "espn2mexico_f7f217e8df",
-      "name": "ESPN 2 MEXICO HD",
-      "url": "http://cineflex.cc:8080/live/65dq6ypreq61/X7d5ABLWdsE5/818feeb0-3a97-4cc7-9567-1734904483f6.m3u8"
     }
   ]
 }

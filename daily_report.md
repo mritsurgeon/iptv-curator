@@ -1,16 +1,16 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-04T14:04:52.297244+00:00`
+Generated (UTC): `2026-12-04T23:27:16.079124+00:00`
 
 ## Summary
-- **Total sources scanned**: 13
-- **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 276 (delta vs previous: -5)
+- **Total sources scanned**: 14
+- **New candidate streams discovered**: 0
+- **Channels successfully verified (working)**: 273 (delta vs previous: -3)
 - **Channels failing playback (inactive)**: 1589
-- **Channels requiring authentication**: 667
+- **Channels requiring authentication**: 670
 - **English / English + Other channels**: 979
 - **Channels with matched EPG**: 754
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 13
+- **Deactivated in health check**: 9
 - **Restored in health check**: 2
 
 ## Channels by Sport
@@ -46,16 +46,16 @@ Generated (UTC): `2026-12-04T14:04:52.297244+00:00`
 - Copa Libertadores: 240
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `523`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19094`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `12371`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2184`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
 
 ## Borderline Candidates Requiring Review (2)
 - Bicolor+ (720p) (score: 59.6, lang: Unknown)
@@ -75,20 +75,20 @@ Generated (UTC): `2026-12-04T14:04:52.297244+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 209 working / 87297 unique (verify: 2.3%, dup: 21%, rej: 13%)
-- `iptv_org_api_channels`: 208 working / 19874 unique (verify: 47.4%, dup: 6%, rej: 2%)
-- `iptv_org_sports`: 135 working / 549 unique (verify: 45.9%, dup: 4%, rej: 27%)
+- `github_code_search`: 205 working / 87297 unique (verify: 2.3%, dup: 21%, rej: 13%)
+- `iptv_org_api_channels`: 204 working / 19874 unique (verify: 46.5%, dup: 6%, rej: 2%)
+- `iptv_org_sports`: 132 working / 549 unique (verify: 44.9%, dup: 4%, rej: 27%)
 - `local_seed`: 19 working / 26 unique (verify: 73.1%, dup: 54%, rej: 0%)
-- `google_dork_discovery`: 15 working / 3582 unique (verify: 31.9%, dup: 70%, rej: 2%)
+- `google_dork_discovery`: 14 working / 3582 unique (verify: 29.8%, dup: 70%, rej: 2%)
 
 ### Top Contributing Repositories
-- `doms9/iptv`: 78 working / 220 channels (verify: 17.3%)
+- `doms9/iptv`: 79 working / 220 channels (verify: 17.5%)
 - `PyC7aM/IPTV`: 42 working / 96 channels (verify: 42.9%)
-- `nsm-lab/iptv`: 27 working / 100 channels (verify: 20.5%)
+- `nsm-lab/iptv`: 25 working / 100 channels (verify: 18.9%)
 - `BigRRG/TV`: 20 working / 35 channels (verify: 44.4%)
 - `wliqi495-create/jaychou123`: 17 working / 39 channels (verify: 43.6%)
 
-- **Channels with multiple independent origins**: 1503
+- **Channels with multiple independent origins**: 1505
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
@@ -96,5 +96,5 @@ Generated (UTC): `2026-12-04T14:04:52.297244+00:00`
 - EPGShare01 UK1 XMLTV Feed: 3938 programmes across 487 channels (`active`)
 - EPGShare01 IE1 XMLTV Feed: 3085 programmes across 175 channels (`active`)
 - EPGShare01 ZA1 XMLTV Feed: 2601 programmes across 145 channels (`active`)
-- EPGShare01 US2 XMLTV Feed: 11859 programmes across 792 channels (`active`)
-- EPGShare01 AU1 XMLTV Feed: 3342 programmes across 345 channels (`active`)
+- EPGShare01 US2 XMLTV Feed: 11990 programmes across 792 channels (`active`)
+- EPGShare01 AU1 XMLTV Feed: 3672 programmes across 345 channels (`active`)
