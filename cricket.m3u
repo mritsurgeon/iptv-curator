@@ -28,11 +28,14 @@ http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-id="Virgin.Media.One.HD.ie" tvg-name="IRE  Virgin Media One [UK]" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1239_f.png" tvg-language="English" group-title="Cricket",IRE  Virgin Media One [UK]
 http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR
 
-#EXTINF:-1 tvg-id="Circle.Country.us2" tvg-name="Circle Country" tvg-logo="http://dtil.tmsimg.com/assets/s116338_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Cricket",Circle Country
-https://circle-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Universal.Westerns.us2" tvg-name="Universal Westerns (1080p)" tvg-logo="https://image.xumo.com/v1/channels/channel/99951255/56x56.webp?type=color_onBlack" tvg-language="English" group-title="Cricket - Bilateral test series",Universal Westerns (1080p)
+https://xumo-xumoent-ch834-iwtka.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-name="TNT SPORTS" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/TNTSP.png" tvg-language="English" group-title="Cricket - Bilateral test series",TNT SPORTS
 http://cdn-zapster-ros.trapemn.tv:1935/CD-Latam-DV1219/TNT_SPORTS_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Circle.Country.us2" tvg-name="Circle Country" tvg-logo="http://dtil.tmsimg.com/assets/s116338_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Cricket",Circle Country
+https://circle-klowdtv.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="http://dtil.tmsimg.com/assets/s68827_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Cricket",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
@@ -42,6 +45,9 @@ https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 
 #EXTINF:-1 tvg-id="Nat.Geo.Wild.uk" tvg-name="Nat Geo Wild [UK]" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1847.png" tvg-language="English" group-title="Cricket",Nat Geo Wild [UK]
 http://fr01.spr24.net/24178/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket",Shop LC (1080p)
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
 
 #EXTINF:-1 tvg-id="Starz.Encore.Family.SD.us2" tvg-name="Starz Encore Family" tvg-logo="http://dtil.tmsimg.com/assets/s102903_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket",Starz Encore Family
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
