@@ -1,428 +1,20 @@
 #EXTM3U url-tvg="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml" x-tvg-url="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 #PLAYLIST:Upcoming 48h Sports Events (Confirmed EPG)
 
-#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-05 08:00 SAST: College Football" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-05 08:00 SAST: College Football
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 08:00 SAST: NFL Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 08:00 SAST: NFL Football
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-name="ESPNU | 2026-12-05 08:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPNU | 2026-12-05 08:00 SAST: College Football
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 09:00 SAST: LFCTV" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - English Premier League",BEIN SPORTS 2 | 2026-12-05 09:00 SAST: LFCTV
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-05 09:00 SAST: LIVE: Sky Racing 1 Race Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-05 09:00 SAST: LIVE: Sky Racing 1 Race Night
-https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios (1080p) | 2026-12-05 09:00 SAST: Big 12 Men's College Football Replay" tvg-logo="http://p-img.movetv.com/1280x720/1e0f82ec33ef02b301705061dac90c0c.png" tvg-language="English" group-title="Football - General",Big 12 Studios (1080p) | 2026-12-05 09:00 SAST: Big 12 Men's College Football Replay
-https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="UNBEATEN | 2026-12-05 09:24 SAST: F1H2O U.I.M. World Championship" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="Motorsport - General",UNBEATEN | 2026-12-05 09:24 SAST: F1H2O U.I.M. World Championship
-https://unbeaten-tcl.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 09:30 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-05 09:30 SAST: College Football
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-name="HBCU-GO Sports (720p) | 2026-12-05 09:30 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s128535_ll_h9_ab.png?w=360&h=270" group-title="Football - General",HBCU-GO Sports (720p) | 2026-12-05 09:30 SAST: College Football
-https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 10:00 SAST: Premier League 2" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 10:00 SAST: Premier League 2
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-05 10:00 SAST: Real Madrid Pass" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-05 10:00 SAST: Real Madrid Pass
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 10:00 SAST: 90 in 60" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-05 10:00 SAST: 90 in 60
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
-#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel | 2026-12-05 10:00 SAST: 2026 Cincinnati Open Tennis" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",Tennis Channel | 2026-12-05 10:00 SAST: 2026 Cincinnati Open Tennis
-http://23.237.104.106:8080/USA_TENNIS/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 10:00 SAST: Abu Dhabi F1 GP: Practice 2" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 10:00 SAST: Abu Dhabi F1 GP: Practice 2
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-05 10:00 SAST: BKB: Bare Knuckle Boxing" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",VICE TV | 2026-12-05 10:00 SAST: BKB: Bare Knuckle Boxing
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-
-#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-05 10:00 SAST: Línea de cuatro" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - General",TUDN 🇲🇽 | 2026-12-05 10:00 SAST: Línea de cuatro
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 10:00 SAST: Premier League The Big Interview" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 10:00 SAST: Premier League The Big Interview
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="Revolt.HD.us2" tvg-name="Revolt | 2026-12-05 10:00 SAST: Verified Videos: After Hours" tvg-logo="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - WWE",Revolt | 2026-12-05 10:00 SAST: Verified Videos: After Hours
-http://23.237.104.106:8080/USA_REVOLT/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia | 2026-12-05 10:00 SAST: Birds Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",NBC Sports Philadelphia | 2026-12-05 10:00 SAST: Birds Huddle
-http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-05 10:00 SAST: Pro Football Weekly" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-05 10:00 SAST: Pro Football Weekly
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 10:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 10:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-
-#EXTINF:-1 tvg-id="ACE.TV.us2" tvg-name="ACE TV | 2026-12-05 10:00 SAST: Greatest American Hero" tvg-logo="http://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",ACE TV | 2026-12-05 10:00 SAST: Greatest American Hero
-https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 10:10 SAST: Live: Cricket Preview" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 10:10 SAST: Live: Cricket Preview
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 10:20 SAST: Live: Women's Big Bash League Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - Big Bash League",Willow Cricket HD | 2026-12-05 10:20 SAST: Live: Women's Big Bash League Cricket
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 10:30 SAST: Premier League Stories" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 10:30 SAST: Premier League Stories
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-05 10:30 SAST: The Bare Knuckle Show" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",YES Network | 2026-12-05 10:30 SAST: The Bare Knuckle Show
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 10:30 SAST: Manager's Press Conference" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 10:30 SAST: Manager's Press Conference
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="10BoldAdelaide.au" tvg-name="10 Bold Adelaide (1080p) | 2026-12-05 10:40 SAST: A-League: Wanderers V Perth" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/388612/image" tvg-language="English" group-title="Combat Sports - GLORY Kickboxing",10 Bold Adelaide (1080p) | 2026-12-05 10:40 SAST: A-League: Wanderers V Perth
-https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
-
-#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-05 11:00 SAST: Real Madrid News" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-05 11:00 SAST: Real Madrid News
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 11:00 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 11:00 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 11:00 SAST: Scoreline: Soccer Highlights & Analysis" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-05 11:00 SAST: Scoreline: Soccer Highlights & Analysis
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN4 Brazil | 2026-12-05 11:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Football - General",ESPN4 Brazil | 2026-12-05 11:00 SAST: College Football
-http://181.78.197.59:8000/play/a07n/index.m3u8
-
-#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-05 11:00 SAST: BKB: Bare Knuckle Boxing" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",VICE TV | 2026-12-05 11:00 SAST: BKB: Bare Knuckle Boxing
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 11:00 SAST: LFC Trending" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - General",BEIN SPORTS 2 | 2026-12-05 11:00 SAST: LFC Trending
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 11:00 SAST: The Insiders" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 11:00 SAST: The Insiders
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-05 11:00 SAST: Liga MX en 60" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - La Liga",TUDN 🇲🇽 | 2026-12-05 11:00 SAST: Liga MX en 60
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 11:00 SAST: Grand Slam of Curling" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",SportsGrid (1080p) | 2026-12-05 11:00 SAST: Grand Slam of Curling
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 11:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 11:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-name="ESPNU | 2026-12-05 11:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPNU | 2026-12-05 11:00 SAST: College Football
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-05 11:00 SAST: College Football" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-05 11:00 SAST: College Football
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 11:15 SAST: The F1 Show: Abu Dhabi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 11:15 SAST: The F1 Show: Abu Dhabi
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 11:30 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 11:30 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel | 2026-12-05 11:30 SAST: Canada-ATP ENCORE" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - ATP Tour",Tennis Channel | 2026-12-05 11:30 SAST: Canada-ATP ENCORE
-http://23.237.104.106:8080/USA_TENNIS/index.m3u8
-
-#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-05 11:30 SAST: Spanish Primera Division Soccer" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-05 11:30 SAST: Spanish Primera Division Soccer
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 11:30 SAST: LFCTV Highlights" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - UEFA Champions League",BEIN SPORTS 2 | 2026-12-05 11:30 SAST: LFCTV Highlights
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-name="ITV1 | 2026-12-05 11:30 SAST: James Martin's Saturday Morning at Christmas" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6504.png" tvg-language="English" group-title="Cricket - General",ITV1 | 2026-12-05 11:30 SAST: James Martin's Saturday Morning at Christmas
-http://88.24.158.226:4028/bysid/1004
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 12:00 SAST: Top 20 Goals" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 12:00 SAST: Top 20 Goals
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 12:00 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 12:00 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 12:00 SAST: 90 in 60" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-05 12:00 SAST: 90 in 60
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
-#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-05 12:00 SAST: BKB: Bare Knuckle Boxing" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",VICE TV | 2026-12-05 12:00 SAST: BKB: Bare Knuckle Boxing
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 12:00 SAST: EFL Championship" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - English Premier League",BEIN SPORTS 2 | 2026-12-05 12:00 SAST: EFL Championship
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 12:00 SAST: NFL Fantasy Live" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 12:00 SAST: NFL Fantasy Live
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 12:00 SAST: Premier League Weekend Live" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 12:00 SAST: Premier League Weekend Live
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="Revolt.HD.us2" tvg-name="Revolt | 2026-12-05 12:00 SAST: Verified Videos: After Hours" tvg-logo="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - WWE",Revolt | 2026-12-05 12:00 SAST: Verified Videos: After Hours
-http://23.237.104.106:8080/USA_REVOLT/index.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 12:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 12:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-
-#EXTINF:-1 tvg-id="AdultSwim.com.Cartoon.Network.us2" tvg-name="Adult Swim | 2026-12-05 12:00 SAST: Dragon Ball Z Kai" tvg-logo="https://www.adultswim.com/img/as-logo.svg" tvg-language="English" group-title="Combat Sports - General",Adult Swim | 2026-12-05 12:00 SAST: Dragon Ball Z Kai
-https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_5128000.m3u8
-
-#EXTINF:-1 tvg-id="TNT.HD.(Pacific).us2" tvg-name="TNT West | 2026-12-05 12:00 SAST: FBI" tvg-logo="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",TNT West | 2026-12-05 12:00 SAST: FBI
-https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 12:00 SAST: Manager's Press Conference" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 12:00 SAST: Manager's Press Conference
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios (1080p) | 2026-12-05 12:00 SAST: Inside the 12" tvg-logo="http://p-img.movetv.com/1280x720/1e0f82ec33ef02b301705061dac90c0c.png" tvg-language="English" group-title="Football - General",Big 12 Studios (1080p) | 2026-12-05 12:00 SAST: Inside the 12
-https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 12:15 SAST: Live Abu Dhabi F1 GP: Practice 3" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 12:15 SAST: Live Abu Dhabi F1 GP: Practice 3
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 12:30 SAST: Greatest Games: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-05 12:30 SAST: Greatest Games: College Football
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-name="Newsmax TV | 2026-12-05 12:30 SAST: Caught on Bodycam" tvg-logo="http://dtil.tmsimg.com/assets/s97163_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - WWE",Newsmax TV | 2026-12-05 12:30 SAST: Caught on Bodycam
-https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 12:30 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 12:30 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | 2026-12-05 12:32 SAST: Great American Events" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - FIFA World Cup",ESPN8: The Ocho (1080p) | 2026-12-05 12:32 SAST: Great American Events
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 13:00 SAST: Inside Serie A" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - Serie A",CBS Sports Golazo Network | 2026-12-05 13:00 SAST: Inside Serie A
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel | 2026-12-05 13:00 SAST: Tennis Encore" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",Tennis Channel | 2026-12-05 13:00 SAST: Tennis Encore
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 13:00 SAST: NFL Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 13:00 SAST: NFL Football
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="BYU-TV.us2" tvg-name="BYU TV (1080p) | 2026-12-05 13:00 SAST: All-Round Champion" tvg-logo="http://dtil.tmsimg.com/assets/s21855_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",BYU TV (1080p) | 2026-12-05 13:00 SAST: All-Round Champion
-https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="talkSPORT.uk" tvg-name="talkSPORT (720p) | 2026-12-05 13:00 SAST: GameDay Exclusive - Chelsea v Liv" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb2902.png" tvg-language="English" group-title="Football - English Premier League",talkSPORT (720p) | 2026-12-05 13:00 SAST: GameDay Exclusive - Chelsea v Liv
-https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 13:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 13:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-
-#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-05 13:00 SAST: LIVE: Sky Racing 1 Late Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-05 13:00 SAST: LIVE: Sky Racing 1 Late Night
-https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
-
-#EXTINF:-1 tvg-id="InTravel.au" tvg-name="INTRAVEL (1080p) | 2026-12-05 13:04 SAST: Travel Quest" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2611/image" tvg-language="English" group-title="Motorsport - General",INTRAVEL (1080p) | 2026-12-05 13:04 SAST: Travel Quest
-https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NickJr.za" tvg-name="NICK JR. | 2026-12-05 13:12 SAST: Rubble and Crew" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/NJR.png" tvg-language="English" group-title="Football - General",NICK JR. | 2026-12-05 13:12 SAST: Rubble and Crew
-http://212.5.144.156:8080/nickjr/index.m3u8
-
-#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-05 13:14 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-05 13:14 SAST: Auto Racing
-https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Virgin.Media.Two.HD.ie" tvg-name="IRE  Virgin Media Two [UK] | 2026-12-05 13:20 SAST: UEFA Champions League Magazine" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1240_f.png" tvg-language="English" group-title="Football - UEFA Champions League",IRE  Virgin Media Two [UK] | 2026-12-05 13:20 SAST: UEFA Champions League Magazine
-http://fr01.spr24.net/24706/index.m3u8?token=BQF9PmuRpcxUqR
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 13:30 SAST: Scoreline: Soccer Highlights & Analysis" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-05 13:30 SAST: Scoreline: Soccer Highlights & Analysis
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 13:30 SAST: Live: Cricket Review" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 13:30 SAST: Live: Cricket Review
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 13:30 SAST: Premier League Preview" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 13:30 SAST: Premier League Preview
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 13:30 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 13:30 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" tvg-name="ACC Digital Network (1080p) | 2026-12-05 13:30 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Digital Network (1080p) | 2026-12-05 13:30 SAST: College Football
-https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="PBS.KIDS.HD.us2" tvg-name="PBS Kids | 2026-12-05 13:30 SAST: Dinosaur Train" tvg-logo="http://dtil.tmsimg.com/assets/s101364_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - WWE",PBS Kids | 2026-12-05 13:30 SAST: Dinosaur Train
-https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-
-#EXTINF:-1 tvg-id="Discovery.Science.ie" tvg-name="DISCOVERY SCIENCE | 2026-12-05 13:30 SAST: How It's Made" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1007_f.png" tvg-language="English + Other" group-title="Motorsport - General",DISCOVERY SCIENCE | 2026-12-05 13:30 SAST: How It's Made
-http://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISCOVERYSCIENCE/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISCOVERYSCIENCE_stream_49&_cdn_session=3534494829&_cdn_token=2e34410ac47c7b0a3d39aac86a29748e784157c5
-
-#EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios (1080p) | 2026-12-05 13:30 SAST: Big 12 Men's College Football Replay" tvg-logo="http://p-img.movetv.com/1280x720/1e0f82ec33ef02b301705061dac90c0c.png" tvg-language="English" group-title="Football - General",Big 12 Studios (1080p) | 2026-12-05 13:30 SAST: Big 12 Men's College Football Replay
-https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 13:50 SAST: LaLiga Classic" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - La Liga",BEIN SPORTS 2 | 2026-12-05 13:50 SAST: LaLiga Classic
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-05 14:00 SAST: Real Madrid News" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-05 14:00 SAST: Real Madrid News
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
-
-#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-05 14:00 SAST: Línea de cuatro" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - General",TUDN 🇲🇽 | 2026-12-05 14:00 SAST: Línea de cuatro
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 14:00 SAST: Soccer Saturday Build Up" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 14:00 SAST: Soccer Saturday Build Up
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 14:00 SAST: Las Vegas Football Contest Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 14:00 SAST: Las Vegas Football Contest Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-05 14:00 SAST: The Fantasy Footballers" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-05 14:00 SAST: The Fantasy Footballers
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 14:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 14:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-name="ESPNU | 2026-12-05 14:00 SAST: The Season: Ole Miss Football" tvg-logo="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPNU | 2026-12-05 14:00 SAST: The Season: Ole Miss Football
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-05 14:00 SAST: College Football" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-05 14:00 SAST: College Football
-http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
-
-#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 14:00 SAST: Football's Greatest" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 14:00 SAST: Football's Greatest
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 14:20 SAST: LaLiga Classic" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - La Liga",BEIN SPORTS 2 | 2026-12-05 14:20 SAST: LaLiga Classic
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 14:30 SAST: Premier League Highlights" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 14:30 SAST: Premier League Highlights
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 14:30 SAST: Premier League 2" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 14:30 SAST: Premier League 2
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 14:30 SAST: United Rugby Championship" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - United Rugby Championship",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 14:30 SAST: United Rugby Championship
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
-
-#EXTINF:-1 tvg-id="BBC.One.Lon.HD.uk" tvg-name="BBC One | 2026-12-05 14:30 SAST: The Football Interview" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3000.png" tvg-language="English" group-title="Football - General",BBC One | 2026-12-05 14:30 SAST: The Football Interview
-http://88.24.158.226:4028/bysid/1001
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-name="ESPNU | 2026-12-05 14:30 SAST: The Difference: LSU Football" tvg-logo="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPNU | 2026-12-05 14:30 SAST: The Difference: LSU Football
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="Virgin.Media.One.HD.ie" tvg-name="IRE  Virgin Media One [UK] | 2026-12-05 14:45 SAST: Live: Horse Racing" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1239_f.png" tvg-language="English" group-title="Motorsport - General",IRE  Virgin Media One [UK] | 2026-12-05 14:45 SAST: Live: Horse Racing
-http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR
-
-#EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-name="ITV1 | 2026-12-05 14:45 SAST: ITV Racing: Live from Sandown" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6504.png" tvg-language="English" group-title="Motorsport - General",ITV1 | 2026-12-05 14:45 SAST: ITV Racing: Live from Sandown
-http://88.24.158.226:4028/bysid/1004
-
-#EXTINF:-1 tvg-id="UTV.uk" tvg-name="UTV (720p) | 2026-12-05 14:45 SAST: ITV Racing: Live from Sandown" tvg-language="English" group-title="Motorsport - General",UTV (720p) | 2026-12-05 14:45 SAST: ITV Racing: Live from Sandown
-https://v2.tustreaming.cl/utv/index.m3u8
-
-#EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="STV HD | TH Sơn La | 2026-12-05 14:45 SAST: STV Racing: Live from Sandown" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Motorsport - General",STV HD | TH Sơn La | 2026-12-05 14:45 SAST: STV Racing: Live from Sandown
-https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA | 2026-12-05 14:55 SAST: CAF Champions League Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - CAF Champions League",beIN Sports USA | 2026-12-05 14:55 SAST: CAF Champions League Soccer
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 14:55 SAST: LaLiga" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - La Liga",BEIN SPORTS 2 | 2026-12-05 14:55 SAST: LaLiga
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 15:00 SAST: Cricket Highlights" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 15:00 SAST: Cricket Highlights
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="BYU-TV.us2" tvg-name="BYU TV (1080p) | 2026-12-05 15:00 SAST: After Further Review" tvg-logo="http://dtil.tmsimg.com/assets/s21855_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",BYU TV (1080p) | 2026-12-05 15:00 SAST: After Further Review
-https://amg02604-byutv-amg02604c2-vizio-us-3726.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 15:00 SAST: LatiNation Futbol Club" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 15:00 SAST: LatiNation Futbol Club
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 15:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 15:00 SAST: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
 
 #EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-05 15:00 SAST: LIVE: Sky Racing 1 Late Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-05 15:00 SAST: LIVE: Sky Racing 1 Late Night
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PBS.Stream.us2" tvg-name="PBS | 2026-12-05 15:00 SAST: Lyla in the Loop" tvg-logo="http://dtil.tmsimg.com/assets/s112898_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",PBS | 2026-12-05 15:00 SAST: Lyla in the Loop
-https://2-fss-2.streamhoster.com/pl_138/amlst:201814-1291584/playlist.m3u8
-
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 15:00 SAST: Manager's Press Conference" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-05 15:00 SAST: Manager's Press Conference
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 15:15 SAST: Live Abu Dhabi  F1 GP: Qualifying" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 15:15 SAST: Live Abu Dhabi  F1 GP: Qualifying
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 15:30 SAST: Big Noon Kickoff Presents Bear Bets" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-05 15:30 SAST: Big Noon Kickoff Presents Bear Bets
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 15:30 SAST: NFL Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 15:30 SAST: NFL Football
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="Scares.by.Shudder.us2" tvg-name="Scares by Shudder | 2026-12-05 15:34 SAST: Creepshow" tvg-logo="http://dtil.tmsimg.com/assets/s145846_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",Scares by Shudder | 2026-12-05 15:34 SAST: Creepshow
-https://amc-scaresbyshudder-1-us.xumo.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | 2026-12-05 15:57 SAST: Great American Events" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPN8: The Ocho (1080p) | 2026-12-05 15:57 SAST: Great American Events
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 16:00 SAST: Cricket Filler" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 16:00 SAST: Cricket Filler
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN4 Brazil | 2026-12-05 16:00 SAST: Live: College GameDay" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Football - General",ESPN4 Brazil | 2026-12-05 16:00 SAST: Live: College GameDay
-http://181.78.197.59:8000/play/a07n/index.m3u8
-
-#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-05 16:00 SAST: UEFA Champions League en 60" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - UEFA Champions League",TUDN 🇲🇽 | 2026-12-05 16:00 SAST: UEFA Champions League en 60
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-
-#EXTINF:-1 tvg-id="HLN.HD.us2" tvg-name="HLN | 2026-12-05 16:00 SAST: Forensic Files" tvg-logo="http://dtil.tmsimg.com/assets/s64549_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",HLN | 2026-12-05 16:00 SAST: Forensic Files
-http://23.237.104.106:8080/USA_HLN/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPNU.HD.us2" tvg-name="ESPNU | 2026-12-05 16:00 SAST: Live: College GameDay" tvg-logo="http://dtil.tmsimg.com/assets/s60696_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPNU | 2026-12-05 16:00 SAST: Live: College GameDay
-http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" tvg-name="ACC Digital Network (1080p) | 2026-12-05 16:00 SAST: Football Replay" tvg-logo="http://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Digital Network (1080p) | 2026-12-05 16:00 SAST: Football Replay
-https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CMT.HD.us2" tvg-name="CMT | 2026-12-05 16:00 SAST: Saving Private Ryan" tvg-logo="http://dtil.tmsimg.com/assets/s59440_ll_h15_ad.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",CMT | 2026-12-05 16:00 SAST: Saving Private Ryan
 http://23.237.104.106:8080/USA_CMT/index.m3u8
-
-#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 16:20 SAST: Live: International League T20 Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 16:20 SAST: Live: International League T20 Cricket
-http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-05 16:30 SAST: CBS Sports Golazo Matchday" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-05 16:30 SAST: CBS Sports Golazo Matchday
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 
 #EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 16:30 SAST: Live: International League T20 Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 16:30 SAST: Live: International League T20 Cricket
 http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
 
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 16:30 SAST: The Joel Klatt Show: A College Football Podcast" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-05 16:30 SAST: The Joel Klatt Show: A College Football Podcast
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA NETWORK | 2026-12-05 16:30 SAST: Live: Premier League Mornings" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270" tvg-language="English" group-title="Football - English Premier League",USA NETWORK | 2026-12-05 16:30 SAST: Live: Premier League Mornings
-https://tvsen6.aynaott.com/usa/index.m3u8
-
-#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 16:30 SAST: Live United Rugby Championship" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - United Rugby Championship",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-05 16:30 SAST: Live United Rugby Championship
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
-
 #EXTINF:-1 tvg-id="talkSPORT.uk" tvg-name="talkSPORT (720p) | 2026-12-05 16:30 SAST: GameDay Live" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb2902.png" tvg-language="English" group-title="Football - English Premier League",talkSPORT (720p) | 2026-12-05 16:30 SAST: GameDay Live
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
-
-#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-05 16:30 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-05 16:30 SAST: Auto Racing
-https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-name="HBCU-GO Sports (720p) | 2026-12-05 16:30 SAST: Legends And Legacy" tvg-logo="http://dtil.tmsimg.com/assets/s128535_ll_h9_ab.png?w=360&h=270" group-title="Football - General",HBCU-GO Sports (720p) | 2026-12-05 16:30 SAST: Legends And Legacy
-https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA | 2026-12-05 17:00 SAST: Ligue 1 Show" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - Ligue 1",beIN Sports USA | 2026-12-05 17:00 SAST: Ligue 1 Show
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA NETWORK | 2026-12-05 17:00 SAST: Live: Premier League Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270" tvg-language="English" group-title="Football - English Premier League",USA NETWORK | 2026-12-05 17:00 SAST: Live: Premier League Soccer
-https://tvsen6.aynaott.com/usa/index.m3u8
-
-#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-05 17:00 SAST: Dark Side of Football" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",VICE TV | 2026-12-05 17:00 SAST: Dark Side of Football
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.HQ.us2" tvg-name="CBS Sports HQ (720p) | 2026-12-05 17:00 SAST: Live: Cover 3" tvg-logo="http://dtil.tmsimg.com/assets/s108919_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports HQ (720p) | 2026-12-05 17:00 SAST: Live: Cover 3
-https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 17:00 SAST: Soccer Saturday Live Scores" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-05 17:00 SAST: Soccer Saturday Live Scores
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 17:00 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 17:00 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 17:00 SAST: The Bobby Carpenter Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 17:00 SAST: The Bobby Carpenter Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 17:00 SAST: Live: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 17:00 SAST: Live: ACC Huddle
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="TNT | 2026-12-05 17:00 SAST: Remember the Titans" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png" tvg-language="English" group-title="Football - General",TNT | 2026-12-05 17:00 SAST: Remember the Titans
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
@@ -433,62 +25,14 @@ https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios (1080p) | 2026-12-05 17:00 SAST: Big 12 Men's College Football Replay" tvg-logo="http://p-img.movetv.com/1280x720/1e0f82ec33ef02b301705061dac90c0c.png" tvg-language="English" group-title="Football - General",Big 12 Studios (1080p) | 2026-12-05 17:00 SAST: Big 12 Men's College Football Replay
 https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-05 17:10 SAST: LaLiga" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - La Liga",BEIN SPORTS 2 | 2026-12-05 17:10 SAST: LaLiga
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
-
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA | 2026-12-05 17:30 SAST: French Ligue 1 Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - Ligue 1",beIN Sports USA | 2026-12-05 17:30 SAST: French Ligue 1 Soccer
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
-#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 17:30 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-05 17:30 SAST: College Football
-http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 17:30 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 17:30 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | 2026-12-05 17:55 SAST: Great American Events" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",ESPN8: The Ocho (1080p) | 2026-12-05 17:55 SAST: Great American Events
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
-
 #EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="UNBEATEN | 2026-12-05 18:00 SAST: AMMA" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="Combat Sports - General",UNBEATEN | 2026-12-05 18:00 SAST: AMMA
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA | 2026-12-05 18:00 SAST: Live: The Express Preview" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",beIN Sports USA | 2026-12-05 18:00 SAST: Live: The Express Preview
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
-#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-05 18:00 SAST: Dark Side of Football" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",VICE TV | 2026-12-05 18:00 SAST: Dark Side of Football
-http://23.237.104.106:8080/USA_VICETV/index.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.HQ.us2" tvg-name="CBS Sports HQ (720p) | 2026-12-05 18:00 SAST: Live: College Football Pregame" tvg-logo="http://dtil.tmsimg.com/assets/s108919_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports HQ (720p) | 2026-12-05 18:00 SAST: Live: College Football Pregame
-https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
-
-#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-05 18:00 SAST: Línea de cuatro" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - General",TUDN 🇲🇽 | 2026-12-05 18:00 SAST: Línea de cuatro
-https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 18:00 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 18:00 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 18:00 SAST: Las Vegas Football Contest Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 18:00 SAST: Las Vegas Football Contest Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="DraftKings.Network.us2" tvg-name="DraftKings Network (1080p) | 2026-12-05 18:00 SAST: Ross Tucker Football Podcast" tvg-logo="http://dtil.tmsimg.com/assets/s138277_ll_h9_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",DraftKings Network (1080p) | 2026-12-05 18:00 SAST: Ross Tucker Football Podcast
-https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8
 
 #EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA | 2026-12-05 18:05 SAST: Live: French Ligue 1 Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - Ligue 1",beIN Sports USA | 2026-12-05 18:05 SAST: Live: French Ligue 1 Soccer
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 
 #EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-05 18:30 SAST: Live: Horse Racing" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FOX SPORTS 1 | 2026-12-05 18:30 SAST: Live: Horse Racing
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 18:30 SAST: Flying Lap: Abu Dhabi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 18:30 SAST: Flying Lap: Abu Dhabi
-http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-05 18:30 SAST: The Breakdown With Peyton and Kuechly" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-05 18:30 SAST: The Breakdown With Peyton and Kuechly
-https://tvsen6.aynaott.com/nfl/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-05 18:30 SAST: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-05 18:30 SAST: Big Ten Football Highlights Factory
-https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
-
-#EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-05 18:30 SAST: Pro Football Weekly" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-05 18:30 SAST: Pro Football Weekly
-http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-05 18:35 SAST: Abu Dhabi F1 GP: Qualifying" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-05 18:35 SAST: Abu Dhabi F1 GP: Qualifying
 http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
@@ -533,7 +77,7 @@ http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 19:00 SAST: NCAA ACC Championship College Football In-Game Live Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 19:00 SAST: NCAA ACC Championship College Football In-Game Live Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-05 19:00 SAST: The Fantasy Footballers" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-05 19:00 SAST: The Fantasy Footballers
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -631,6 +175,9 @@ https://unbeaten-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="LoveNature.au" tvg-name="Love Nature (1080p) | 2026-12-05 21:00 SAST: Battle of the Alphas" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2404/image" tvg-language="English" group-title="Combat Sports - General",Love Nature (1080p) | 2026-12-05 21:00 SAST: Battle of the Alphas
 https://bamus-klowdtv.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="DMAX.ie" tvg-name="DMAX | 2026-12-05 21:00 SAST: Hoarding: Buried Alive" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1216_f.png" tvg-language="English" group-title="Combat Sports - General",DMAX | 2026-12-05 21:00 SAST: Hoarding: Buried Alive
+http://fr01.spr24.net/841/index.m3u8?token=BQF9PmuRpcxUqR
+
 #EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 21:00 SAST: Cricket Highlights" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 21:00 SAST: Cricket Highlights
 http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
 
@@ -709,6 +256,9 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
 #EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-05 22:00 SAST: UEFA Champions League Football" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - UEFA Champions League",MUTV | 2026-12-05 22:00 SAST: UEFA Champions League Football
 https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 
+#EXTINF:-1 tvg-id="DMAX.ie" tvg-name="DMAX | 2026-12-05 22:00 SAST: Hoarding: Buried Alive" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1216_f.png" tvg-language="English" group-title="Combat Sports - General",DMAX | 2026-12-05 22:00 SAST: Hoarding: Buried Alive
+http://fr01.spr24.net/841/index.m3u8?token=BQF9PmuRpcxUqR
+
 #EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-05 22:00 SAST: Cricket Highlights" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-05 22:00 SAST: Cricket Highlights
 http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
 
@@ -740,7 +290,7 @@ https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-05 22:30 SAST: NCAA SEC Championship College Football In-Game Live Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-05 22:30 SAST: NCAA SEC Championship College Football In-Game Live Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-05 22:30 SAST: ACC Huddle Special: Darian Mensah" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-05 22:30 SAST: ACC Huddle Special: Darian Mensah
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
@@ -938,7 +488,7 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 02:00 SAST: NCAA Big Ten Championship College Football In-Game Live Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 02:00 SAST: NCAA Big Ten Championship College Football In-Game Live Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-06 02:00 SAST: The Fantasy Footballers" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-06 02:00 SAST: The Fantasy Footballers
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -1106,7 +656,7 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 05:00 SAST: Liga MX Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 05:00 SAST: Liga MX Soccer
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-06 05:00 SAST: Pro Football Weekly" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-06 05:00 SAST: Pro Football Weekly
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -1247,7 +797,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 07:00 SAST: Las Vegas Football Contest Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 07:00 SAST: Las Vegas Football Contest Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-06 07:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-06 07:00 SAST: ACC Huddle
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
@@ -1334,7 +884,7 @@ https://www.bloomberg.com/media-manifest/streams/us.m3u8
 http://88.24.158.226:4028/bysid/1004
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 09:00 SAST: The National Football Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 09:00 SAST: The National Football Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-06 09:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-06 09:00 SAST: ACC Huddle
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
@@ -1445,7 +995,7 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&exte
 http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 11:00 SAST: Grand Slam of Curling" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",SportsGrid (1080p) | 2026-12-06 11:00 SAST: Grand Slam of Curling
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-06 11:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-06 11:00 SAST: ACC Huddle
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
@@ -1673,7 +1223,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 16:00 SAST: F1H20 World Championship" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",SportsGrid (1080p) | 2026-12-06 16:00 SAST: F1H20 World Championship
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-06 16:00 SAST: The Fantasy Footballers" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-06 16:00 SAST: The Fantasy Footballers
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -1787,7 +1337,7 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 18:00 SAST: The National Football Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 18:00 SAST: The National Football Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="AXS.TV.us2" tvg-name="AXS TV | 2026-12-06 18:00 SAST: Major League Table Tennis" tvg-logo="http://dtil.tmsimg.com/assets/s28506_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",AXS TV | 2026-12-06 18:00 SAST: Major League Table Tennis
 https://tvsen6.aynaott.com/axs/index.m3u8
@@ -1847,7 +1397,7 @@ https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 19:00 SAST: Las Vegas Football Contest Show" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 19:00 SAST: Las Vegas Football Contest Show
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-06 19:00 SAST: The Fantasy Footballers" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-06 19:00 SAST: The Fantasy Footballers
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -1898,7 +1448,7 @@ https://tvsen6.aynaott.com/nfl/index.m3u8
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 20:00 SAST: NFL Football In-Game LIVE Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 20:00 SAST: NFL Football In-Game LIVE Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network | 2026-12-06 20:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",YES Network | 2026-12-06 20:00 SAST: College Football
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
@@ -2069,7 +1619,7 @@ https://tvsen6.aynaott.com/nfl/index.m3u8
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-06 23:30 SAST: Buffalo Bills vs. New England Patriots NFL Football In-Game Live Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-06 23:30 SAST: Buffalo Bills vs. New England Patriots NFL Football In-Game Live Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-06 23:31 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-06 23:31 SAST: Auto Racing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
@@ -2216,7 +1766,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-07 03:00 SAST: Houston Texans vs. Pittsburgh Steelers NFL Football In-Game Live Gameday" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-07 03:00 SAST: Houston Texans vs. Pittsburgh Steelers NFL Football In-Game Live Gameday
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-07 03:00 SAST: LIVE: Sky Racing 1 Race Day" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-07 03:00 SAST: LIVE: Sky Racing 1 Race Day
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
@@ -2312,7 +1862,7 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-07 05:00 SAST: Liga MX Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",SportsGrid (1080p) | 2026-12-07 05:00 SAST: Liga MX Soccer
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 05:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 05:00 SAST: ACC Huddle
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
@@ -2551,6 +2101,9 @@ https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3
 #EXTINF:-1 tvg-id="Utsav.Plus.HD.uk" tvg-name="Utsav Plus (720p) | 2026-12-07 09:00 SAST: Apsara" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb5300.png" group-title="Combat Sports - General",Utsav Plus (720p) | 2026-12-07 09:00 SAST: Apsara
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 
+#EXTINF:-1 tvg-id="DMAX.ie" tvg-name="DMAX | 2026-12-07 09:00 SAST: Gold Divers" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1216_f.png" tvg-language="English" group-title="Combat Sports - General",DMAX | 2026-12-07 09:00 SAST: Gold Divers
+http://fr01.spr24.net/841/index.m3u8?token=BQF9PmuRpcxUqR
+
 #EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 09:22 SAST: USAC Midgets Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 09:22 SAST: USAC Midgets Racing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 
@@ -2610,4 +2163,379 @@ https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3
 
 #EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="UNBEATEN | 2026-12-07 10:17 SAST: United Fight Alliance" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="Combat Sports - General",UNBEATEN | 2026-12-07 10:17 SAST: United Fight Alliance
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Law.and.Crime.us2" tvg-name="Law and Crime | 2026-12-07 10:30 SAST: Cops Reloaded" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",Law and Crime | 2026-12-07 10:30 SAST: Cops Reloaded
+https://lawandcrime-tcl.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-07 11:00 SAST: Real Madrid News" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-07 11:00 SAST: Real Madrid News
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+
+#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-07 11:00 SAST: Premier League Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - English Premier League",NBC Sports NOW | 2026-12-07 11:00 SAST: Premier League Highlights Factory
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 11:00 SAST: Scoreline: Soccer Highlights & Analysis" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 11:00 SAST: Scoreline: Soccer Highlights & Analysis
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-07 11:00 SAST: MLS Soccer" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - Major League Soccer",FOX SPORTS 1 | 2026-12-07 11:00 SAST: MLS Soccer
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-07 11:00 SAST: Cricket Highlights" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-07 11:00 SAST: Cricket Highlights
+http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 11:00 SAST: PL: Newcastle v Sunderland Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 11:00 SAST: PL: Newcastle v Sunderland Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-07 11:00 SAST: UEFA Europa League en 60" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - UEFA Europa League",TUDN 🇲🇽 | 2026-12-07 11:00 SAST: UEFA Europa League en 60
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 11:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 11:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="TBN.UK.uk" tvg-name="TBN UK (1080p) | 2026-12-07 11:00 SAST: Sisterhood" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3109.png" tvg-language="English" group-title="Combat Sports - WWE",TBN UK (1080p) | 2026-12-07 11:00 SAST: Sisterhood
+https://live-tbn-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/tbn-live/manifest.m3u8
+
+#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-07 11:00 SAST: Grand Slam of Curling" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",SportsGrid (1080p) | 2026-12-07 11:00 SAST: Grand Slam of Curling
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 11:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 11:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 11:30 SAST: Premier League 2" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-07 11:30 SAST: Premier League 2
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 11:30 SAST: Chequered Flag: Abu Dhabi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 11:30 SAST: Chequered Flag: Abu Dhabi
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 11:30 SAST: PL: Everton v Fulham Highlights" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 11:30 SAST: PL: Everton v Fulham Highlights
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="HBO 2 | 2026-12-07 11:56 SAST: The Hotline" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",HBO 2 | 2026-12-07 11:56 SAST: The Hotline
+http://fr01.spr24.net/22941/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 12:00 SAST: Premier League" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-07 12:00 SAST: Premier League
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 12:00 SAST: CBS Sports Golazo Matchday" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 12:00 SAST: CBS Sports Golazo Matchday
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-07 12:00 SAST: Cricket Highlights" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-07 12:00 SAST: Cricket Highlights
+http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 12:00 SAST: Live: Sky Sports FC" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 12:00 SAST: Live: Sky Sports FC
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-07 12:00 SAST: Everybody Hates" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",VICE TV | 2026-12-07 12:00 SAST: Everybody Hates
+http://23.237.104.106:8080/USA_VICETV/index.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 12:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 12:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 12:00 SAST: NFL GameDay Final" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 12:00 SAST: NFL GameDay Final
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="Revolt.HD.us2" tvg-name="Revolt | 2026-12-07 12:00 SAST: Verified Videos: After Hours" tvg-logo="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - WWE",Revolt | 2026-12-07 12:00 SAST: Verified Videos: After Hours
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 12:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 12:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 12:23 SAST: High Limit Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 12:23 SAST: High Limit Racing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-07 13:00 SAST: LFCTV" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - English Premier League",BEIN SPORTS 2 | 2026-12-07 13:00 SAST: LFCTV
+http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+
+#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-07 13:00 SAST: LIVE: Sky Racing 1 Late Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-07 13:00 SAST: LIVE: Sky Racing 1 Late Night
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 13:00 SAST: Scoreline: Soccer Highlights & Analysis" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 13:00 SAST: Scoreline: Soccer Highlights & Analysis
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-07 13:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-07 13:00 SAST: College Football
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-07 13:00 SAST: Live: Cricket Preview" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-07 13:00 SAST: Live: Cricket Preview
+http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 13:00 SAST: Abu Dhabi F1 GP: Practice 1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 13:00 SAST: Abu Dhabi F1 GP: Practice 1
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 13:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 13:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 13:00 SAST: NFL GameDay Final" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 13:00 SAST: NFL GameDay Final
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW | 2026-12-07 13:00 SAST: Rushing the Field" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="Football - General",NBC Sports NOW | 2026-12-07 13:00 SAST: Rushing the Field
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+
+#EXTINF:-1 tvg-id="Animal.Planet.uk" tvg-name="Animal Planet HD [UK] | 2026-12-07 13:00 SAST: Animal Cops Phoenix" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb2402.png" tvg-language="English" group-title="Combat Sports - General",Animal Planet HD [UK] | 2026-12-07 13:00 SAST: Animal Cops Phoenix
+http://fr01.spr24.net/24175/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 13:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 13:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 13:07 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 13:07 SAST: Auto Racing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 13:17 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 13:17 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-07 13:30 SAST: Live: One-Day International Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-07 13:30 SAST: Live: One-Day International Cricket
+http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 14:00 SAST: Match Day Review" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - General",MUTV | 2026-12-07 14:00 SAST: Match Day Review
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 14:00 SAST: 90 in 60" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 14:00 SAST: 90 in 60
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 2026-12-07 14:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",FOX SPORTS 1 | 2026-12-07 14:00 SAST: College Football
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-07 14:00 SAST: Real Madrid News" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-07 14:00 SAST: Real Madrid News
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-07 14:00 SAST: Liga MX en 60" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - La Liga",TUDN 🇲🇽 | 2026-12-07 14:00 SAST: Liga MX en 60
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 14:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 14:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="History.HD.us2" tvg-name="History Channel | 2026-12-07 14:00 SAST: Hidden Heroes: The Nisei Soldiers of WWII" tvg-logo="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",History Channel | 2026-12-07 14:00 SAST: Hidden Heroes: The Nisei Soldiers of WWII
+http://212.5.144.156:8080/history/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 14:00 SAST: NFL GameDay Final" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 14:00 SAST: NFL GameDay Final
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-07 14:00 SAST: SEC Football Final" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-07 14:00 SAST: SEC Football Final
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 14:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 14:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 14:04 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 14:04 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 14:15 SAST: Abu Dhabi F1 GP: Practice 2" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 14:15 SAST: Abu Dhabi F1 GP: Practice 2
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 14:30 SAST: Premier League Highlights" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-07 14:30 SAST: Premier League Highlights
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | 2026-12-07 14:30 SAST: Spanish Primera Division Soccer" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - General",Real Madrid | 2026-12-07 14:30 SAST: Spanish Primera Division Soccer
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 14:51 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 14:51 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-07 15:00 SAST: LFC Trending" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - General",BEIN SPORTS 2 | 2026-12-07 15:00 SAST: LFC Trending
+http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+
+#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | 2026-12-07 15:00 SAST: LIVE: Sky Racing 1 Late Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" group-title="Motorsport - General",Sky Racing 1 (720p) | 2026-12-07 15:00 SAST: LIVE: Sky Racing 1 Late Night
+https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 15:00 SAST: UEFA Champions League Football" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - UEFA Champions League",MUTV | 2026-12-07 15:00 SAST: UEFA Champions League Football
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 15:00 SAST: Morning Footy" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 15:00 SAST: Morning Footy
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="Sky Sports Action | 2026-12-07 15:00 SAST: Live NFL Good Morning Football" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1333.png" tvg-language="English" group-title="Football - General",Sky Sports Action | 2026-12-07 15:00 SAST: Live NFL Good Morning Football
+http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 15:00 SAST: PL: Bournemouth v Hull City Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 15:00 SAST: PL: Bournemouth v Hull City Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 15:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 15:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 15:00 SAST: Live: Good Morning Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 15:00 SAST: Live: Good Morning Football
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 15:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 15:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 15:10 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 15:10 SAST: Auto Racing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-07 15:30 SAST: LFCTV Highlights" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - UEFA Champions League",BEIN SPORTS 2 | 2026-12-07 15:30 SAST: LFCTV Highlights
+http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+
+#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel | 2026-12-07 15:30 SAST: Tennis Encore" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",Tennis Channel | 2026-12-07 15:30 SAST: Tennis Encore
+http://23.237.104.106:8080/USA_TENNIS/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 15:30 SAST: The F1 Show: Abu Dhabi" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 15:30 SAST: The F1 Show: Abu Dhabi
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 15:30 SAST: SNF: Nott'm Forest v Brighton Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 15:30 SAST: SNF: Nott'm Forest v Brighton Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 15:37 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 15:37 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-07 16:00 SAST: EFL Championship" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - English Premier League",BEIN SPORTS 2 | 2026-12-07 16:00 SAST: EFL Championship
+http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 16:00 SAST: Football's Greatest" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 16:00 SAST: Football's Greatest
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 16:00 SAST: SNF: Brentford v Man City Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 16:00 SAST: SNF: Brentford v Man City Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | 2026-12-07 16:00 SAST: Don't Call It a Comeback" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",VICE TV | 2026-12-07 16:00 SAST: Don't Call It a Comeback
+http://23.237.104.106:8080/USA_VICETV/index.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN 🇲🇽 | 2026-12-07 16:00 SAST: UEFA Champions League en 60" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - UEFA Champions League",TUDN 🇲🇽 | 2026-12-07 16:00 SAST: UEFA Champions League en 60
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 16:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 16:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="Fuse.HD.us2" tvg-name="Fuse | 2026-12-07 16:00 SAST: Funniest Pets & People" tvg-logo="http://dtil.tmsimg.com/assets/s59116_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",Fuse | 2026-12-07 16:00 SAST: Funniest Pets & People
+http://23.237.104.106:8080/USA_FUSE/index.m3u8
+
+#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | 2026-12-07 16:00 SAST: F1H20 World Championship" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",SportsGrid (1080p) | 2026-12-07 16:00 SAST: F1H20 World Championship
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 16:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 16:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-name="HBCU-GO Sports (720p) | 2026-12-07 16:00 SAST: Legends And Legacy" tvg-logo="http://dtil.tmsimg.com/assets/s128535_ll_h9_ab.png?w=360&h=270" group-title="Football - General",HBCU-GO Sports (720p) | 2026-12-07 16:00 SAST: Legends And Legacy
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 16:08 SAST: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 16:08 SAST: Auto Racing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 16:24 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 16:24 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 16:30 SAST: Player Spotlight" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - General",MUTV | 2026-12-07 16:30 SAST: Player Spotlight
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 16:30 SAST: Abu Dhabi F1 GP: Practice 3" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 16:30 SAST: Abu Dhabi F1 GP: Practice 3
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 16:30 SAST: PL: Leeds Utd v Ipswich Town Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 16:30 SAST: PL: Leeds Utd v Ipswich Town Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-name="HBCU-GO Sports (720p) | 2026-12-07 16:30 SAST: Legends And Legacy" tvg-logo="http://dtil.tmsimg.com/assets/s128535_ll_h9_ab.png?w=360&h=270" group-title="Football - General",HBCU-GO Sports (720p) | 2026-12-07 16:30 SAST: Legends And Legacy
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Universal.TV.HD.za" tvg-name="UNIVERSAL TV | 2026-12-07 16:40 SAST: Wild Cards" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/UHD.png" tvg-language="English" group-title="Tennis - General",UNIVERSAL TV | 2026-12-07 16:40 SAST: Wild Cards
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | 2026-12-07 16:43 SAST: Viii Sports 2024 National Championship" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Tennis - General",ESPN8: The Ocho (1080p) | 2026-12-07 16:43 SAST: Viii Sports 2024 National Championship
+https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 17:00 SAST: Premier League" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - English Premier League",MUTV | 2026-12-07 17:00 SAST: Premier League
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 17:00 SAST: Morning Footy" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 17:00 SAST: Morning Footy
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 17:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 17:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="Fuse.HD.us2" tvg-name="Fuse | 2026-12-07 17:00 SAST: Stevie Nicks: Wild at Heart" tvg-logo="http://dtil.tmsimg.com/assets/s59116_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - The Ashes",Fuse | 2026-12-07 17:00 SAST: Stevie Nicks: Wild at Heart
+http://23.237.104.106:8080/USA_FUSE/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 17:00 SAST: Good Morning Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 17:00 SAST: Good Morning Football
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 17:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 17:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 2026-12-07 17:11 SAST: Animal Fight Club" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports - General",NAT GEO WILD | 2026-12-07 17:11 SAST: Animal Fight Club
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820802.m3u8
+
+#EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | 2026-12-07 17:30 SAST: Live: One-Day International Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Willow Cricket HD | 2026-12-07 17:30 SAST: Live: One-Day International Cricket
+http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
+
+#EXTINF:-1 tvg-id="Law.and.Crime.us2" tvg-name="Law and Crime | 2026-12-07 17:30 SAST: Jail" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0021EGJM.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",Law and Crime | 2026-12-07 17:30 SAST: Jail
+https://lawandcrime-tcl.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IFC.HD.us2" tvg-name="IFC | 2026-12-07 17:30 SAST: Sanford and Son" tvg-logo="http://dtil.tmsimg.com/assets/s59444_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - General",IFC | 2026-12-07 17:30 SAST: Sanford and Son
+http://23.237.104.106:8080/USA_IFC/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 17:45 SAST: Simon & Naomi with Liam Lawson" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 17:45 SAST: Simon & Naomi with Liam Lawson
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | 2026-12-07 17:48 SAST: USAC Midgets Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport - General",FloRacing 24/7 | 2026-12-07 17:48 SAST: USAC Midgets Racing
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="BEIN SPORTS 2 | 2026-12-07 17:50 SAST: EFL Championship" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - English Premier League",BEIN SPORTS 2 | 2026-12-07 17:50 SAST: EFL Championship
+http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="TNT | 2026-12-07 17:55 SAST: Cold Case" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png" tvg-language="English" group-title="Football - General",TNT | 2026-12-07 17:55 SAST: Cold Case
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.F1.HD.uk" tvg-name="SKY Sports F1 HD | 2026-12-07 18:00 SAST: Abu Dhabi F1 GP: Qualifying" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3835.png" tvg-language="English" group-title="Motorsport - Formula 1",SKY Sports F1 HD | 2026-12-07 18:00 SAST: Abu Dhabi F1 GP: Qualifying
+http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 18:00 SAST: PL: Bournemouth v Hull City Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 18:00 SAST: PL: Bournemouth v Hull City Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 18:00 SAST: ACC Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 18:00 SAST: ACC Huddle
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="Cooking.Channel.HD.us2" tvg-name="Cooking Channel | 2026-12-07 18:00 SAST: Burgers, Brew & 'Que" tvg-logo="http://dtil.tmsimg.com/assets/s68065_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",Cooking Channel | 2026-12-07 18:00 SAST: Burgers, Brew & 'Que
+http://23.237.104.106:8080/USA_COOKING/index.m3u8
+
+#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-07 18:00 SAST: SEC Football Final" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-07 18:00 SAST: SEC Football Final
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 18:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 18:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-id="HBCUGO.SPORTS.us2" tvg-name="HBCU-GO Sports (720p) | 2026-12-07 18:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s128535_ll_h9_ab.png?w=360&h=270" group-title="Football - General",HBCU-GO Sports (720p) | 2026-12-07 18:00 SAST: College Football
+https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 18:30 SAST: Football's Greatest" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 18:30 SAST: Football's Greatest
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 18:30 SAST: SNF: Nott'm Forest v Brighton Hlts" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - General",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 18:30 SAST: SNF: Nott'm Forest v Brighton Hlts
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="Boomerang.us2" tvg-name="BOOMERANG | 2026-12-07 18:40 SAST: Tom and Jerry Tales" tvg-logo="http://dtil.tmsimg.com/assets/s21883_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - General",BOOMERANG | 2026-12-07 18:40 SAST: Tom and Jerry Tales
+http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="UNBEATEN | 2026-12-07 19:00 SAST: United Fight Alliance" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="Combat Sports - General",UNBEATEN | 2026-12-07 19:00 SAST: United Fight Alliance
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 2026-12-07 19:00 SAST: Match Day Review" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="Football - General",MUTV | 2026-12-07 19:00 SAST: Match Day Review
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="Virgin.Media.One.HD.ie" tvg-name="IRE  Virgin Media One [UK] | 2026-12-07 19:00 SAST: Judge Judy" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1239_f.png" tvg-language="English" group-title="Combat Sports - General",IRE  Virgin Media One [UK] | 2026-12-07 19:00 SAST: Judge Judy
+http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | 2026-12-07 19:00 SAST: Best of Morning Footy" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports Golazo Network | 2026-12-07 19:00 SAST: Best of Morning Footy
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 19:00 SAST: United Rugby Championship" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - United Rugby Championship",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K) | 2026-12-07 19:00 SAST: United Rugby Championship
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 19:00 SAST: Live: The Premier League Show" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - English Premier League",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | 2026-12-07 19:00 SAST: Live: The Premier League Show
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="CBS.Sports.HQ.us2" tvg-name="CBS Sports HQ (720p) | 2026-12-07 19:00 SAST: Live: Just Football" tvg-logo="http://dtil.tmsimg.com/assets/s108919_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",CBS Sports HQ (720p) | 2026-12-07 19:00 SAST: Live: Just Football
+https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
+
+#EXTINF:-1 tvg-id="BYU-TV.us2" tvg-name="BYU TV (1080p) | 2026-12-07 19:00 SAST: Live: BYU Sports Nation" tvg-logo="http://dtil.tmsimg.com/assets/s21855_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - General",BYU TV (1080p) | 2026-12-07 19:00 SAST: Live: BYU Sports Nation
+https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 2026-12-07 19:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",ACC Network | 2026-12-07 19:00 SAST: College Football
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | 2026-12-07 19:00 SAST: Live: The Aftermath" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - General",NFL Network | 2026-12-07 19:00 SAST: Live: The Aftermath
+https://tvsen6.aynaott.com/nfl/index.m3u8
+
+#EXTINF:-1 tvg-id="Investigation.Discovery.HD.us2" tvg-name="Investigation Discovery | 2026-12-07 19:00 SAST: Diabolical" tvg-logo="http://dtil.tmsimg.com/assets/s65342_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - General",Investigation Discovery | 2026-12-07 19:00 SAST: Diabolical
+http://212.5.144.156:8080/id/index.m3u8
+
+#EXTINF:-1 tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network | 2026-12-07 19:00 SAST: College Football" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-language="English" group-title="Football - General",SEC Network | 2026-12-07 19:00 SAST: College Football
+http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | 2026-12-07 19:00 SAST: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket - General",Shop LC (1080p) | 2026-12-07 19:00 SAST: Shopping
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
 
