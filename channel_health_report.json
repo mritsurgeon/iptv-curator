@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-06T13:58:18.846535+00:00",
+  "generated_at_utc": "2026-12-06T22:56:24.599775+00:00",
   "total_channels": 3295,
   "by_verification_status": {
-    "working": 340,
-    "auth_required": 873,
-    "inactive": 2082
+    "working": 337,
+    "inactive": 2083,
+    "auth_required": 875
   },
   "by_sport": {
     "Football": 1871,
@@ -40,8 +40,8 @@
     "ITV Sport": 5,
     "Sportsnet": 12
   },
-  "auth_required_count": 873,
-  "inactive_count": 2082,
+  "auth_required_count": 875,
+  "inactive_count": 2083,
   "review_candidates": [
     {
       "channel_id": "bicolor_b4f0c2e8f0",
@@ -67,6 +67,16 @@
       "channel_id": "fetv_ca6de0613f",
       "name": "FETV",
       "url": "http://89.187.179.148:826/1368/gXwiagaXda/119032"
+    },
+    {
+      "channel_id": "hbo2_50ca98f6dc",
+      "name": "HBO 2",
+      "url": "http://fr01.spr24.net/22941/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "irevirginmediatwouk_d973edbc4f",
+      "name": "IRE  Virgin Media Two [UK]",
+      "url": "http://fr01.spr24.net/24706/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "espn7_ad2ea3fa1f",
@@ -302,19 +312,14 @@
       "channel_id": "itv41uk_9a8c04907d",
       "name": "ITV4 +1 UK",
       "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
-    },
-    {
-      "channel_id": "nbcsportsboston_c1d773f6a8",
-      "name": "NBC Sports Boston FHD",
-      "url": "https://windnew.newkso.ru/wind/premium754/mono.m3u8"
-    },
-    {
-      "channel_id": "premiersports1_6f4ceb39fb",
-      "name": "Premier Sports 1",
-      "url": "http://9tl7o5bs.rostelekom.xyz/iptv/LQ3H9GP9M7UA6M/2160/index.m3u8"
     }
   ],
   "inactive_channels": [
+    {
+      "channel_id": "studiouniversal_f92add6d76",
+      "name": "STUDIO UNIVERSAL",
+      "url": "http://45.186.106.207:8000/play/a07t/index.m3u8"
+    },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
       "name": "28/11 11:30 PM | Elche vs Atletico Madrid (UK\u2503 PREMIER SPORTS 2 FHD (UK))",
@@ -559,11 +564,6 @@
       "channel_id": "espn12201470kmal_703577b3c3",
       "name": "ESPN 1220/1470 \u2013 KMAL",
       "url": "http://ice23.securenetsystems.net/KGIR"
-    },
-    {
-      "channel_id": "espn1240wton_5714d9516d",
-      "name": "ESPN 1240 \u2013 WTON",
-      "url": "http://ice7.securenetsystems.net/WTONAM"
     }
   ]
 }
