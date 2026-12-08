@@ -4,17 +4,11 @@
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",beIN Sports USA
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (United States) HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN 2 (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel 2 (1080p)" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" tvg-language="English" group-title="Tennis - Grand Slams",Tennis Channel 2 (1080p)
-https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Fight.Network.us2" tvg-name="Fight Network (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s121992_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Tennis",Fight Network (720p)
 https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
@@ -69,6 +63,9 @@ https://amg01884-gac-amg01884c1-vizio-us-5495.playouts.now.amagi.tv/playlist.m3u
 
 #EXTINF:-1 tvg-id="Sky.Comedy.ie" tvg-name="Sky Comedy" tvg-language="English" group-title="Tennis",Sky Comedy
 http://fr01.spr24.net/832/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-id="TennisChannel.us@Plus2" tvg-name="TennisChannel 2 (720p)" tvg-logo="https://i.imgur.com/tsljAnY.png" tvg-language="English" group-title="Tennis",TennisChannel 2 (720p)
+https://amg01444-tennischannel-amg01444c2-vizio-us-2327.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="AXS.TV.us2" tvg-name="AXS TV" tvg-logo="http://dtil.tmsimg.com/assets/s28506_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",AXS TV
 https://tvsen6.aynaott.com/axs/index.m3u8

@@ -1,48 +1,55 @@
 {
-  "generated_at_utc": "2026-12-08T02:33:24.554393+00:00",
-  "total_channels": 4017,
+  "generated_at_utc": "2026-12-08T15:53:11.463716+00:00",
+  "total_channels": 4563,
   "by_verification_status": {
-    "working": 338,
-    "auth_required": 913,
-    "inactive": 2766
+    "working": 355,
+    "inactive": 3226,
+    "auth_required": 982
   },
   "by_sport": {
-    "Motorsport": 1023,
+    "Motorsport": 1021,
     "Rugby": 522,
-    "Combat Sports": 1488,
-    "Football": 1843,
-    "Tennis": 911,
-    "Cricket": 268,
-    "Multi-Sport": 221
+    "Combat Sports": 1496,
+    "Football": 1782,
+    "Tennis": 906,
+    "Cricket": 270,
+    "Multi-Sport": 219
   },
   "by_language": {
-    "English": 1719,
-    "English + Other": 36,
-    "Other Language": 72,
-    "Unknown": 2190
+    "English": 1680,
+    "English + Other": 44,
+    "Other Language": 75,
+    "Unknown": 2764
   },
   "by_broadcaster": {
     "Fox Sports": 70,
-    "Sky Sports": 273,
+    "Sky Sports": 301,
     "Tennis Channel": 30,
     "beIN Sports": 411,
     "ESPN": 498,
-    "NBC Sports": 19,
+    "NBC Sports": 27,
     "Willow Cricket": 47,
-    "Unspecified": 2097,
-    "CBS Sports": 12,
+    "Unspecified": 2592,
+    "CBS Sports": 25,
     "Premier Sports": 46,
     "DAZN": 175,
     "TSN": 7,
     "Eurosport": 165,
-    "SuperSport": 61,
+    "SuperSport": 62,
     "ITV Sport": 6,
     "Sportsnet": 13,
-    "TNT Sports": 87
+    "TNT Sports": 87,
+    "Optus Sport": 1
   },
-  "auth_required_count": 913,
-  "inactive_count": 2766,
+  "auth_required_count": 982,
+  "inactive_count": 3226,
   "review_candidates": [
+    {
+      "channel_id": "ufcchannel_935583bae6",
+      "name": "UFC CHANNEL",
+      "score": 59.65,
+      "language": "Other Language"
+    },
     {
       "channel_id": "bicolor_b4f0c2e8f0",
       "name": "Bicolor+ (720p)",
@@ -328,9 +335,19 @@
   ],
   "inactive_channels": [
     {
+      "channel_id": "foxsports1argentinaalt_4edf115bea",
+      "name": "FOX Sports 1 Argentina (alt)",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
+    },
+    {
       "channel_id": "cookingchannel_c97c505d80",
       "name": "Cooking Channel",
       "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8"
+    },
+    {
+      "channel_id": "foxsports2argentinaalt_5ecc345ca6",
+      "name": "FOX Sports 2 Argentina (alt)",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports2.stream/playlist.m3u8"
     },
     {
       "channel_id": "espn2_1d83406911",
@@ -566,16 +583,6 @@
       "channel_id": "1750concacafwchampionshipqualify_2f81b586bb",
       "name": "17:50  | Concacaf W Championship Qualifying | Haiti vs. Anguilla | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3gHhatFvfrcn0LiAj4dZGec"
-    },
-    {
-      "channel_id": "1750concacafwchampionshipqualify_b526342f0c",
-      "name": "17:50  | Concacaf W Championship Qualifying | Panam\u00e1 vs. Aruba | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jYJt4aMThwzRV5cG0y_59T"
-    },
-    {
-      "channel_id": "1800nhlnationalhockeyleaguewinni_cef18dc424",
-      "name": "18:00  | NHL (National Hockey League) | Winnipeg Jets vs. St. Louis Blues | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jtXAxaHlBs6V_WBnZTyK2M"
     }
   ]
 }

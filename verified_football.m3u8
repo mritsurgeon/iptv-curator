@@ -4,9 +4,6 @@
 #EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="Sky Sports Action" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1333.png" tvg-language="English" group-title="Football - International tournaments",Sky Sports Action
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 
-#EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football - International tournaments",beIN Sports USA
-https://tvsen6.aynaott.com/beinsports/index.m3u8
-
 #EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football - International tournaments",FOX SPORTS 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 
@@ -20,7 +17,7 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football",NFL Network
-https://tvsen6.aynaott.com/nfl/index.m3u8
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="Football - Continental club competitions",Real Madrid
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
@@ -41,7 +38,7 @@ https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
 
 #EXTINF:-1 tvg-id="beINSports2.au" tvg-name="beIN SPORTS 2" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Football - International tournaments",beIN SPORTS 2
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987844.m3u8
+http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8
 
 #EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Football - Continental club competitions",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
@@ -238,6 +235,9 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/158.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Mix [UK]" tvg-language="English" group-title="Football - International tournaments",Sky Sports Mix [UK]
 http://fr01.spr24.net/24240/index.m3u8?token=BQF9PmuRpcxUqR
 
+#EXTINF:-1 tvg-id="Strongman.us@Germany" tvg-name="Strongman Champions League (720p)" tvg-logo="https://i.imgur.com/bVQBF6R.png" tvg-language="English" group-title="Football - Continental club competitions",Strongman Champions League (720p)
+https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="beINSports3.au" tvg-name="beIN SPORTS 3" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English + Other" group-title="Football - International tournaments",beIN SPORTS 3
 http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
 
@@ -274,21 +274,6 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/18.m3u8
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 Séries Films" group-title="Football - International tournaments",TF1 Séries Films
 http://tv.streambox.fr/live/testlivestream/testlivestream/17.m3u8
 
-#EXTINF:-1 tvg-name="DAZN EVENT 2" group-title="Football - International tournaments",DAZN EVENT 2
-http://31.43.191.154:8008/sunshine/s8Y4spa-Q79XRYoe5FkSCu3WS7Yxqdt_c4l1SsE0oIHKiuMU_WJJQcMpP-3LpDZ3lxmNnd7rNJzR73d6UGXNYMHz0jWrfmFhKmy_lVRBuWGNY8LW_xx4i5QECVHYfck98SkX54lZqRAZKXE4s7JMZ5RxxiHmZkMzopSOlWuu1XLhEGitlaXCRG2bNP0qzjMG72Woz6Xm4H4ys_68SmPC2y8QiiRVaW0Z40ikPWndjioX81tjqyfVQYi2kKnZD1w1/hls/index.m3u8
-
-#EXTINF:-1 tvg-name="DAZN EVENT 3" group-title="Football - International tournaments",DAZN EVENT 3
-https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/Wg7p8sbAcort9UK-e8f72up7Zyy8fMiR6fr_p4OClJlt1URbudw3QLd10Qqxy1BnnRMtfshPW3TUikM_-0n-1JXbelr_oWRUVv1OpCbp4U0CeisNNIwy1jQLYpbXmdSWV2YDlvchChbP8v769L8bDOhYSjIOt3RonPTsIPr_ihk4PHtUvC8a_52H7_UoyVvAKSU6NZMCTCg7fOgrSZAVv5JUbVgxvEPlj290zknwbyo/hls/index.m3u8
-
-#EXTINF:-1 tvg-name="DAZN EVENT 5" group-title="Football - International tournaments",DAZN EVENT 5
-https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/JIsIUlg_a2x5mz2mm3WtqOJj97l6QEpUBqT5nmx5H_wGWwmT_B1tw4q3FqvyN2FMAjut-NOTfQT9ijbNf9vimGUv5MkaMf-A-6NTLwKihxzjzti2yRCmtiYDiJ28OExsJYsDJsTOOJq7n8BVO-CffGyZQpPAXtq6nrTGGFTyPStk6D6eueXiZuCU2mB_PxGuUrWQxOe1Spy3nDvyhsTk-WQn0qOU1srH1sWvOv61RUYDplm0Wabltvbxqlbn5odE/hls/index.m3u8
-
-#EXTINF:-1 tvg-name="DAZN EVENT 6" group-title="Football - International tournaments",DAZN EVENT 6
-http://185.244.37.56:8008/sunshine/N3XvRBwIU4dBS721esz6f3b7E8DvO65FJsyAddBwNt1mCq7ZbVRf2yDjov6lvhapbi4BHH9erHBM32sSUe_JqYdnPT9hYgdHM-xfPqsvp7LL2WLtLn3RrlV2T84BQW9ZYWrEs75671Nfx77M0Y_wE6JVii_G7frRitdamUvkeQWElTDAlU4jvSVh5ra7mo0Twb5WcArC6TzhSLvEJmpKuwnGAdi7pUv_GypI1qgZ5Wh8Jmew94Cd7OLDpYxT3XZE/hls/index.m3u8
-
-#EXTINF:-1 tvg-name="DAZN EVENT 7" group-title="Football - International tournaments",DAZN EVENT 7
-http://185.244.37.56:8008/sunshine/gIOBPjZ6abpWsQuNbLg9KKxVRm3cwGbHdG1naYrwJxSeXMqVHVWdVyyHgD_3PPA5pQRkOXBBA1ucCqF50igs5oesIJvuQC83lweEZaTJal2xHdOiB-XYx8oW5LKrLK91EVhD_rbWh_QbCeOvLBLvOvnLmPHHhwtnYOJ5ci6lxQ9z8dQ9bwTfNA5hXljXaGglFqPgkuVl7fwrUxHzVTzDJZIo11qV17pGCk2A2gukFjATOC8lleKR8Vx6R-G9e7PH/hls/index.m3u8
-
 #EXTINF:-1 tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1 Russia (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Football - International tournaments",Eurosport 1 Russia (1080p)
 https://s7.iptv-24.net/1439/playlist.m3u8
 
@@ -312,6 +297,9 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/19.m3u8
 
 #EXTINF:-1 tvg-name="beIN SPORTS HABER" group-title="Football - International tournaments",beIN SPORTS HABER
 http://fr01.spr24.net/18363/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="MLS TV" tvg-logo="N/A" group-title="Football - Domestic leagues and cups",MLS TV
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb626cfcaf83414128f439c/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=1c7d8272-7089-11eb-842e-ed7bad763363&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=83907acb-ee3c-4b1f-8026-c92526fccb6e&userId=&serverSideAds=true
 
 #EXTINF:-1 tvg-id="CCTVStormFootball.cn@HD" tvg-name="CCTV-Storm Football (1080p)" tvg-logo="https://i.imgur.com/Fy6HkX0.png" group-title="Football",CCTV-Storm Football (1080p)
 http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
@@ -342,9 +330,6 @@ http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 SERIES FILMS" tvg-logo="http://51.158.145.100/picons/logos/france/820867.png" tvg-language="Other Language" group-title="Football - International tournaments",TF1 SERIES FILMS
 http://44.tvdragon.com/live/852762995/ZpkJ4512/820867.m3u8
-
-#EXTINF:-1 tvg-name="DAZN EVENT 4" tvg-language="Other Language" group-title="Football - International tournaments",DAZN EVENT 4
-http://185.244.37.56:8008/sunshine/svQd7tbpdyl_GIcEBaToupZPpPp8zMa7yG-VinncKviL33aNbNfzNA4LDGQwk_8xnJtOPbtgciwOJsYuT0It6c_rU5ADbaU-PAKl1OEz6aHlXTQvC9IwlBOZR3ckCjCGrkLb_-64_WA5prKrOfNDTpE__hiMplV3WaYHKj4pHrjiPgzlarKJQSvY2hddPJeHmi6xs_d-zFQTBDYv0eXt16lMXk45cm3l7zuMCQcRruwZYNWMYZk5x_XrcEFItUqq/hls/index.m3u8
 
 #EXTINF:-1 tvg-name="DAZN LA LIGA" tvg-language="Other Language" group-title="Football - International tournaments",DAZN LA LIGA
 http://tv.streambox.fr/live/testlivestream/testlivestream/159.m3u8
