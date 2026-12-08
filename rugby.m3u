@@ -7,9 +7,6 @@ http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 #EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
 
-#EXTINF:-1 tvg-id="Virgin.Media.One.HD.ie" tvg-name="IRE  Virgin Media One [UK]" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1239_f.png" tvg-language="English" group-title="Rugby - International competitions",IRE  Virgin Media One [UK]
-http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR
-
 #EXTINF:-1 tvg-id="ITV1.HD.uk" tvg-name="ITV1" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb6504.png" tvg-language="English" group-title="Rugby - International competitions",ITV1
 http://88.24.158.226:4028/bysid/1004
 
@@ -22,6 +19,9 @@ https://live.mediatech.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u
 #EXTINF:-1 tvg-id="UTV.uk" tvg-name="UTV (720p)" tvg-language="English" group-title="Rugby - International competitions",UTV (720p)
 https://v2.tustreaming.cl/utv/index.m3u8
 
+#EXTINF:-1 tvg-id="DangerTV.us2" tvg-name="DangerTV (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s120204_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Rugby",DangerTV (1080p)
+https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/dangertv/vizio_us/latest/main/hls/playlist.m3u8
+
 #EXTINF:-1 tvg-id="TSN.2.ca2" tvg-name="TSN 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-2-ca.png" tvg-language="English" group-title="Rugby",TSN 2
 https://tvsen5.aynaott.com/tsn2/index.m3u8
 
@@ -31,6 +31,9 @@ https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u
 #EXTINF:-1 tvg-id="543422" tvg-name="EUROSPORT 360 1" tvg-logo="http://51.158.145.100/picons/logos/france/543422.png" tvg-language="English" group-title="Rugby - Sevens and rugby league",EUROSPORT 360 1
 http://44.tvdragon.com/live/852762995/ZpkJ4512/543422.m3u8
 
+#EXTINF:-1 tvg-id="Virgin.Media.One.HD.ie" tvg-name="IRE  Virgin Media One [UK]" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1239_f.png" tvg-language="English" group-title="Rugby - International competitions",IRE  Virgin Media One [UK]
+http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR
+
 #EXTINF:-1 tvg-id="HauntTV.au" tvg-name="Haunt TV (1080p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2412/image" tvg-language="English" group-title="Rugby",Haunt TV (1080p)
 https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
 
@@ -39,9 +42,6 @@ http://fr01.spr24.net/24240/index.m3u8?token=BQF9PmuRpcxUqR
 
 #EXTINF:-1 tvg-id="RugbyPassTV" tvg-name="Rugby Pass TV" tvg-language="English" group-title="Rugby",Rugby Pass TV
 https://97bf7b92.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9SdWdieVBhc3NUVl9ITFM/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 SERIES FILMS" tvg-logo="http://51.158.145.100/picons/logos/france/820867.png" tvg-language="English + Other" group-title="Rugby - International competitions",TF1 SERIES FILMS
-http://44.tvdragon.com/live/852762995/ZpkJ4512/820867.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport1.fr@Czechia" tvg-name="Eurosport 1 Czechia" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",Eurosport 1 Czechia
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
@@ -55,10 +55,10 @@ http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr@Hungary" tvg-name="Eurosport 2 Hungary" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",Eurosport 2 Hungary
 http://88.212.7.14/live/esp2_hun/index.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport1.fr@France" tvg-name="Eurosport 1 HD" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",Eurosport 1 HD
+#EXTINF:-1 tvg-id="Eurosport1.fr@France" tvg-name="EUROSPORT 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 1
 http://myott.top/stream/DT6QU63K5VX/176.m3u8?checkedby:iptvcat.com
 
-#EXTINF:-1 tvg-id="Eurosport2.fr@France" tvg-name="Eurosport 2 HD" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",Eurosport 2 HD
+#EXTINF:-1 tvg-id="Eurosport2.fr@France" tvg-name="EUROSPORT 2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 2
 http://myott.top/stream/DT6QU63K5VX/192.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1 Russia (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",Eurosport 1 Russia (1080p)
