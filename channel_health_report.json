@@ -1,55 +1,49 @@
 {
-  "generated_at_utc": "2026-12-08T15:53:11.463716+00:00",
-  "total_channels": 4563,
+  "generated_at_utc": "2026-12-09T02:12:36.048488+00:00",
+  "total_channels": 5122,
   "by_verification_status": {
-    "working": 355,
-    "inactive": 3226,
-    "auth_required": 982
+    "working": 391,
+    "auth_required": 1053,
+    "inactive": 3678
   },
   "by_sport": {
-    "Motorsport": 1021,
-    "Rugby": 522,
-    "Combat Sports": 1496,
-    "Football": 1782,
-    "Tennis": 906,
-    "Cricket": 270,
-    "Multi-Sport": 219
+    "Football": 2180,
+    "Motorsport": 1042,
+    "Rugby": 533,
+    "Combat Sports": 1645,
+    "Tennis": 935,
+    "Cricket": 288,
+    "Multi-Sport": 400
   },
   "by_language": {
-    "English": 1680,
+    "English": 1960,
     "English + Other": 44,
-    "Other Language": 75,
-    "Unknown": 2764
+    "Unknown": 3020,
+    "Other Language": 98
   },
   "by_broadcaster": {
-    "Fox Sports": 70,
-    "Sky Sports": 301,
-    "Tennis Channel": 30,
-    "beIN Sports": 411,
-    "ESPN": 498,
-    "NBC Sports": 27,
+    "CBS Sports": 33,
+    "Fox Sports": 128,
+    "Sky Sports": 358,
+    "Tennis Channel": 31,
+    "ESPN": 504,
+    "NBC Sports": 28,
     "Willow Cricket": 47,
-    "Unspecified": 2592,
-    "CBS Sports": 25,
+    "beIN Sports": 413,
+    "Unspecified": 2999,
     "Premier Sports": 46,
-    "DAZN": 175,
-    "TSN": 7,
-    "Eurosport": 165,
-    "SuperSport": 62,
+    "DAZN": 179,
+    "TSN": 14,
+    "Eurosport": 166,
+    "SuperSport": 63,
     "ITV Sport": 6,
-    "Sportsnet": 13,
+    "Sportsnet": 19,
     "TNT Sports": 87,
     "Optus Sport": 1
   },
-  "auth_required_count": 982,
-  "inactive_count": 3226,
+  "auth_required_count": 1053,
+  "inactive_count": 3678,
   "review_candidates": [
-    {
-      "channel_id": "ufcchannel_935583bae6",
-      "name": "UFC CHANNEL",
-      "score": 59.65,
-      "language": "Other Language"
-    },
     {
       "channel_id": "bicolor_b4f0c2e8f0",
       "name": "Bicolor+ (720p)",
@@ -63,9 +57,33 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "mnbsport_5a58f88a1b",
+      "name": "MNB Sport (1080p)",
+      "score": 59.1,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "clarosports_c924700147",
       "name": "Claro Sports (1080p)",
-      "score": 57.88,
+      "score": 58.1,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "jordansport_0a84c68e8f",
+      "name": "Jordan Sport (1080p)",
+      "score": 57.7,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "laligam_07b863ede0",
+      "name": "LA LIGA M+",
+      "score": 57.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "sportivnyy_b140dcc7da",
+      "name": "Sportivnyy (1080p)",
+      "score": 57.1,
       "language": "Other Language"
     },
     {
@@ -335,19 +353,9 @@
   ],
   "inactive_channels": [
     {
-      "channel_id": "foxsports1argentinaalt_4edf115bea",
-      "name": "FOX Sports 1 Argentina (alt)",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
-    },
-    {
       "channel_id": "cookingchannel_c97c505d80",
       "name": "Cooking Channel",
       "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports2argentinaalt_5ecc345ca6",
-      "name": "FOX Sports 2 Argentina (alt)",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports2.stream/playlist.m3u8"
     },
     {
       "channel_id": "espn2_1d83406911",
@@ -375,9 +383,19 @@
       "url": "http://38.210.3.64:8090/play/a0np/index.m3u8"
     },
     {
+      "channel_id": "foxsports1argentinaalt_4edf115bea",
+      "name": "FOX Sports 1 Argentina (alt)",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
+    },
+    {
       "channel_id": "skysportspremierleague_af8bf1c363",
       "name": "Sky sports Premier League",
       "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
+    },
+    {
+      "channel_id": "beinsportsusa_60e0d91ef5",
+      "name": "beIN Sports USA",
+      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
     },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
@@ -465,6 +483,11 @@
       "url": "https://live.amperwave.net/manifest/townsquare-wtmmfmaac-hlsc3.m3u8"
     },
     {
+      "channel_id": "1050espn_b77a7fb84f",
+      "name": "1050 ESPN",
+      "url": "https://live.amperwave.net/manifest/goodkarma-wepnamaac-ibc"
+    },
+    {
       "channel_id": "1050espndecatur_1b7d61ca16",
       "name": "1050 ESPN Decatur",
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/WDZAMAAC.aac"
@@ -540,6 +563,11 @@
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
     },
     {
+      "channel_id": "1600espn_9398deed31",
+      "name": "1600 ESPN",
+      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
+    },
+    {
       "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
       "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
@@ -573,16 +601,6 @@
       "channel_id": "1730mlbchicagowhitesoxvskansasci_bfe43422ba",
       "name": "17:30  | MLB | Chicago White Sox vs. Kansas City Royals | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jBGWCema6L5YtckN10B4tK"
-    },
-    {
-      "channel_id": "1745conmebollibertadoresplatense_2f021aa4b6",
-      "name": "17:45  | CONMEBOL Libertadores | Platense (ARG) vs. Corinthians (BRA) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jh7WDcrB1W4Mk-wE2qoVCU"
-    },
-    {
-      "channel_id": "1750concacafwchampionshipqualify_2f81b586bb",
-      "name": "17:50  | Concacaf W Championship Qualifying | Haiti vs. Anguilla | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3gHhatFvfrcn0LiAj4dZGec"
     }
   ]
 }
