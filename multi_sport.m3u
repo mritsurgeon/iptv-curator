@@ -103,6 +103,9 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
 #EXTINF:-1 tvg-id="beINSports3.au" tvg-name="beIN SPORTS 3" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English + Other" group-title="Multi-Sport",beIN SPORTS 3
 http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
 
+#EXTINF:-1 tvg-id="NHK.World.HD.uk" tvg-name="NHK World" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3147.png" tvg-language="English" group-title="Multi-Sport",NHK World
+http://103.175.73.12:8080/live/417/417_0.m3u8
+
 #EXTINF:-1 tvg-id="NBC.Sports.4K.us2" tvg-name="NBC Sports (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s47004_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",NBC Sports (1080p)
 https://xumo-xumoent-vc-122-sjv70.fast.nbcuni.com/live/master.m3u8
 
@@ -141,6 +144,9 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="Fox.Sports.4K.us2" tvg-name="FOX Sports (1080p)" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s110839_h15_aa.png" tvg-language="English + Other" group-title="Multi-Sport",FOX Sports (1080p)
 http://45.188.229.33:8000/play/a1dh/index.m3u8
+
+#EXTINF:-1 tvg-name="[Live] Rugby World cup Vs Rugby World Cup - PREMIER SPORTS - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/431/image/dark" tvg-language="English" group-title="Multi-Sport",[Live] Rugby World cup Vs Rugby World Cup - PREMIER SPORTS - AQ
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="LSTV HD | TH Lạng Sơn" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Multi-Sport",LSTV HD | TH Lạng Sơn
 https://live.mediatech.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
@@ -262,6 +268,9 @@ http://myott.top/stream/DT6QU63K5VX/192.m3u8?checkedby:iptvcat.com
 #EXTINF:-1 tvg-id="987842" tvg-name="beIN SPORTS 4" tvg-logo="http://51.158.145.100/picons/logos/bein/987842.png" group-title="Multi-Sport",beIN SPORTS 4
 http://tv.streambox.fr/live/testlivestream/testlivestream/18.m3u8
 
+#EXTINF:-1 tvg-name="FOX SPORTS USA" tvg-logo="N/A" tvg-language="English" group-title="Multi-Sport",FOX SPORTS USA
+http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5a74b8e1e22a61737979c6bf/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=bff334c2-6307-11eb-b3fa-019cb96f121b&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=dffc36b9-57c6-4973-9903-2f83d465ac40&userId=&serverSideAds=true
+
 #EXTINF:-1 tvg-id="Eurosport1.fr@Russia" tvg-name="Eurosport 1 Russia (1080p)" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Multi-Sport",Eurosport 1 Russia (1080p)
 https://s7.iptv-24.net/1439/playlist.m3u8
 
@@ -270,6 +279,27 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Multi-Sport",Eurosport 2 Russia (1080p)
 https://s7.iptv-24.net/1452/playlist.m3u8
+
+#EXTINF:-1 tvg-name="SuperSport 10 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 10 [UK]
+http://fr01.spr24.net/24430/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 11 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 11 [UK]
+http://fr01.spr24.net/24431/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 12 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 12 [UK]
+http://fr01.spr24.net/24432/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 5 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 5 [UK]
+http://fr01.spr24.net/24425/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 6 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 6 [UK]
+http://fr01.spr24.net/24426/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 7 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 7 [UK]
+http://fr01.spr24.net/24427/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 8 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 8 [UK]
+http://fr01.spr24.net/24428/index.m3u8?token=BQF9PmuRpcxUqR
 
 #EXTINF:-1 tvg-name="TSN The Ocho (1080p)" tvg-language="English" group-title="Multi-Sport",TSN The Ocho (1080p)
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
@@ -339,6 +369,45 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/19.m3u8
 
 #EXTINF:-1 tvg-name="beIN SPORTS HABER" group-title="Multi-Sport",beIN SPORTS HABER
 http://fr01.spr24.net/18363/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sport 1" tvg-language="English" group-title="Multi-Sport",Sky Sport 1
+http://fr01.spr24.net/800/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sport 2" tvg-language="English" group-title="Multi-Sport",Sky Sport 2
+http://fr01.spr24.net/801/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sport Austria" tvg-language="English" group-title="Multi-Sport",Sky Sport Austria
+http://fr01.spr24.net/10043/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sport News" tvg-language="English" group-title="Multi-Sport",Sky Sport News
+http://fr01.spr24.net/19077/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sport News HD [DE]" tvg-language="English" group-title="Multi-Sport",Sky Sport News HD [DE]
+http://fr01.spr24.net/826/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sports Golf [UK]" tvg-language="English" group-title="Multi-Sport",Sky Sports Golf [UK]
+http://fr01.spr24.net/24235/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sports News [UK]" tvg-language="English" group-title="Multi-Sport",Sky Sports News [UK]
+http://fr01.spr24.net/24223/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sports Premiere League [UK]" tvg-language="English" group-title="Multi-Sport",Sky Sports Premiere League [UK]
+http://fr01.spr24.net/24227/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="Sky Sports Races [UK]" tvg-language="English" group-title="Multi-Sport",Sky Sports Races [UK]
+http://fr01.spr24.net/24242/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 1 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 1 [UK]
+http://fr01.spr24.net/24421/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 2 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 2 [UK]
+http://fr01.spr24.net/24422/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 3 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 3 [UK]
+http://fr01.spr24.net/24423/index.m3u8?token=BQF9PmuRpcxUqR
+
+#EXTINF:-1 tvg-name="SuperSport 4 [UK]" tvg-language="English" group-title="Multi-Sport",SuperSport 4 [UK]
+http://fr01.spr24.net/24424/index.m3u8?token=BQF9PmuRpcxUqR
 
 #EXTINF:-1 tvg-id="MpiraTV.mw@SD" tvg-name="Mpira TV (1080p)" tvg-logo="https://i.imgur.com/n9RQLIM.jpg" tvg-language="English" group-title="Multi-Sport",Mpira TV (1080p)
 https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8
