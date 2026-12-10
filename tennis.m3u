@@ -4,6 +4,9 @@
 #EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 
+#EXTINF:-1 tvg-id="beINSports1.au" tvg-name="beIN SPORTS 1" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="English" group-title="Tennis - Season-ending championships",beIN SPORTS 1
+http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
@@ -40,9 +43,6 @@ https://wurldangertv.global.transmit.live/hls/6862ae41cebca70ae8b8c068/v1/danger
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",SportsGrid (1080p)
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:-1 tvg-id="543422" tvg-name="EUROSPORT 360 1" tvg-logo="http://51.158.145.100/picons/logos/france/543422.png" tvg-language="English" group-title="Tennis - Grand Slams",EUROSPORT 360 1
-http://44.tvdragon.com/live/852762995/ZpkJ4512/543422.m3u8
-
 #EXTINF:-1 tvg-id="CNN.HD.us2" tvg-name="CNN" tvg-logo="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Tennis",CNN
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 
@@ -70,14 +70,14 @@ http://fr01.spr24.net/832/index.m3u8?token=BQF9PmuRpcxUqR
 #EXTINF:-1 tvg-id="AXS.TV.us2" tvg-name="AXS TV" tvg-logo="http://dtil.tmsimg.com/assets/s28506_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",AXS TV
 https://tvsen6.aynaott.com/axs/index.m3u8
 
-#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis (1080p)" tvg-logo="https://i.imgur.com/iqJJTmH.png" tvg-language="English" group-title="Tennis",CCTV-Golf & Tennis (1080p)
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
-
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Latin America Colombia (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a08q/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 3
 http://181.78.197.59:8000/play/a081/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5
+http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5 Latin America (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
@@ -90,12 +90,6 @@ http://38.211.118.56:50002/play/a0fa/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Brazil" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN Brazil
 http://181.78.197.59:8000/play/a07z/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5
-http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
-
-#EXTINF:-1 tvg-id="beINSports1.au" tvg-name="beIN SPORTS 1" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="English + Other" group-title="Tennis - Season-ending championships",beIN SPORTS 1
-http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
 
 #EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="Golf Channel" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",Golf Channel
 https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
@@ -130,23 +124,26 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Tennis - Grand Slams",Eurosport 2 Russia (1080p)
 https://s7.iptv-24.net/1452/playlist.m3u8
 
+#EXTINF:-1 tvg-id="543422" tvg-name="EUROSPORT 360 1" tvg-logo="http://51.158.145.100/picons/logos/france/543422.png" group-title="Tennis - Grand Slams",EUROSPORT 360 1
+http://44.tvdragon.com/live/852762995/ZpkJ4512/543422.m3u8
+
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV-Golf & Tennis (1080p)" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="Tennis",CCTV-Golf & Tennis (1080p)
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" tvg-language="Other Language" group-title="Tennis - Grand Slams",TNT Sports Premium ArgentinaHD (1080p)
 http://181.78.79.131:8000/play/a0q9
 
 #EXTINF:-1 tvg-id="Eurosport1.fr@Germany" tvg-name="Eurosport 1 Germany" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-language="Other Language" group-title="Tennis - Grand Slams",Eurosport 1 Germany
 http://90.183.52.46:4000/play/a06v/index.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport1.fr@Romania" tvg-name="Eurosport 1 Romania" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-language="Other Language" group-title="Tennis - Grand Slams",Eurosport 1 Romania
-http://89.44.231.73:7000/eurosport
-
 #EXTINF:-1 tvg-id="Eurosport2.fr@Germany" tvg-name="Eurosport 2 Germany" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-language="Other Language" group-title="Tennis - Grand Slams",Eurosport 2 Germany
 http://46.244.99.71:8181/stream/74/index.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport2.fr@Romania" tvg-name="Eurosport 2 Romania" tvg-logo="https://i.imgur.com/f56dHgR.png" tvg-language="Other Language" group-title="Tennis - Grand Slams",Eurosport 2 Romania
-http://89.44.231.73:7000/eurosport2
-
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport 4K Czechia" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" tvg-language="Other Language" group-title="Tennis - Grand Slams",Eurosport 4K Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Nine.au" tvg-name="Jornada nas Estrelas Deep Space Nine" tvg-language="Other Language" group-title="Tennis - Grand Slams",Jornada nas Estrelas Deep Space Nine
+https://jmp2.uk/plu-69162af591700f4c4c135c95.m3u8
 
 #EXTINF:-1 tvg-name="[Live] WTA Vs WTA - SKY TENNIS AQ" tvg-logo="https://crystalpng.com/wp-content/uploads/2025/03/wta-logo.png" tvg-language="Other Language" group-title="Tennis - Tour circuits",[Live] WTA Vs WTA - SKY TENNIS AQ
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ymojggb3li/out/v1/4e528b82e63f499c886b3a34e89eaf9b/cenc.mpd
