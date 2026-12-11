@@ -1,105 +1,135 @@
 #EXTM3U url-tvg="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml" x-tvg-url="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 #PLAYLIST:Live Now & Starting Soon Sports (Confirmed EPG)
 
-#EXTINF:-1 tvg-id="Tennis.Channel.HD.us2" tvg-name="Tennis Channel | LIVE: 2026 Next Gen ATP Finals" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Tennis",Tennis Channel | LIVE: 2026 Next Gen ATP Finals
+#EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="Tennis Channel (720p) | LIVE: 2026 Next Gen ATP Finals" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tennis-channel-us.png" tvg-language="English" group-title="LIVE & SOON - Tennis",Tennis Channel (720p) | LIVE: 2026 Next Gen ATP Finals
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 
-#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" tvg-name="ACC Digital Network (1080p) | LIVE: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",ACC Digital Network (1080p) | LIVE: College Football
-https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | LIVE: LIVE: Sky Racing 1 Race Night" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" tvg-language="English" group-title="LIVE & SOON - Motorsport",Sky Racing 1 (720p) | LIVE: LIVE: Sky Racing 1 Race Night
+#EXTINF:-1 tvg-id="SkyRacing1.au" tvg-name="Sky Racing 1 (720p) | LIVE: LIVE: Sky Racing 1 Race Day" tvg-logo="https://imageresizer.static9.net.au/9ZsNhlgUdNYizB_FS_sagbgr0OY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F20%2F65%2F25%2F2%2F142065252.png" tvg-language="English" group-title="LIVE & SOON - Motorsport",Sky Racing 1 (720p) | LIVE: LIVE: Sky Racing 1 Race Day
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="beINSports1.au" tvg-name="beIN SPORTS 1 | LIVE: Next Gen ATP Finals" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="English" group-title="LIVE & SOON - Tennis",beIN SPORTS 1 | LIVE: Next Gen ATP Finals
-http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
-
-#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | LIVE: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",ACC Network | LIVE: College Football
-http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 tvg-id="SkyRacing2.au" tvg-name="Sky Racing 2 | LIVE: LIVE: Sky Racing 2 Race Day" tvg-logo="https://imageresizer.static9.net.au/vE1Zy0BV_j0L3S-9f6jh-7LxPiM=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F14%2F24%2F44%2F14%2F6%2F142444146.png" tvg-language="Other Language" group-title="LIVE & SOON - Motorsport",Sky Racing 2 | LIVE: LIVE: Sky Racing 2 Race Day
+https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 
 #EXTINF:-1 tvg-id="NASCAR.Channel.us2" tvg-name="NASCAR Channel (1080p) | LIVE: NASCAR Classics: Cup Series" tvg-logo="https://image.xumo.com/v1/channels/channel/99951413/56x56.webp?type=color_onBlack" tvg-language="English" group-title="LIVE & SOON - Motorsport",NASCAR Channel (1080p) | LIVE: NASCAR Classics: Cup Series
 https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
 
+#EXTINF:-1 tvg-id="Big.12.Studios.us2" tvg-name="Big 12 Studios (1080p) | LIVE: Big 12 Men's College Football Replay" tvg-logo="http://p-img.movetv.com/1280x720/1e0f82ec33ef02b301705061dac90c0c.png" tvg-language="English" group-title="LIVE & SOON - Football",Big 12 Studios (1080p) | LIVE: Big 12 Men's College Football Replay
+https://amg01258-raycom-amg01258c7-xumo-us-5514.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TNT.HD.us2" tvg-name="TNT (720p) | LIVE: Furiosa: A Mad Max Saga" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png" tvg-language="English" group-title="LIVE & SOON - Combat Sports",TNT (720p) | LIVE: Furiosa: A Mad Max Saga
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+
 #EXTINF:-1 tvg-id="Willow.Cricket.HD.us2" tvg-name="Willow Cricket HD | LIVE: Live: Test Cricket" tvg-logo="http://dtil.tmsimg.com/assets/s80621_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Cricket",Willow Cricket HD | LIVE: Live: Test Cricket
 http://195.26.87.217/live?channelId=302&deviceMac=00:1A:79:33:E9:41
 
-#EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="UNBEATEN | LIVE: AMMA" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="LIVE & SOON - Combat Sports",UNBEATEN | LIVE: AMMA
-https://unbeaten-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="Vice.us2" tvg-name="VICE (1080p) | LIVE: Dark Side of the Ring" tvg-language="English" group-title="LIVE & SOON - Combat Sports",VICE (1080p) | LIVE: Dark Side of the Ring
+https://d1ocru52bkg5e9.cloudfront.net/VICE.m3u8
 
-#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | LIVE: ASA STARS Tour Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Motorsport",FloRacing 24/7 | LIVE: ASA STARS Tour Racing
+#EXTINF:-1 tvg-id="Vice.HD.us2" tvg-name="VICE TV | LIVE: Dark Side of the Ring" tvg-logo="http://dtil.tmsimg.com/assets/s18822_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",VICE TV | LIVE: Dark Side of the Ring
+http://23.237.104.106:8080/USA_VICETV/index.m3u8
+
+#EXTINF:-1 tvg-id="Freeform.HD.us2" tvg-name="Freeform (720p) | LIVE: I'll Be Home for Christmas" tvg-logo="http://dtil.tmsimg.com/assets/s59615_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",Freeform (720p) | LIVE: I'll Be Home for Christmas
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
+
+#EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7 | LIVE: Auto Racing" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Motorsport",FloRacing 24/7 | LIVE: Auto Racing
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | LIVE: Classic Matches" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="LIVE & SOON - Football",Real Madrid | LIVE: Classic Matches
+#EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="Unbeaten (1080p) | LIVE: UIPM Modern Pentathlon" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="LIVE & SOON - Football",Unbeaten (1080p) | LIVE: UIPM Modern Pentathlon
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Real.Madrid.us2" tvg-name="Real Madrid | LIVE: La Liga" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s121197_h15_aa.png" tvg-language="English" group-title="LIVE & SOON - Football",Real Madrid | LIVE: La Liga
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
-#EXTINF:-1 tvg-id="Fight.Network.us2" tvg-name="Fight Network (720p) | LIVE: Lion Fight 34" tvg-logo="http://dtil.tmsimg.com/assets/s121992_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Fight Network (720p) | LIVE: Lion Fight 34
-https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Discovery.Channel.HD.za" tvg-name="Discovery Channel | LIVE: Building Alaska" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/DHD.png" tvg-language="English + Other" group-title="LIVE & SOON - Combat Sports",Discovery Channel | LIVE: Building Alaska
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
-
-#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | LIVE: The Insiders" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",NFL Network | LIVE: The Insiders
+#EXTINF:-1 tvg-id="NFL.Network.HD.us2" tvg-name="NFL Network | LIVE: NFL Football" tvg-logo="http://dtil.tmsimg.com/assets/s45399_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",NFL Network | LIVE: NFL Football
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
-#EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC (1080p) | LIVE: Shopping" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Cricket",Shop LC (1080p) | LIVE: Shopping
-https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
-
-#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | LIVE: Scoreline: Soccer Highlights & Analysis" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",CBS Sports Golazo Network | LIVE: Scoreline: Soccer Highlights & Analysis
-https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-
-#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | LIVE: Premier League Stories" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="LIVE & SOON - Football",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | LIVE: Premier League Stories
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
-
-#EXTINF:-1 tvg-id="FOX.SOUL.us2" tvg-name="Fox Soul (1080p) | LIVE: The Community of Faith" tvg-logo="http://dtil.tmsimg.com/assets/s119212_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Fox Soul (1080p) | LIVE: The Community of Faith
-https://foxsoul-vizio.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="beINSports3.au" tvg-name="beIN SPORTS 3 | LIVE: Bundesliga Highlights" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English + Other" group-title="LIVE & SOON - Football",beIN SPORTS 3 | LIVE: Bundesliga Highlights
-http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
-
-#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | LIVE: Grand Slam of Curling" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Tennis",SportsGrid (1080p) | LIVE: Grand Slam of Curling
-https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
-
-#EXTINF:-1 tvg-id="New.England.Sports.Network.HD.us2" tvg-name="NESN (New England Sports Network) | LIVE: Fight Sports Martial Arts" tvg-logo="http://dtil.tmsimg.com/assets/s35038_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",NESN (New England Sports Network) | LIVE: Fight Sports Martial Arts
-http://23.237.104.106:8080/USA_NESN/index.m3u8
-
-#EXTINF:-1 tvg-id="VH1.HD.us2" tvg-name="VH1 | LIVE: Nick Cannon Presents: Wild 'n Out" tvg-logo="http://dtil.tmsimg.com/assets/s60046_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",VH1 | LIVE: Nick Cannon Presents: Wild 'n Out
-http://23.237.104.106:8080/USA_VH1/index.m3u8
-
-#EXTINF:-1 tvg-id="Starz.HD.us2" tvg-name="Starz | 11:15 SAST: Gridiron Gang" tvg-logo="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",Starz | 11:15 SAST: Gridiron Gang
-http://23.237.104.27:8080/USA_STARZ/index.m3u8
-
-#EXTINF:-1 tvg-id="Real.Time.za" tvg-name="Real Time | 11:15 SAST: Chopped" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/RTA.png" tvg-language="English + Other" group-title="LIVE & SOON - Combat Sports",Real Time | 11:15 SAST: Chopped
-https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-
-#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="beIN SPORTS 2 | 11:30 SAST: MUTV All The Goals" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English + Other" group-title="LIVE & SOON - Football",beIN SPORTS 2 | 11:30 SAST: MUTV All The Goals
-http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8
-
-#EXTINF:-1 tvg-id="Kartoon.Channel.us2" tvg-name="Kartoon Channel! (720p) | 11:30 SAST: Kidaverse Roblox Rumble" tvg-logo="http://dtil.tmsimg.com/assets/s169820_ll_h9_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",Kartoon Channel! (720p) | 11:30 SAST: Kidaverse Roblox Rumble
-https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
-
-#EXTINF:-1 tvg-id="TNT.HD.(Pacific).us2" tvg-name="TNT West | 11:30 SAST: Foul Play With Anthony Davis" tvg-logo="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",TNT West | 11:30 SAST: Foul Play With Anthony Davis
-https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-id="FRANCE24.au" tvg-name="France 24 | 11:50 SAST: Sports France 24" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/234/image" tvg-language="English" group-title="LIVE & SOON - Tennis",France 24 | 11:50 SAST: Sports France 24
-https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
-
-#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | 12:00 SAST: Great American Events" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",ESPN8: The Ocho (1080p) | 12:00 SAST: Great American Events
+#EXTINF:-1 tvg-id="ESPN8.The.Ocho.us2" tvg-name="ESPN8: The Ocho (1080p) | LIVE: Great American Events" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",ESPN8: The Ocho (1080p) | LIVE: Great American Events
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 
-#EXTINF:-1 tvg-id="Revolt.HD.us2" tvg-name="Revolt | 12:00 SAST: Verified Videos: After Hours" tvg-logo="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Revolt | 12:00 SAST: Verified Videos: After Hours
-http://23.237.104.106:8080/USA_REVOLT/index.m3u8
-
-#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | 12:26 SAST: Dead by Dawn" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="LIVE & SOON - Combat Sports",NAT GEO WILD | 12:26 SAST: Dead by Dawn
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD | LIVE: Seen On Safari" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="LIVE & SOON - Combat Sports",NAT GEO WILD | LIVE: Seen On Safari
 http://hlsstr04.svc.iptv.rt.ru/hls/CH_NATGEOWILD/variant.m3u8?version=2
 
-#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 12:30 SAST: Premier League Highlights" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="LIVE & SOON - Football",MUTV | 12:30 SAST: Premier League Highlights
-https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="beINSports1.au" tvg-name="beIN SPORTS 1 | LIVE: ATP Classic" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="English" group-title="LIVE & SOON - Tennis",beIN SPORTS 1 | LIVE: ATP Classic
+http://tv.streambox.fr/live/testlivestream/testlivestream/50.m3u8
 
-#EXTINF:-1 tvg-id="Showtime.Familyzone.HD.us2" tvg-name="Showtime FamilyZone | 13:00 SAST: Love Means Zero" tvg-logo="http://dtil.tmsimg.com/assets/s25274_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Tennis",Showtime FamilyZone | 13:00 SAST: Love Means Zero
-http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-
-#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW (1080p) | 13:00 SAST: Chris Simms Unbuttoned" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="LIVE & SOON - Football",NBC Sports NOW (1080p) | 13:00 SAST: Chris Simms Unbuttoned
+#EXTINF:-1 tvg-id="NBC.Sports.Now.us2" tvg-name="NBC Sports NOW (720p) | LIVE: Big Ten Football Highlights Factory" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-language="English" group-title="LIVE & SOON - Football",NBC Sports NOW (720p) | LIVE: Big Ten Football Highlights Factory
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 
-#EXTINF:-1 tvg-id="Tastemade.Home.us2" tvg-name="Tastemade Home (1080p) | 13:00 SAST: Property Brothers" tvg-language="English" group-title="LIVE & SOON - Tennis",Tastemade Home (1080p) | 13:00 SAST: Property Brothers
-https://d3ca4qxsdzlrju.cloudfront.net/Tastemade_Home.m3u8
+#EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-name="CBS Sports Golazo Network | LIVE: UEFA Champions League - Matchday 6 Goals" tvg-logo="http://dtil.tmsimg.com/assets/s133691_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",CBS Sports Golazo Network | LIVE: UEFA Champions League - Matchday 6 Goals
+https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
+
+#EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | LIVE: PL Greatest Games:Wigan/Arsenal'10" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="LIVE & SOON - Football",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD) | LIVE: PL Greatest Games:Wigan/Arsenal'10
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
+
+#EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="SportsGrid (1080p) | LIVE: Pushing the Odds with Matt Perrault" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",SportsGrid (1080p) | LIVE: Pushing the Odds with Matt Perrault
+https://sportsgrid-samsungus.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
+
+#EXTINF:-1 tvg-id="TBS.HD.us2" tvg-name="TBS | LIVE: The Office" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11867_dark_360w_270h.png" tvg-language="English" group-title="LIVE & SOON - Combat Sports",TBS | LIVE: The Office
+https://turnerlive.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Digital.Network.us2" tvg-name="ACC Digital Network (1080p) | LIVE: Football Classic" tvg-logo="http://dtil.tmsimg.com/assets/s124806_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",ACC Digital Network (1080p) | LIVE: Football Classic
+https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="RACER.Network.HD.us2" tvg-name="Racer Network (1080p) | LIVE: Road to Glory" tvg-logo="http://dtil.tmsimg.com/assets/s61036_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Racer Network (1080p) | LIVE: Road to Glory
+https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MUTV.ie" tvg-name="MUTV | 08:30 SAST: Premier League Highlights" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1082_f.png" tvg-language="English" group-title="LIVE & SOON - Football",MUTV | 08:30 SAST: Premier League Highlights
+https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
+
+#EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1 | 08:30 SAST: The Joel Klatt Show: A College Football Podcast" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",FOX SPORTS 1 | 08:30 SAST: The Joel Klatt Show: A College Football Podcast
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-id="WORLD.Channel.us2" tvg-name="World Channel (1080p) | 08:30 SAST: POV Shorts" tvg-logo="http://dtil.tmsimg.com/assets/s56725_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",World Channel (1080p) | 08:30 SAST: POV Shorts
+https://world.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-id="Kartoon.Channel.us2" tvg-name="Kartoon Channel! (720p) | 08:35 SAST: Kidaverse Roblox Rumble" tvg-logo="http://dtil.tmsimg.com/assets/s169820_ll_h9_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",Kartoon Channel! (720p) | 08:35 SAST: Kidaverse Roblox Rumble
+https://d2z0ysa6dgxhlc.cloudfront.net/kchan.m3u8
+
+#EXTINF:-1 tvg-id="beINSports3.au" tvg-name="beIN SPORTS 3 | 08:45 SAST: SPFL Premiership Highlights" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English + Other" group-title="LIVE & SOON - Football",beIN SPORTS 3 | 08:45 SAST: SPFL Premiership Highlights
+http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8
+
+#EXTINF:-1 tvg-id="truTV.HD.us2" tvg-name="truTV | 08:45 SAST: Endurance Uncovered" tvg-logo="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Motorsport",truTV | 08:45 SAST: Endurance Uncovered
+https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="truTV.HD.(Pacific).us2" tvg-name="truTV West | 08:45 SAST: Endurance Uncovered" tvg-logo="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Motorsport",truTV West | 08:45 SAST: Endurance Uncovered
+https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="beINSports2.au" tvg-name="beIN SPORTS 2 | 08:45 SAST: Premier League" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English + Other" group-title="LIVE & SOON - Football",beIN SPORTS 2 | 08:45 SAST: Premier League
+http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8
+
+#EXTINF:-1 tvg-id="ACC.Network.us2" tvg-name="ACC Network | 09:00 SAST: College Football" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",ACC Network | 09:00 SAST: College Football
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+
+#EXTINF:-1 tvg-id="Utsav.Plus.HD.uk" tvg-name="Utsav Plus (720p) | 09:00 SAST: Apsara" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb5300.png" group-title="LIVE & SOON - Combat Sports",Utsav Plus (720p) | 09:00 SAST: Apsara
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
+
+#EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" tvg-name="Cartoon Network | 09:32 SAST: American Dad!" tvg-logo="http://dtil.tmsimg.com/assets/s60048_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Cartoon Network | 09:32 SAST: American Dad!
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+
+#EXTINF:-1 tvg-id="TNT.HD.(Pacific).us2" tvg-name="TNT West | 09:45 SAST: Furiosa: A Mad Max Saga" tvg-logo="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",TNT West | 09:45 SAST: Furiosa: A Mad Max Saga
+https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-id="FRANCE24.au" tvg-name="France 24 西班牙语 | 09:50 SAST: Sports France 24" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/234/image" tvg-language="English + Other" group-title="LIVE & SOON - Tennis",France 24 西班牙语 | 09:50 SAST: Sports France 24
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
+
+#EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia | 10:00 SAST: Birds Huddle" tvg-logo="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",NBC Sports Philadelphia | 10:00 SAST: Birds Huddle
+http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="TUDN.us2" tvg-name="TUDN | 10:00 SAST: Línea de cuatro" tvg-logo="http://dtil.tmsimg.com/assets/s75176_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Football",TUDN | 10:00 SAST: Línea de cuatro
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-id="Revolt.HD.us2" tvg-name="Revolt | 10:00 SAST: Verified Videos: After Hours" tvg-logo="http://dtil.tmsimg.com/assets/s83098_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Revolt | 10:00 SAST: Verified Videos: After Hours
+http://23.237.104.106:8080/USA_REVOLT/index.m3u8
+
+#EXTINF:-1 tvg-id="ACE.TV.us2" tvg-name="ACE TV | 10:00 SAST: Greatest American Hero" tvg-logo="http://dtil.tmsimg.com/assets/s137151_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",ACE TV | 10:00 SAST: Greatest American Hero
+https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
+
+#EXTINF:-1 tvg-id="American.Heroes.Channel.HD.us2" tvg-name="American Heroes Channel | 10:00 SAST: Weaponology" tvg-logo="http://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",American Heroes Channel | 10:00 SAST: Weaponology
+http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
+
+#EXTINF:-1 tvg-id="Homeful.au" tvg-name="Homeful (720p) | 10:12 SAST: Holmes Makes It Right" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2441/image" tvg-language="English" group-title="LIVE & SOON - Combat Sports",Homeful (720p) | 10:12 SAST: Holmes Makes It Right
+https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="BBC.Dinos.24/7.us2" tvg-name="BBC Dinos 24/7 (1080p) | 10:13 SAST: Ancient Powers" tvg-logo="http://dtil.tmsimg.com/assets/s165951_ll_h9_aa.png?w=360&h=270" tvg-language="English" group-title="LIVE & SOON - Combat Sports",BBC Dinos 24/7 (1080p) | 10:13 SAST: Ancient Powers
+https://amg00793-amg00793c35-vizio-us-9690.playouts.now.amagi.tv/playlist.m3u8
 
