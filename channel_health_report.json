@@ -1,48 +1,48 @@
 {
-  "generated_at_utc": "2026-12-12T01:56:54.727844+00:00",
-  "total_channels": 6307,
+  "generated_at_utc": "2026-12-12T20:07:12.739708+00:00",
+  "total_channels": 6724,
   "by_verification_status": {
-    "working": 477,
-    "auth_required": 1318,
-    "inactive": 4512
+    "working": 499,
+    "auth_required": 1383,
+    "inactive": 4842
   },
   "by_sport": {
-    "Football": 2423,
-    "Tennis": 1128,
-    "Combat Sports": 1884,
-    "Motorsport": 1236,
-    "Rugby": 572,
-    "Cricket": 329,
-    "Multi-Sport": 983
+    "Football": 2382,
+    "Tennis": 1100,
+    "Combat Sports": 1845,
+    "Motorsport": 1209,
+    "Rugby": 563,
+    "Cricket": 320,
+    "Multi-Sport": 948
   },
   "by_language": {
-    "English": 2707,
-    "English + Other": 65,
-    "Unknown": 3415,
-    "Other Language": 120
+    "English": 2635,
+    "English + Other": 58,
+    "Unknown": 3912,
+    "Other Language": 119
   },
   "by_broadcaster": {
-    "CBS Sports": 47,
-    "ESPN": 642,
-    "Fox Sports": 301,
-    "Sky Sports": 565,
-    "NBC Sports": 36,
-    "Unspecified": 3453,
+    "CBS Sports": 49,
+    "ESPN": 683,
+    "Fox Sports": 379,
+    "Sky Sports": 601,
+    "NBC Sports": 42,
+    "Unspecified": 3642,
     "Tennis Channel": 35,
-    "beIN Sports": 423,
-    "Willow Cricket": 64,
+    "beIN Sports": 433,
+    "Willow Cricket": 66,
     "Premier Sports": 48,
-    "TNT Sports": 105,
-    "DAZN": 186,
-    "TSN": 35,
-    "Eurosport": 185,
+    "TNT Sports": 107,
+    "DAZN": 193,
+    "TSN": 56,
+    "Eurosport": 188,
     "SuperSport": 101,
     "ITV Sport": 6,
-    "Sportsnet": 74,
+    "Sportsnet": 94,
     "Optus Sport": 1
   },
-  "auth_required_count": 1318,
-  "inactive_count": 4512,
+  "auth_required_count": 1383,
+  "inactive_count": 4842,
   "review_candidates": [
     {
       "channel_id": "tsports_84af915ec9",
@@ -51,9 +51,21 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "tvrsportromania_4a264bb0bd",
+      "name": "TVR Sport (Romania)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "bicolor_b4f0c2e8f0",
       "name": "Bicolor+ (720p)",
       "score": 59.6,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "tvrisport_275d82784d",
+      "name": "TVRI Sport HD",
+      "score": 59.15,
       "language": "Unknown"
     },
     {
@@ -69,6 +81,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "tycsportsusa_741148abc1",
+      "name": "TyC Sports USA",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "sportivnyy_b140dcc7da",
       "name": "Sportivnyy (1080p)",
       "score": 57.1,
@@ -79,9 +97,26 @@
       "name": "Bein EXTRAS",
       "score": 54.65,
       "language": "Other Language"
+    },
+    {
+      "channel_id": "gefast_44b9426813",
+      "name": "ge Fast (1080p)",
+      "score": 54.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "beinsports3_c282f9f33f",
+      "name": "beIN Sports 3",
+      "score": 0.0,
+      "language": "Unknown"
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "racernetwork_601fbf7868",
+      "name": "Racer Network (1080p)",
+      "url": "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8"
+    },
     {
       "channel_id": "5staruk_c4020f1578",
       "name": "5STAR [UK]",
@@ -106,11 +141,6 @@
       "channel_id": "universaltv_9a8631905d",
       "name": "UNIVERSAL TV",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
-    },
-    {
-      "channel_id": "beinsports3_c282f9f33f",
-      "name": "beIN SPORTS 3",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8"
     },
     {
       "channel_id": "espn2latinamericaargentina_e6060f5623",
@@ -211,11 +241,6 @@
       "channel_id": "espnbrasil_1566b1307b",
       "name": "ESPN Brasil",
       "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
-    },
-    {
-      "channel_id": "espnco_3c6b908782",
-      "name": "ESPN CO",
-      "url": "http://181.188.216.5:18000/play/a0nv/index.m3u8"
     },
     {
       "channel_id": "espndeportsus_f4ddbbf3e6",
@@ -328,16 +353,21 @@
       "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
     },
     {
-      "channel_id": "itv4uk_b24510237a",
-      "name": "ITV 4 UK",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/47785.ts"
+      "channel_id": "itv41uk_9a8c04907d",
+      "name": "ITV4 +1 UK",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
+    },
+    {
+      "channel_id": "klrzespn1003fm_20088fa44d",
+      "name": "KLRZ ESPN 100.3 FM",
+      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
     }
   ],
   "inactive_channels": [
     {
-      "channel_id": "cookingchannel_c97c505d80",
-      "name": "Cooking Channel",
-      "url": "http://23.237.104.106:8080/USA_COOKING/index.m3u8"
+      "channel_id": "tf1seriesfilms_4263e3de39",
+      "name": "TF1 SERIES FILMS",
+      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/820867.m3u8"
     },
     {
       "channel_id": "beinsportsusa_60e0d91ef5",
@@ -348,11 +378,6 @@
       "channel_id": "espnplus_b9e6dd1842",
       "name": "ESPN PLUS",
       "url": "http://38.210.3.64:8090/play/a0ke/index.m3u8?hls"
-    },
-    {
-      "channel_id": "espnpremium_63d216ddba",
-      "name": "ESPN PREMIUM",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/playlist.m3u8"
     },
     {
       "channel_id": "espnopc2_234fdab7fe",
@@ -583,6 +608,11 @@
       "channel_id": "1730mlbchicagowhitesoxvskansasci_bfe43422ba",
       "name": "17:30  | MLB | Chicago White Sox vs. Kansas City Royals | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jBGWCema6L5YtckN10B4tK"
+    },
+    {
+      "channel_id": "1745conmebollibertadoresplatense_2f021aa4b6",
+      "name": "17:45  | CONMEBOL Libertadores | Platense (ARG) vs. Corinthians (BRA) | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jh7WDcrB1W4Mk-wE2qoVCU"
     }
   ]
 }
