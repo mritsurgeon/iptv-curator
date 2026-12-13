@@ -1,49 +1,103 @@
 {
-  "generated_at_utc": "2026-12-12T20:07:12.739708+00:00",
-  "total_channels": 6724,
+  "generated_at_utc": "2026-12-13T09:00:28.702054+00:00",
+  "total_channels": 7131,
   "by_verification_status": {
-    "working": 499,
-    "auth_required": 1383,
-    "inactive": 4842
+    "working": 564,
+    "auth_required": 1452,
+    "inactive": 5115
   },
   "by_sport": {
-    "Football": 2382,
-    "Tennis": 1100,
-    "Combat Sports": 1845,
-    "Motorsport": 1209,
-    "Rugby": 563,
-    "Cricket": 320,
-    "Multi-Sport": 948
+    "Tennis": 1226,
+    "Combat Sports": 1984,
+    "Motorsport": 1318,
+    "Football": 2598,
+    "Rugby": 608,
+    "Cricket": 350,
+    "Multi-Sport": 1261
   },
   "by_language": {
-    "English": 2635,
-    "English + Other": 58,
-    "Unknown": 3912,
-    "Other Language": 119
+    "English": 2990,
+    "English + Other": 74,
+    "Unknown": 3928,
+    "Other Language": 139
   },
   "by_broadcaster": {
-    "CBS Sports": 49,
-    "ESPN": 683,
-    "Fox Sports": 379,
-    "Sky Sports": 601,
-    "NBC Sports": 42,
-    "Unspecified": 3642,
-    "Tennis Channel": 35,
-    "beIN Sports": 433,
+    "ESPN": 685,
+    "Fox Sports": 383,
+    "Sky Sports": 628,
     "Willow Cricket": 66,
-    "Premier Sports": 48,
-    "TNT Sports": 107,
-    "DAZN": 193,
+    "NBC Sports": 42,
+    "Unspecified": 3971,
+    "CBS Sports": 49,
+    "beIN Sports": 455,
+    "Premier Sports": 50,
+    "Tennis Channel": 35,
+    "TNT Sports": 123,
     "TSN": 56,
-    "Eurosport": 188,
+    "DAZN": 195,
+    "Eurosport": 191,
     "SuperSport": 101,
     "ITV Sport": 6,
     "Sportsnet": 94,
     "Optus Sport": 1
   },
-  "auth_required_count": 1383,
-  "inactive_count": 4842,
+  "auth_required_count": 1452,
+  "inactive_count": 5115,
   "review_candidates": [
+    {
+      "channel_id": "plutotvesports_68206e3839",
+      "name": "Pluto TV E-Sports",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "plutotvesportes_97b6b827f8",
+      "name": "Pluto TV Esportes",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "plutotvsport_57f0866020",
+      "name": "Pluto TV Sport",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "primasport2576p_e8a0cf87e8",
+      "name": "Prima Sport 2 (576p)",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "primasportczechia_db1fd82aad",
+      "name": "Prima Sport Czechia",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "prime_ea756c3ad1",
+      "name": "Prime (1080p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "realmadridtv_8f9716643d",
+      "name": "Real Madrid TV (1080p)",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "sportstelevision_c8950c6e23",
+      "name": "Sports Television (720p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "tsports7_861cea3430",
+      "name": "T Sports 7",
+      "score": 59.65,
+      "language": "Unknown"
+    },
     {
       "channel_id": "tsports_84af915ec9",
       "name": "T Sports HD",
@@ -53,6 +107,24 @@
     {
       "channel_id": "tvrsportromania_4a264bb0bd",
       "name": "TVR Sport (Romania)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "tigosports_7a363a8cfb",
+      "name": "Tigo Sports (1080p)",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "tourspottv1280p_bfdb86950c",
+      "name": "Tour Spot TV (1280p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "turkmensport_3432b5baa8",
+      "name": "Turkmen Sport",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -81,6 +153,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "motorsportrevue_881a33c16d",
+      "name": "Motorsport revue HD",
+      "score": 58.15,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "tycsportsusa_741148abc1",
       "name": "TyC Sports USA",
       "score": 57.15,
@@ -90,6 +168,24 @@
       "channel_id": "sportivnyy_b140dcc7da",
       "name": "Sportivnyy (1080p)",
       "score": 57.1,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "plutotvdeportes_7d407ee881",
+      "name": "Pluto TV Deportes",
+      "score": 56.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "sport_8ab6a8a0cf",
+      "name": "Sport",
+      "score": 56.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "volleyball_9c758f0687",
+      "name": "Volleyball (1080p)",
+      "score": 56.65,
       "language": "Other Language"
     },
     {
@@ -103,29 +199,13 @@
       "name": "ge Fast (1080p)",
       "score": 54.65,
       "language": "Other Language"
-    },
-    {
-      "channel_id": "beinsports3_c282f9f33f",
-      "name": "beIN Sports 3",
-      "score": 0.0,
-      "language": "Unknown"
     }
   ],
   "auth_required_channels": [
     {
-      "channel_id": "racernetwork_601fbf7868",
-      "name": "Racer Network (1080p)",
-      "url": "https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8"
-    },
-    {
       "channel_id": "5staruk_c4020f1578",
       "name": "5STAR [UK]",
       "url": "http://fr01.spr24.net/17004/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "animalplanetuk_4a539f68ab",
-      "name": "Animal Planet HD [UK]",
-      "url": "http://fr01.spr24.net/24169/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "fetv_ca6de0613f",
@@ -133,14 +213,19 @@
       "url": "http://89.187.179.148:826/1368/gXwiagaXda/119032"
     },
     {
-      "channel_id": "itv2uk_569055c56b",
-      "name": "ITV 2 [UK]",
-      "url": "http://fr01.spr24.net/15787/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
       "channel_id": "universaltv_9a8631905d",
       "name": "UNIVERSAL TV",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
+    },
+    {
+      "channel_id": "beinsports2_7a020b2003",
+      "name": "beIN SPORTS 2",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8"
+    },
+    {
+      "channel_id": "beinsports3_c282f9f33f",
+      "name": "beIN Sports 3",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8"
     },
     {
       "channel_id": "espn2latinamericaargentina_e6060f5623",
@@ -178,6 +263,11 @@
       "url": "http://14533.live.streamtheworld.com:80/KIROAMAAC_SC"
     },
     {
+      "channel_id": "accnetworkespn_87f634c627",
+      "name": "ACC Network ESPN",
+      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/46401.ts"
+    },
+    {
       "channel_id": "btsportespnuk_befea68bf7",
       "name": "BT Sport ESPN HD [UK]",
       "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -201,6 +291,11 @@
       "channel_id": "espn1us_52e9173492",
       "name": "ESPN 1 US",
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn"
+    },
+    {
+      "channel_id": "espn1320am_667c93b703",
+      "name": "ESPN 1320 AM",
+      "url": "http://17603.live.streamtheworld.com/WISWAM_SC?DIST=tradio&TGT=tradio&maxServers=2&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6I"
     },
     {
       "channel_id": "espn2mx_a94e60e605",
@@ -241,6 +336,11 @@
       "channel_id": "espnbrasil_1566b1307b",
       "name": "ESPN Brasil",
       "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
+    },
+    {
+      "channel_id": "espnco_3c6b908782",
+      "name": "ESPN CO",
+      "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/10685.m3u8"
     },
     {
       "channel_id": "espndeportsus_f4ddbbf3e6",
@@ -338,6 +438,11 @@
       "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
     },
     {
+      "channel_id": "fs2_a9f80da19e",
+      "name": "FS2",
+      "url": "https://1nyaler.streamhostingcdn.top/stream/26/index.m3u8"
+    },
+    {
       "channel_id": "foxsports1mx_70cda7292d",
       "name": "Fox Sports 1 MX",
       "url": "https://ondemand.st/papi/tv/dlhd/929/playlist.m3u8"
@@ -346,29 +451,9 @@
       "channel_id": "foxsports1usa_02452e2d92",
       "name": "Fox Sports 1 USA",
       "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
-    },
-    {
-      "channel_id": "hkfoxsports1asia_e56f23448e",
-      "name": "HK | Fox Sports 1 Asia",
-      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
-    },
-    {
-      "channel_id": "itv41uk_9a8c04907d",
-      "name": "ITV4 +1 UK",
-      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
-    },
-    {
-      "channel_id": "klrzespn1003fm_20088fa44d",
-      "name": "KLRZ ESPN 100.3 FM",
-      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
     }
   ],
   "inactive_channels": [
-    {
-      "channel_id": "tf1seriesfilms_4263e3de39",
-      "name": "TF1 SERIES FILMS",
-      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/820867.m3u8"
-    },
     {
       "channel_id": "beinsportsusa_60e0d91ef5",
       "name": "BeIN SPORTS USA",
@@ -390,6 +475,11 @@
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
     },
     {
+      "channel_id": "espnpremium_63d216ddba",
+      "name": "espn premium",
+      "url": "http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/playlist.m3u8"
+    },
+    {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
       "name": "28/11 11:30 PM | Elche vs Atletico Madrid (UK\u2503 PREMIER SPORTS 2 FHD (UK))",
       "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=1312730&extension=ts&play_token=6O0l3sdc1S"
@@ -408,11 +498,6 @@
       "channel_id": "29110300amrealmadriddeportivoala_3d738113da",
       "name": "29/11 03:00 AM | Real Madrid - Deportivo Alav\u00e9s (USA\u2503 ESPN HD)",
       "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858554&extension=ts&play_token=EDeBF3AWLY"
-    },
-    {
-      "channel_id": "skysportspremierleague_af8bf1c363",
-      "name": "Sky sports Premier League",
-      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
     },
     {
       "channel_id": "espnunitedstates432p_c5e84c6389",
@@ -613,6 +698,11 @@
       "channel_id": "1745conmebollibertadoresplatense_2f021aa4b6",
       "name": "17:45  | CONMEBOL Libertadores | Platense (ARG) vs. Corinthians (BRA) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jh7WDcrB1W4Mk-wE2qoVCU"
+    },
+    {
+      "channel_id": "1750concacafwchampionshipqualify_2f81b586bb",
+      "name": "17:50  | Concacaf W Championship Qualifying | Haiti vs. Anguilla | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3gHhatFvfrcn0LiAj4dZGec"
     }
   ]
 }
