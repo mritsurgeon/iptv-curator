@@ -1,48 +1,48 @@
 {
-  "generated_at_utc": "2026-12-13T09:00:28.702054+00:00",
-  "total_channels": 7131,
+  "generated_at_utc": "2026-12-14T04:07:30.982887+00:00",
+  "total_channels": 7419,
   "by_verification_status": {
-    "working": 564,
-    "auth_required": 1452,
-    "inactive": 5115
+    "working": 571,
+    "auth_required": 1458,
+    "inactive": 5390
   },
   "by_sport": {
-    "Tennis": 1226,
-    "Combat Sports": 1984,
-    "Motorsport": 1318,
-    "Football": 2598,
-    "Rugby": 608,
-    "Cricket": 350,
-    "Multi-Sport": 1261
+    "Tennis": 1211,
+    "Combat Sports": 1930,
+    "Motorsport": 1288,
+    "Football": 2518,
+    "Rugby": 584,
+    "Cricket": 339,
+    "Multi-Sport": 1259
   },
   "by_language": {
-    "English": 2990,
-    "English + Other": 74,
-    "Unknown": 3928,
-    "Other Language": 139
+    "English": 2905,
+    "English + Other": 80,
+    "Unknown": 4298,
+    "Other Language": 136
   },
   "by_broadcaster": {
-    "ESPN": 685,
-    "Fox Sports": 383,
+    "ESPN": 756,
+    "Fox Sports": 395,
     "Sky Sports": 628,
     "Willow Cricket": 66,
     "NBC Sports": 42,
-    "Unspecified": 3971,
+    "Unspecified": 4119,
     "CBS Sports": 49,
-    "beIN Sports": 455,
+    "beIN Sports": 477,
     "Premier Sports": 50,
-    "Tennis Channel": 35,
-    "TNT Sports": 123,
+    "Tennis Channel": 37,
+    "TNT Sports": 142,
     "TSN": 56,
-    "DAZN": 195,
-    "Eurosport": 191,
+    "DAZN": 205,
+    "Eurosport": 193,
     "SuperSport": 101,
-    "ITV Sport": 6,
+    "ITV Sport": 8,
     "Sportsnet": 94,
     "Optus Sport": 1
   },
-  "auth_required_count": 1452,
-  "inactive_count": 5115,
+  "auth_required_count": 1458,
+  "inactive_count": 5390,
   "review_candidates": [
     {
       "channel_id": "plutotvesports_68206e3839",
@@ -218,14 +218,9 @@
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
     },
     {
-      "channel_id": "beinsports2_7a020b2003",
-      "name": "beIN SPORTS 2",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/27.m3u8"
-    },
-    {
-      "channel_id": "beinsports3_c282f9f33f",
-      "name": "beIN Sports 3",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/28.m3u8"
+      "channel_id": "raipremium_d2aff08ae8",
+      "name": "Rai Premium \u24bc",
+      "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5"
     },
     {
       "channel_id": "espn2latinamericaargentina_e6060f5623",
@@ -273,24 +268,9 @@
       "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
-      "channel_id": "cbssportsnetwork_8c797044b8",
-      "name": "CBS Sports Network",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
-    },
-    {
-      "channel_id": "espn1_f5f8698152",
-      "name": "ESPN 1",
-      "url": "http://alternator.pro:80/live/Rozder276/Rozder27678/25466.ts"
-    },
-    {
       "channel_id": "espn1mx_eaef37c84f",
       "name": "ESPN 1 MX",
       "url": "https://ondemand.st/papi/tv/dlhd/925/playlist.m3u8"
-    },
-    {
-      "channel_id": "espn1us_52e9173492",
-      "name": "ESPN 1 US",
-      "url": "https://elif.eromaxe.com/zeynep/93us558e5espn"
     },
     {
       "channel_id": "espn1320am_667c93b703",
@@ -331,11 +311,6 @@
       "channel_id": "espnbatonrouge_b6338b724c",
       "name": "ESPN Baton Rouge",
       "url": "http://14033.live.streamtheworld.com:3690/WNXXFMAAC_SC?DIST=tradio&TGT=tradio&maxServers=2&ua=rtrtradio&ttag=rtrtradio"
-    },
-    {
-      "channel_id": "espnbrasil_1566b1307b",
-      "name": "ESPN Brasil",
-      "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
     },
     {
       "channel_id": "espnco_3c6b908782",
@@ -451,13 +426,38 @@
       "channel_id": "foxsports1usa_02452e2d92",
       "name": "Fox Sports 1 USA",
       "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
+    },
+    {
+      "channel_id": "hkfoxsports1asia_e56f23448e",
+      "name": "HK | Fox Sports 1 Asia",
+      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
+    },
+    {
+      "channel_id": "itv41uk_9a8c04907d",
+      "name": "ITV4 +1 UK",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
+    },
+    {
+      "channel_id": "klrzespn1003fm_20088fa44d",
+      "name": "KLRZ ESPN 100.3 FM",
+      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
+    },
+    {
+      "channel_id": "nbcsportscalifornia_784a5b18ea",
+      "name": "NBC Sports California",
+      "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
+    },
+    {
+      "channel_id": "premiersports1ireland_af49cad3ff",
+      "name": "Premier Sports 1 HD (ireland)",
+      "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     }
   ],
   "inactive_channels": [
     {
-      "channel_id": "beinsportsusa_60e0d91ef5",
-      "name": "BeIN SPORTS USA",
-      "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
+      "channel_id": "tntsports4_fad9495b4f",
+      "name": "TNT Sports 4",
+      "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19054/index.m3u8"
     },
     {
       "channel_id": "espnplus_b9e6dd1842",
@@ -473,11 +473,6 @@
       "channel_id": "foxsports1argentinaalt_4edf115bea",
       "name": "FOX Sports 1 Argentina (alt)",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
-    },
-    {
-      "channel_id": "espnpremium_63d216ddba",
-      "name": "espn premium",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/playlist.m3u8"
     },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
@@ -703,6 +698,11 @@
       "channel_id": "1750concacafwchampionshipqualify_2f81b586bb",
       "name": "17:50  | Concacaf W Championship Qualifying | Haiti vs. Anguilla | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3gHhatFvfrcn0LiAj4dZGec"
+    },
+    {
+      "channel_id": "1750concacafwchampionshipqualify_b526342f0c",
+      "name": "17:50  | Concacaf W Championship Qualifying | Panam\u00e1 vs. Aruba | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jYJt4aMThwzRV5cG0y_59T"
     }
   ]
 }
