@@ -28,11 +28,11 @@ https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_
 #EXTINF:-1 tvg-id="Circle.Country.us2" tvg-name="Circle Country" tvg-logo="http://dtil.tmsimg.com/assets/s116338_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Cricket",Circle Country
 https://circle-samsung.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FoodNetwork.au" tvg-name="Food Network" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1352/image" tvg-language="English" group-title="Cricket - Bilateral test series",Food Network
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+
 #EXTINF:-1 tvg-id="Disney.Channel.HD.us2" tvg-name="Disney Channel" tvg-logo="http://dtil.tmsimg.com/assets/s59684_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Cricket",Disney Channel
 http://44.tvdragon.com/live/852762995/ZpkJ4512/724269.m3u8
-
-#EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" tvg-language="English" group-title="Cricket",Willow Sports
-https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 
 #EXTINF:-1 tvg-id="BondiVet.au" tvg-name="Bondi Vet" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2609/image" tvg-language="English" group-title="Cricket",Bondi Vet
 https://wtfn-bondivet-1-au.samsung.wurl.tv/playlist.m3u8
@@ -49,17 +49,20 @@ https://jmp2.uk/plu-64e561a4354251000823a0e0.m3u8
 #EXTINF:-1 tvg-id="Kanshi.TV.uk" tvg-name="Kanshi TV (720p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3753.png" tvg-language="English" group-title="Cricket",Kanshi TV (720p)
 https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 
+#EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" tvg-language="English" group-title="Cricket",Willow Sports
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+
 #EXTINF:-1 tvg-id="Nat.Geo.Wild.uk" tvg-name="Nat Geo Wild [UK]" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1847.png" tvg-language="English" group-title="Cricket",Nat Geo Wild [UK]
 http://fr01.spr24.net/24178/index.m3u8?token=BQF9PmuRpcxUqR
 
-#EXTINF:-1 tvg-id="astro.my" tvg-name="Astro Cricket" tvg-logo="https://i.imgur.com/gjTNt6Y.jpeg" tvg-language="English" group-title="Cricket",Astro Cricket
-http://tv.cloudcdn.me/live.ts?channelId=26034&uid=3453&deviceMac=00:1A:79:01:04:AC
-
-#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-09/images_dde39b3fb713d4946a32e2c8ad5db00a_playmist_cricket_gold_400x400.jpg" group-title="Cricket",Cricket Gold
+#EXTINF:-1 tvg-id="CricketGold.au" tvg-name="Cricket Gold" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d041b4b4-65f0-4862-8d26-a0be4c984e2e/Cricket_Gold_Logo_1-1RDX.png" group-title="Cricket",Cricket Gold
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
 
 #EXTINF:-1 tvg-id="StarSportsKhel.in@SD" tvg-name="Star Sports Khel (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s143809_ld_h15_ab.png?lock=720x540" group-title="Cricket - ICC global tournaments",Star Sports Khel (1080p)
 http://103.175.73.12:8080/live/151/151_0.m3u8
+
+#EXTINF:-1 tvg-id="AlkassSeven.qa@SD" tvg-name="Alkass Seven (1080p)" tvg-logo="https://i.imgur.com/3eyHP3S.png" group-title="Cricket - Bilateral test series",Alkass Seven (1080p)
+http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_7/index.m3u8
 
 #EXTINF:-1 tvg-name="Star Sports-2" group-title="Cricket - ICC global tournaments",Star Sports-2
 http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8
@@ -69,6 +72,9 @@ http://premimum.online/live/jen12345/jen54321/705142.ts
 
 #EXTINF:-1 tvg-name="IPL 2026 Star 4K" group-title="Cricket - Franchise T20 leagues",IPL 2026 Star 4K
 http://premimum.online/live/jen12345/jen54321/703299.ts
+
+#EXTINF:-1 tvg-id="astro.my" tvg-name="Astro 🇲🇾 Cricket HD" tvg-logo="https://i.imgur.com/gjTNt6Y.jpeg" group-title="Cricket",Astro 🇲🇾 Cricket HD
+http://tv.cloudcdn.me/live.ts?channelId=26034&uid=3453&deviceMac=00:1A:79:01:04:AC
 
 #EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT Sports Premium" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" tvg-language="Other Language" group-title="Cricket - Bilateral test series",TNT Sports Premium
 http://190.60.46.228:8888/play/a026/index.m3u8

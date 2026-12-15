@@ -1,38 +1,38 @@
 {
-  "generated_at_utc": "2026-12-14T21:49:36.300454+00:00",
-  "total_channels": 7829,
+  "generated_at_utc": "2026-12-15T19:53:32.343453+00:00",
+  "total_channels": 8139,
   "by_verification_status": {
-    "working": 604,
-    "auth_required": 1457,
-    "inactive": 5768
+    "working": 616,
+    "auth_required": 1513,
+    "inactive": 6010
   },
   "by_sport": {
-    "Tennis": 1400,
-    "Combat Sports": 2156,
-    "Motorsport": 1476,
-    "Football": 2843,
-    "Rugby": 642,
+    "Tennis": 1393,
+    "Combat Sports": 2127,
+    "Motorsport": 1460,
+    "Football": 2798,
+    "Rugby": 639,
     "Cricket": 348,
-    "Multi-Sport": 1320
+    "Multi-Sport": 1327
   },
   "by_language": {
-    "English": 3130,
-    "English + Other": 137,
-    "Unknown": 4386,
-    "Other Language": 176
+    "English": 3098,
+    "English + Other": 134,
+    "Unknown": 4725,
+    "Other Language": 182
   },
   "by_broadcaster": {
-    "ESPN": 806,
+    "ESPN": 809,
     "Fox Sports": 432,
-    "Sky Sports": 632,
+    "Sky Sports": 638,
     "CBS Sports": 50,
     "Willow Cricket": 66,
-    "Unspecified": 4415,
-    "beIN Sports": 479,
+    "Unspecified": 4650,
+    "beIN Sports": 542,
     "NBC Sports": 45,
     "Premier Sports": 50,
     "Tennis Channel": 38,
-    "DAZN": 216,
+    "DAZN": 219,
     "Eurosport": 193,
     "TNT Sports": 142,
     "TSN": 56,
@@ -41,8 +41,8 @@
     "Sportsnet": 96,
     "Optus Sport": 1
   },
-  "auth_required_count": 1457,
-  "inactive_count": 5768,
+  "auth_required_count": 1513,
+  "inactive_count": 6010,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -105,12 +105,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "tsports7_861cea3430",
-      "name": "T Sports 7",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "tsports_84af915ec9",
       "name": "T Sports HD",
       "score": 59.65,
@@ -153,6 +147,12 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "dubairacing2_a67e2356b9",
+      "name": "DUBAI RACING 2",
+      "score": 58.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "clarosports_c924700147",
       "name": "Claro Sports (1080p)",
       "score": 58.56,
@@ -192,6 +192,18 @@
       "channel_id": "volleyball_9c758f0687",
       "name": "Volleyball (1080p)",
       "score": 56.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "fightbox_c03cef1a8d",
+      "name": "FIGHT BOX HD",
+      "score": 56.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "dubairacing1_42e4d9705f",
+      "name": "DUBAI RACING 1",
+      "score": 55.65,
       "language": "Other Language"
     },
     {
@@ -269,11 +281,6 @@
       "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
     },
     {
-      "channel_id": "espn1mx_eaef37c84f",
-      "name": "ESPN 1 MX",
-      "url": "https://ondemand.st/papi/tv/dlhd/925/playlist.m3u8"
-    },
-    {
       "channel_id": "espn1us_52e9173492",
       "name": "ESPN 1 US",
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn"
@@ -284,19 +291,9 @@
       "url": "http://17603.live.streamtheworld.com/WISWAM_SC?DIST=tradio&TGT=tradio&maxServers=2&tdtok=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6ImZTeXA4In0.eyJpc3MiOiJ0aXNydiIsInN1YiI6I"
     },
     {
-      "channel_id": "espn2mx_a94e60e605",
-      "name": "ESPN 2 MX",
-      "url": "https://ondemand.st/papi/tv/dlhd/926/playlist.m3u8"
-    },
-    {
       "channel_id": "espn2us_2da50934b8",
       "name": "ESPN 2 US",
       "url": "https://elif.eromaxe.com/zeynep/93us558e5espn2"
-    },
-    {
-      "channel_id": "espn3mx_7a4a4ac27a",
-      "name": "ESPN 3 MX",
-      "url": "https://ondemand.st/papi/tv/dlhd/927/playlist.m3u8"
     },
     {
       "channel_id": "espn4mx_3cc57ccc20",
@@ -444,11 +441,6 @@
       "url": "https://1nyaler.streamhostingcdn.top/stream/26/index.m3u8"
     },
     {
-      "channel_id": "foxsports1mx_70cda7292d",
-      "name": "Fox Sports 1 MX",
-      "url": "https://ondemand.st/papi/tv/dlhd/929/playlist.m3u8"
-    },
-    {
       "channel_id": "foxsports1usa_02452e2d92",
       "name": "Fox Sports 1 USA",
       "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
@@ -457,6 +449,26 @@
       "channel_id": "hkfoxsports1asia_e56f23448e",
       "name": "HK | Fox Sports 1 Asia",
       "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
+    },
+    {
+      "channel_id": "itv41uk_9a8c04907d",
+      "name": "ITV4 +1 UK",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
+    },
+    {
+      "channel_id": "klrzespn1003fm_20088fa44d",
+      "name": "KLRZ ESPN 100.3 FM",
+      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
+    },
+    {
+      "channel_id": "nbcsportscalifornia_784a5b18ea",
+      "name": "NBC Sports California",
+      "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
+    },
+    {
+      "channel_id": "premiersports1_6f4ceb39fb",
+      "name": "Premier Sports 1",
+      "url": "http://9tl7o5bs.rostelekom.xyz/iptv/LQ3H9GP9M7UA6M/2160/index.m3u8"
     }
   ],
   "inactive_channels": [
