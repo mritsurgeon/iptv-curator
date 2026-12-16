@@ -1,48 +1,48 @@
 {
-  "generated_at_utc": "2026-12-16T09:26:20.851673+00:00",
-  "total_channels": 8631,
+  "generated_at_utc": "2026-12-16T21:29:23.643928+00:00",
+  "total_channels": 9211,
   "by_verification_status": {
-    "working": 618,
-    "auth_required": 1637,
-    "inactive": 6376
+    "working": 631,
+    "inactive": 6858,
+    "auth_required": 1722
   },
   "by_sport": {
-    "Tennis": 1483,
-    "Combat Sports": 2268,
-    "Motorsport": 1584,
-    "Football": 3045,
-    "Rugby": 685,
-    "Cricket": 378,
-    "Multi-Sport": 1430
+    "Tennis": 1472,
+    "Combat Sports": 2239,
+    "Motorsport": 1562,
+    "Football": 3010,
+    "Rugby": 681,
+    "Cricket": 379,
+    "Multi-Sport": 1419
   },
   "by_language": {
-    "English": 3268,
+    "English": 3221,
     "English + Other": 138,
-    "Unknown": 5032,
+    "Unknown": 5659,
     "Other Language": 193
   },
   "by_broadcaster": {
-    "ESPN": 863,
-    "Fox Sports": 442,
-    "Sky Sports": 643,
+    "ESPN": 881,
+    "Fox Sports": 459,
+    "Sky Sports": 682,
     "Willow Cricket": 66,
-    "Unspecified": 5040,
-    "NBC Sports": 51,
-    "beIN Sports": 551,
-    "CBS Sports": 50,
-    "Premier Sports": 51,
-    "Tennis Channel": 39,
-    "DAZN": 219,
-    "Eurosport": 193,
-    "TNT Sports": 142,
-    "TSN": 61,
-    "SuperSport": 105,
+    "Unspecified": 5363,
+    "NBC Sports": 57,
+    "beIN Sports": 619,
+    "CBS Sports": 51,
+    "Premier Sports": 53,
+    "Tennis Channel": 41,
+    "DAZN": 269,
+    "Eurosport": 204,
+    "TNT Sports": 144,
+    "TSN": 67,
+    "SuperSport": 118,
     "ITV Sport": 8,
-    "Sportsnet": 106,
-    "Optus Sport": 1
+    "Sportsnet": 115,
+    "Optus Sport": 14
   },
-  "auth_required_count": 1637,
-  "inactive_count": 6376,
+  "auth_required_count": 1722,
+  "inactive_count": 6858,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -139,6 +139,12 @@
       "name": "Trace Sport Stars Russia (720p)",
       "score": 58.65,
       "language": "Unknown"
+    },
+    {
+      "channel_id": "livegnkdinamozagrebvsbayer04leve_f9357bd838",
+      "name": "[Live] GNK Dinamo Zagreb Vs Bayer 04 Leverkusen - Sky Top Event- AQ",
+      "score": 58.65,
+      "language": "Other Language"
     },
     {
       "channel_id": "vijusport_0c8937d2e4",
@@ -285,11 +291,6 @@
       "channel_id": "btsportespnuk_befea68bf7",
       "name": "BT Sport ESPN HD [UK]",
       "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "cbssportsnetwork_8c797044b8",
-      "name": "CBS Sports Network",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
     },
     {
       "channel_id": "espn1mx_eaef37c84f",
@@ -475,9 +476,24 @@
       "channel_id": "foxsports1usa_02452e2d92",
       "name": "Fox Sports 1 USA",
       "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
+    },
+    {
+      "channel_id": "hkfoxsports1asia_e56f23448e",
+      "name": "HK | Fox Sports 1 Asia",
+      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
     }
   ],
   "inactive_channels": [
+    {
+      "channel_id": "impactnetwork_b76381a31c",
+      "name": "Impact Network (720p)",
+      "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "freeform_b894b99ea7",
+      "name": "Freeform (720p)",
+      "url": "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9"
+    },
     {
       "channel_id": "beinsportsusa_60e0d91ef5",
       "name": "BEIN SPORTS USA",
@@ -717,16 +733,6 @@
       "channel_id": "1700nhlnationalhockeyleaguecolum_5a2a8ba6bf",
       "name": "17:00  | NHL (National Hockey League) | Columbus Blue Jackets vs. Buffalo Sabres | ESPN U",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hCgth-OYCJ85TVcLg9q0J-"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
-      "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguephila_fa203487ef",
-      "name": "17:00  | NHL (National Hockey League) | Philadelphia Flyers vs. Detroit Red Wings | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hL-ExSWCriqMzZ6mZRnqj-"
     }
   ]
 }

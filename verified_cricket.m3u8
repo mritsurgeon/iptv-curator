@@ -34,9 +34,6 @@ https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="BondiVet.au" tvg-name="Bondi Vet" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2609/image" tvg-language="English" group-title="Cricket",Bondi Vet
 https://wtfn-bondivet-1-au.samsung.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Freeform.HD.us2" tvg-name="Freeform (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s59615_ll_h15_ae.png?w=360&h=270" tvg-language="English" group-title="Cricket",Freeform (720p)
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
-
 #EXTINF:-1 tvg-id="Game.Show.Network.HD.us2" tvg-name="Game Show Network" tvg-logo="http://dtil.tmsimg.com/assets/s68827_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Cricket",Game Show Network
 https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 
@@ -48,6 +45,12 @@ https://live.kanshitv.co.uk/mobile/kanshitvkey.m3u8
 
 #EXTINF:-1 tvg-id="Shop.LC.us2" tvg-name="Shop LC" tvg-logo="http://dtil.tmsimg.com/assets/s56032_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Cricket",Shop LC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(xumo)/index.m3u8
+
+#EXTINF:-1 tvg-name="[Live] Bangladesh A Vs Pakistan A - STARZPLAY FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10" tvg-language="English" group-title="Cricket",[Live] Bangladesh A Vs Pakistan A - STARZPLAY FHD
+https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd
+
+#EXTINF:-1 tvg-name="[Live] Italia T10 Vs Italia T10 - UNBEATEN FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBTK9sfDCFhv5T2jEH3nkh9cPngwVXMaQFV9uNCn66zg&s=10" tvg-language="English" group-title="Cricket",[Live] Italia T10 Vs Italia T10 - UNBEATEN FHD
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
 
 #EXTINF:-1 tvg-id="astro.my" tvg-name="Astro 🇲🇾 Cricket HD" tvg-logo="https://i.imgur.com/gjTNt6Y.jpeg" tvg-language="English" group-title="Cricket",Astro 🇲🇾 Cricket HD
 http://tv.cloudcdn.me/live.ts?channelId=26034&uid=3453&deviceMac=00:1A:79:01:04:AC
@@ -69,6 +72,12 @@ http://premimum.online/live/jen12345/jen54321/705142.ts
 
 #EXTINF:-1 tvg-name="IPL 2026 Star 4K" group-title="Cricket - Franchise T20 leagues",IPL 2026 Star 4K
 http://premimum.online/live/jen12345/jen54321/703299.ts
+
+#EXTINF:-1 tvg-name="[Live] ILT T20 Vs ILT T20 - UNITE8 HIN HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLPb2DPj3zNmfruRqU6BXsmrMIYosxxZA0efvdkBZ_4Q&s=10" group-title="Cricket",[Live] ILT T20 Vs ILT T20 - UNITE8 HIN HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
+
+#EXTINF:-1 tvg-name="Live Quran TV" group-title="Cricket",Live Quran TV
+https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT Sports Premium" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" tvg-language="Other Language" group-title="Cricket - Bilateral test series",TNT Sports Premium
 http://190.60.46.228:8888/play/a026/index.m3u8
