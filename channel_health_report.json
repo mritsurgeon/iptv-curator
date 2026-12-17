@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-17T15:26:22.865779+00:00",
+  "generated_at_utc": "2026-12-17T20:45:53.052861+00:00",
   "total_channels": 9751,
   "by_verification_status": {
-    "working": 636,
-    "inactive": 7285,
-    "auth_required": 1830
+    "working": 631,
+    "inactive": 7289,
+    "auth_required": 1831
   },
   "by_sport": {
     "Tennis": 1635,
@@ -41,8 +41,8 @@
     "Sportsnet": 123,
     "Optus Sport": 14
   },
-  "auth_required_count": 1830,
-  "inactive_count": 7285,
+  "auth_required_count": 1831,
+  "inactive_count": 7289,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -159,12 +159,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "livegnkdinamozagrebvsbayer04leve_f9357bd838",
-      "name": "[Live] GNK Dinamo Zagreb Vs Bayer 04 Leverkusen - Sky Top Event- AQ",
-      "score": 58.65,
-      "language": "Other Language"
-    },
-    {
       "channel_id": "vijusport_0c8937d2e4",
       "name": "viju+ Sport (1080p)",
       "score": 58.65,
@@ -248,6 +242,11 @@
       "channel_id": "universaltv_9a8631905d",
       "name": "UNIVERSAL TV",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
+    },
+    {
+      "channel_id": "investigationdiscovery_8f59d67cc4",
+      "name": "Investigation Discovery",
+      "url": "http://212.5.144.156:8080/id/index.m3u8"
     },
     {
       "channel_id": "natgeowilduk_95637eebbf",
@@ -488,11 +487,6 @@
       "channel_id": "fs2_a9f80da19e",
       "name": "FS2",
       "url": "https://1nyaler.streamhostingcdn.top/stream/26/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports1usa_02452e2d92",
-      "name": "Fox Sports 1 USA",
-      "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
     }
   ],
   "inactive_channels": [
