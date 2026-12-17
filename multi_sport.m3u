@@ -68,7 +68,7 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 http://190.108.93.180:8000/play/a03l/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 2
-http://200.10.30.241:8000/play/a01r/index.m3u8
+http://45.167.1.136:8000/play/a06b
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 B" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 2 B
 http://181.224.200.5:2277/play/a02c/index.m3u8
@@ -83,7 +83,7 @@ http://181.78.197.59:8000/play/a081/index.m3u8
 http://38.250.174.39:8199/play/a01l/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 4 HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 4 HD (720p)
-http://190.61.101.11:7050/play/a08p/index.m3u8?hls
+http://45.167.1.136:8000/play/a02l
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 4 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 4 Latin America (1080p)
 http://38.250.174.39:8199/play/a03i/index.m3u8
@@ -194,7 +194,7 @@ http://181.224.255.210:8001/play/a0re/index.m3u8?hls
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="beINSports2.au" tvg-name="beIN Sports 2 (720p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1847/image" tvg-language="English" group-title="Multi-Sport",beIN Sports 2 (720p)
-http://44.tvdragon.com/live/852762995/ZpkJ4512/1016908.m3u8
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-name="DAZN Combat (684p)" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" tvg-language="English" group-title="Multi-Sport",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
@@ -781,9 +781,6 @@ http://team-tv.co:81/milan/index.m3u8
 #EXTINF:-1 tvg-id="NBAAntenaPlay.ro@SD" tvg-name="NBA AntenaPlay (576p)" tvg-logo="https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png" group-title="Multi-Sport",NBA AntenaPlay (576p)
 https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" tvg-name="NHL AntenaPlay (576i)" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Multi-Sport",NHL AntenaPlay (576i)
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
-
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro@SD" tvg-name="NHL AntenaPlay (576p)" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="Multi-Sport",NHL AntenaPlay (576p)
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 
@@ -973,9 +970,6 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3
 #EXTINF:-1 tvg-name="Sky Sport 1 HD DE" tvg-language="Other Language" group-title="Multi-Sport",Sky Sport 1 HD DE
 http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/2478/index.m3u8
 
-#EXTINF:-1 tvg-name="Sky Sport 10 HD DE" tvg-language="Other Language" group-title="Multi-Sport",Sky Sport 10 HD DE
-http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19037/index.m3u8
-
 #EXTINF:-1 tvg-name="Sky Sport 24 HD IT" tvg-language="Other Language" group-title="Multi-Sport",Sky Sport 24 HD IT
 http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19107/index.m3u8
 
@@ -1001,7 +995,7 @@ http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19035/index.m3u8
 http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/6113/index.m3u8
 
 #EXTINF:-1 tvg-name="Sky Sport News HD DE" tvg-language="Other Language" group-title="Multi-Sport",Sky Sport News HD DE
-http://fr01.spr24.net/826/index.m3u8?token=BQF9PmuRpcxUqR
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/2477/index.m3u8
 
 #EXTINF:-1 tvg-id="Sport1.de@SD" tvg-name="Sport1 (540p)" tvg-logo="https://i.imgur.com/Tsjt7v9.png" group-title="Multi-Sport",Sport1 (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/sport1/live.livx/playlist.m3u8
