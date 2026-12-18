@@ -28,17 +28,14 @@ http://186.33.40.97:8789/play/22
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN S2" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",ESPN S2
 http://186.33.40.97:8789/play/20
 
-#EXTINF:-1 tvg-id="FS1.HD.us2" tvg-name="FS1" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport",FS1
-https://stream.fs1.tv/hls/webstream.m3u8
-
 #EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-name="Fox Sports News (1080p)" tvg-logo="https://imageresizer.static9.net.au/o1PFMN7fDDJgc3t4lf5fd47AvdY=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F61%2F54%2F83%2F03%2F6%2F615483036.png" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 HD" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 HD
-http://45.167.1.136:8000/play/a06b
-
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (United States) HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 (United States) HD (720p)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN HD" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",ESPN HD
+http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 
 #EXTINF:-1 tvg-id="FS1.Fox.Sports.1.HD.us2" tvg-name="FOX SPORTS 1" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",FOX SPORTS 1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
@@ -61,6 +58,9 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 tvg-id="Word.Network.uk" tvg-name="The Word Network (480p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3205.png" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",The Word Network (480p)
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="FS1.HD.us2" tvg-name="FS1" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport",FS1
+https://stream.fs1.tv/hls/webstream.m3u8
+
 #EXTINF:-1 tvg-id="NASCAR.Channel.us2" tvg-name="NASCAR Channel (1080p)" tvg-logo="https://image.xumo.com/v1/channels/channel/99951413/56x56.webp?type=color_onBlack" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",NASCAR Channel (1080p)
 https://dzz957bqk62e8.cloudfront.net/NASCAR.m3u8
 
@@ -69,6 +69,9 @@ http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&exte
 
 #EXTINF:-1 tvg-id="CNBC.au" tvg-name="CNBC Bajar India" tvg-logo="https://imageresizer.static9.net.au/0EAHitSZffuglMKJICX1njmFSgk=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F18%2F29%2F11%2F31%2F12%2F1829113112.png" tvg-language="English" group-title="Motorsport",CNBC Bajar India
 https://cnbc-live.akamaized.net/cnbc/master.m3u8
+
+#EXTINF:-1 tvg-id="HBO.Hits.us2" tvg-name="HBO Hits" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" tvg-language="English" group-title="Motorsport",HBO Hits
+http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Motorsport",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
@@ -80,7 +83,7 @@ http://212.5.144.156:8080/tbn/index.m3u8
 https://stitcher.pluto.tv/v1/stitch/embed/hls/channel/6ad7a7be43496b8a1caf7082/master.m3u8?terminate=false&sid=WEB-45961ff4-d9cc-44b0-9a73-6e39ffde45ad&deviceDNT=0&deviceModel=web&deviceVersion=web&deviceId=web&appVersion=web&deviceType=web&deviceMake=web
 
 #EXTINF:-1 tvg-id="HellsKitchen.au" tvg-name="Hell's Kitchen" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2606/image" tvg-language="English" group-title="Motorsport",Hell's Kitchen
-https://jmp2.uk/plu-644257fe7cb4b100081ed874.m3u8
+https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8
 
 #EXTINF:-1 tvg-id="TravelChannel.au" tvg-name="Travel Channel" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/993/image" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",Travel Channel
 https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8
@@ -90,9 +93,6 @@ https://v2.tustreaming.cl/utv/index.m3u8
 
 #EXTINF:-1 tvg-id="FloRacing.24/7.us2" tvg-name="FloRacing 24/7" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002D2HJG.png?w=360&h=270" tvg-language="English" group-title="Motorsport",FloRacing 24/7
 https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="HBO.Hits.us2" tvg-name="HBO Hits" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" tvg-language="English" group-title="Motorsport",HBO Hits
-http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="LSTV HD | TH Lạng Sơn" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Motorsport",LSTV HD | TH Lạng Sơn
 https://live.mediatech.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
@@ -108,9 +108,6 @@ http://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/stream
 
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="STV HD | TH Sơn La" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Motorsport",STV HD | TH Sơn La
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" tvg-language="English" group-title="Motorsport - Open Wheel & Endurance",TNT Sports Premium ArgentinaHD (1080p)
-http://181.78.79.131:8000/play/a0q9
 
 #EXTINF:-1 tvg-id="Cinevault.Classics.us2" tvg-name="Cinevault Classics" tvg-logo="http://dtil.tmsimg.com/assets/s125046_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport",Cinevault Classics
 https://gsn-cinevault-classics-1-us.roku.wurl.tv/playlist.m3u8
@@ -130,9 +127,6 @@ https://amg00090-blueantllc-homefull-xumo-rn9cd.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Playboy.HD.us2" tvg-name="Playboy" tvg-logo="http://dtil.tmsimg.com/assets/s50404_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport",Playboy
 http://190.108.83.69:8000/play/a02p/index.m3u8
 
-#EXTINF:-1 tvg-id="Starz.Encore.Family.SD.us2" tvg-name="Starz Encore Family" tvg-logo="http://dtil.tmsimg.com/assets/s102903_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Motorsport",Starz Encore Family
-http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
-
 #EXTINF:-1 tvg-id="The.Jack.Hanna.Channel.us2" tvg-name="The Jack Hanna Channel (1080p)" tvg-logo="https://static.cwtv.com/images/masters/cw/universal/channels/jack-hanna/channel-icon-unfocused.png" tvg-language="English" group-title="Motorsport",The Jack Hanna Channel (1080p)
 https://pb-tdmd4j4zqfssc.akamaized.net/The_Jack_Hanna_Channel.m3u8
 
@@ -151,11 +145,17 @@ http://181.78.211.244:8005/play/a08q/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 1" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 1
 http://190.108.93.180:8000/play/a03l/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (opc1)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 (opc1)
+http://191.97.14.162:8000/play/a016/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 B" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 B
 http://181.224.200.5:2277/play/a02c/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 C" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 C
 http://181.78.14.26:4000/play/a02p/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 HD" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 HD
+http://45.167.1.136:8000/play/a06b
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3 HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 3 HD (720p)
 http://181.78.197.59:8000/play/a081/index.m3u8
@@ -169,34 +169,25 @@ http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 5 Latin America (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6 HD" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 6 HD
+https://cdnbarinas.tvzamora.com/espn6/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 6 Latin America (1080p)
 http://38.250.174.39:8199/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 7" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 7
 http://205.235.6.29:8000/play/a0zv/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN CO" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN CO
+http://181.205.130.194:4000/play/a08n
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN PREMIUM HD" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN PREMIUM HD
+http://181.205.130.194:4000/play/a0fk
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Premium Chile" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN Premium Chile
 http://190.60.46.228:8888/play/a04r/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (opc1)" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 (opc1)
-http://191.97.14.162:8000/play/a016/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 HD" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 5 HD
-http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6 HD" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 6 HD
-https://cdnbarinas.tvzamora.com/espn6/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN CO" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN CO
-http://181.205.130.194:4000/play/a08n
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN HD" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN HD
-http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN PREMIUM HD" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN PREMIUM HD
-http://181.205.130.194:4000/play/a0fk
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="Espn 4" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",Espn 4
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="Espn 4" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",Espn 4
 http://45.167.1.136:8000/play/a02l
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN (Brazil) HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN (Brazil) HD (720p)
@@ -204,6 +195,9 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 Latin America Colombia (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 HD" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Motorsport - Open Wheel & Endurance",ESPN 5 HD
+http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.za" tvg-name="Cartoonito" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/33B.png" tvg-language="English + Other" group-title="Motorsport",Cartoonito
 http://190.61.101.11:7050/play/a08d/index.m3u8?hls
@@ -238,6 +232,9 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/257486.m3u8
 #EXTINF:-1 tvg-id="FR900002B4" tvg-name="Motor Racing" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR900002B4_20261020T053555SQUARE.png" group-title="Motorsport",Motor Racing
 https://jmp2.uk/stvp-FR900002B4
 
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9" tvg-name="Racing America" tvg-logo="https://provider-static.plex.tv/epg/cms/production/58d6bf78-1acf-4d3e-8e82-fdf0f7b5137a/Plex_Logo_Light_1500x1000_-_Jillian_Schwartz.png" group-title="Motorsport",Racing America
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9.m3u8
+
 #EXTINF:-1 tvg-name="Motorsport revue HD" group-title="Motorsport",Motorsport revue HD
 https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 
@@ -246,6 +243,9 @@ http://190.60.46.228:8888/play/a026/index.m3u8
 
 #EXTINF:-1 tvg-name="TNT Sports (Backup)" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Motorsport - Open Wheel & Endurance",TNT Sports (Backup)
 http://45.232.210.1:18000/play/a08x/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" tvg-language="Other Language" group-title="Motorsport - Open Wheel & Endurance",TNT Sports Premium ArgentinaHD (1080p)
+http://181.78.79.131:8000/play/a0q9
 
 #EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 5" tvg-language="Other Language" group-title="Motorsport - Open Wheel & Endurance",TNT SPORTS PREMIUM 5
 http://45.232.210.1:18000/play/a05l/index.m3u8
