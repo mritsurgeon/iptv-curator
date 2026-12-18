@@ -1,48 +1,49 @@
 {
-  "generated_at_utc": "2026-12-17T20:45:53.052861+00:00",
-  "total_channels": 9751,
+  "generated_at_utc": "2026-12-18T05:51:54.463139+00:00",
+  "total_channels": 10144,
   "by_verification_status": {
-    "working": 631,
-    "inactive": 7289,
-    "auth_required": 1831
+    "working": 637,
+    "inactive": 7669,
+    "auth_required": 1838
   },
   "by_sport": {
-    "Tennis": 1635,
-    "Combat Sports": 2456,
-    "Motorsport": 1678,
-    "Football": 3537,
-    "Rugby": 734,
-    "Cricket": 412,
-    "Multi-Sport": 1523
+    "Tennis": 1616,
+    "Combat Sports": 2421,
+    "Motorsport": 1660,
+    "Football": 3476,
+    "Rugby": 724,
+    "Cricket": 400,
+    "Multi-Sport": 1520
   },
   "by_language": {
-    "English": 3510,
+    "English": 3467,
     "English + Other": 145,
-    "Unknown": 5879,
-    "Other Language": 217
+    "Unknown": 6311,
+    "Other Language": 221
   },
   "by_broadcaster": {
-    "ESPN": 913,
-    "Fox Sports": 465,
-    "Sky Sports": 702,
+    "ESPN": 1069,
+    "Fox Sports": 476,
+    "Sky Sports": 721,
     "CBS Sports": 52,
-    "Willow Cricket": 68,
-    "Unspecified": 5789,
-    "beIN Sports": 642,
-    "NBC Sports": 57,
-    "Premier Sports": 53,
-    "Tennis Channel": 42,
-    "DAZN": 272,
-    "TNT Sports": 149,
-    "Eurosport": 212,
+    "Willow Cricket": 70,
+    "Unspecified": 5889,
+    "NBC Sports": 65,
+    "beIN Sports": 661,
+    "Premier Sports": 60,
+    "Tennis Channel": 46,
+    "DAZN": 280,
+    "TNT Sports": 164,
+    "Eurosport": 232,
     "TSN": 67,
-    "SuperSport": 123,
+    "SuperSport": 126,
     "ITV Sport": 8,
     "Sportsnet": 123,
-    "Optus Sport": 14
+    "Optus Sport": 14,
+    "Stan Sport": 21
   },
-  "auth_required_count": 1831,
-  "inactive_count": 7289,
+  "auth_required_count": 1838,
+  "inactive_count": 7669,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -244,11 +245,6 @@
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
     },
     {
-      "channel_id": "investigationdiscovery_8f59d67cc4",
-      "name": "Investigation Discovery",
-      "url": "http://212.5.144.156:8080/id/index.m3u8"
-    },
-    {
       "channel_id": "natgeowilduk_95637eebbf",
       "name": "Nat Geo Wild [UK]",
       "url": "http://fr01.spr24.net/24178/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -302,11 +298,6 @@
       "channel_id": "btsportespnuk_befea68bf7",
       "name": "BT Sport ESPN HD [UK]",
       "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "cbssportsnetwork_8c797044b8",
-      "name": "CBS Sports Network",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
     },
     {
       "channel_id": "espn1mx_eaef37c84f",
@@ -374,11 +365,6 @@
       "url": "https://ondemand.st/papi/tv/dlhd/81/playlist.m3u8"
     },
     {
-      "channel_id": "espnco_3c6b908782",
-      "name": "ESPN CO",
-      "url": "https://tv.topmediatv.net:25463/live/TopMediaWeb/bOteTR8ED1/10685.m3u8"
-    },
-    {
       "channel_id": "espndenver1600_580abbac43",
       "name": "ESPN Denver 1600",
       "url": "http://18443.live.streamtheworld.com:3690/KEPNAMAAC_SC?DIST=tradio&TGT=tradio&maxServers=2&ua=rtrtradio&ttag=rtrtradio"
@@ -434,11 +420,6 @@
       "url": "https://zekonew.newkso.ru/zeko/premium44/mono.m3u8"
     },
     {
-      "channel_id": "espnvivo_73f13f5fbc",
-      "name": "ESPN VIVO \ud83c\udde6\ud83c\uddf7",
-      "url": "http://45.160.12.253:8000/play/212"
-    },
-    {
       "channel_id": "espn1nl_61108ab5ca",
       "name": "ESPN.1.nl",
       "url": "https://zekonew.newkso.ru/zeko/premium379/mono.m3u8"
@@ -479,14 +460,34 @@
       "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
     },
     {
-      "channel_id": "foxsports506_ade29c128e",
-      "name": "FOX Sports 506 HD",
-      "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
+      "channel_id": "foxsports1usa_02452e2d92",
+      "name": "Fox Sports 1 USA",
+      "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
     },
     {
-      "channel_id": "fs2_a9f80da19e",
-      "name": "FS2",
-      "url": "https://1nyaler.streamhostingcdn.top/stream/26/index.m3u8"
+      "channel_id": "hkfoxsports1asia_e56f23448e",
+      "name": "HK | Fox Sports 1 Asia",
+      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
+    },
+    {
+      "channel_id": "itv41uk_9a8c04907d",
+      "name": "ITV4 +1 UK",
+      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
+    },
+    {
+      "channel_id": "klrzespn1003fm_20088fa44d",
+      "name": "KLRZ ESPN 100.3 FM",
+      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
+    },
+    {
+      "channel_id": "nbcsportscalifornia_784a5b18ea",
+      "name": "NBC Sports California",
+      "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
+    },
+    {
+      "channel_id": "premiersports1_6f4ceb39fb",
+      "name": "Premier Sports 1",
+      "url": "http://9tl7o5bs.rostelekom.xyz/iptv/LQ3H9GP9M7UA6M/2160/index.m3u8"
     }
   ],
   "inactive_channels": [
@@ -504,11 +505,6 @@
       "channel_id": "espnplus_b9e6dd1842",
       "name": "ESPN PLUS",
       "url": "http://38.210.3.64:8090/play/a0ke/index.m3u8?hls"
-    },
-    {
-      "channel_id": "espnpremium_63d216ddba",
-      "name": "ESPN Premium",
-      "url": "http://cdn-zapster-ros.trapemn.tv:1935/C-DatamL8845/ESPN_Premium_HD/playlist.m3u8"
     },
     {
       "channel_id": "espnopc2_234fdab7fe",
@@ -739,6 +735,11 @@
       "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
       "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
+    },
+    {
+      "channel_id": "1700nhlnationalhockeyleaguephila_fa203487ef",
+      "name": "17:00  | NHL (National Hockey League) | Philadelphia Flyers vs. Detroit Red Wings | ESPN U",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hL-ExSWCriqMzZ6mZRnqj-"
     }
   ]
 }

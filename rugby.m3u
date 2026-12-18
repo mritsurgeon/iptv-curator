@@ -64,12 +64,24 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",Eurosport 2 Russia (1080p)
 https://s7.iptv-24.net/1452/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT Sports Premium" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-sports-premium.png" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports Premium
+#EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT SPORTS PREMIUM 🇬🇧" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 🇬🇧
 http://190.60.46.228:8888/play/a026/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT Sports (Backup)" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports (Backup)
+http://45.232.210.1:18000/play/a08x/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport1.fr@Germany" tvg-name="Eurosport 1 Germany" tvg-logo="https://i.imgur.com/olQJgm7.png" tvg-language="Other Language" group-title="Rugby - Sevens and rugby league",Eurosport 1 Germany
 http://90.183.52.46:4000/play/a06v/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport 4K Czechia" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" tvg-language="Other Language" group-title="Rugby - Sevens and rugby league",Eurosport 4K Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 5" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 5
+http://45.232.210.1:18000/play/a05l/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 7" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 7
+http://181.205.130.194:4000/play/a0e4
+
+#EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 8" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 8
+http://181.79.87.130:8000/play/a0cl/index.m3u8
 
