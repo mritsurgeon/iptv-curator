@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-18T15:22:46.856729+00:00",
+  "generated_at_utc": "2026-12-18T20:43:46.215557+00:00",
   "total_channels": 10674,
   "by_verification_status": {
-    "working": 641,
-    "inactive": 8168,
+    "working": 620,
+    "inactive": 8189,
     "auth_required": 1865
   },
   "by_sport": {
@@ -43,7 +43,7 @@
     "Optus Sport": 16
   },
   "auth_required_count": 1865,
-  "inactive_count": 8168,
+  "inactive_count": 8189,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -56,24 +56,6 @@
       "name": "Shooting Sports Life",
       "score": 59.92,
       "language": "Unknown"
-    },
-    {
-      "channel_id": "plutotvesports_68206e3839",
-      "name": "Pluto TV E-Sports",
-      "score": 59.65,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "plutotvesportes_97b6b827f8",
-      "name": "Pluto TV Esportes",
-      "score": 59.65,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "plutotvsport_57f0866020",
-      "name": "Pluto TV Sport",
-      "score": 59.65,
-      "language": "Other Language"
     },
     {
       "channel_id": "primasport2576p_e8a0cf87e8",
@@ -175,12 +157,6 @@
       "channel_id": "sportivnyy_b140dcc7da",
       "name": "Sportivnyy (1080p)",
       "score": 57.1,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "plutotvdeportes_7d407ee881",
-      "name": "Pluto TV Deportes",
-      "score": 56.65,
       "language": "Other Language"
     },
     {
@@ -485,6 +461,21 @@
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
     },
     {
+      "channel_id": "vevo90s_8f5c1b692b",
+      "name": "Vevo '90s",
+      "url": "https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8"
+    },
+    {
+      "channel_id": "tsn1_e89199a1b5",
+      "name": "TSN 1",
+      "url": "https://tvsen5.aynaott.com/tsn1/index.m3u8"
+    },
+    {
+      "channel_id": "tsn3_c09e31a771",
+      "name": "TSN 3",
+      "url": "https://tvsen5.aynaott.com/tsn3/index.m3u8"
+    },
+    {
       "channel_id": "beinsportsusa_60e0d91ef5",
       "name": "BEIN SPORTS USA",
       "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
@@ -713,21 +704,6 @@
       "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
       "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguecolum_5a2a8ba6bf",
-      "name": "17:00  | NHL (National Hockey League) | Columbus Blue Jackets vs. Buffalo Sabres | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hCgth-OYCJ85TVcLg9q0J-"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
-      "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguephila_fa203487ef",
-      "name": "17:00  | NHL (National Hockey League) | Philadelphia Flyers vs. Detroit Red Wings | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hL-ExSWCriqMzZ6mZRnqj-"
     }
   ]
 }
