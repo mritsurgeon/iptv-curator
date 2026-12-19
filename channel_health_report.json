@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-18T20:43:46.215557+00:00",
-  "total_channels": 10674,
+  "generated_at_utc": "2026-12-19T05:40:35.522600+00:00",
+  "total_channels": 11118,
   "by_verification_status": {
-    "working": 620,
-    "inactive": 8189,
-    "auth_required": 1865
+    "working": 643,
+    "inactive": 8547,
+    "auth_required": 1928
   },
   "by_sport": {
-    "Tennis": 1881,
-    "Combat Sports": 2716,
-    "Motorsport": 1898,
-    "Cricket": 442,
-    "Football": 3818,
-    "Rugby": 839,
-    "Multi-Sport": 1650
+    "Tennis": 1874,
+    "Combat Sports": 2698,
+    "Motorsport": 1891,
+    "Cricket": 438,
+    "Football": 3802,
+    "Rugby": 831,
+    "Multi-Sport": 1639
   },
   "by_language": {
-    "English": 3889,
-    "English + Other": 150,
-    "Unknown": 6402,
-    "Other Language": 233
+    "English": 3865,
+    "English + Other": 151,
+    "Unknown": 6868,
+    "Other Language": 234
   },
   "by_broadcaster": {
     "ESPN": 1073,
-    "Fox Sports": 506,
+    "Fox Sports": 508,
     "Willow Cricket": 70,
-    "Sky Sports": 743,
-    "Unspecified": 6288,
-    "beIN Sports": 672,
-    "CBS Sports": 52,
+    "Sky Sports": 746,
+    "Unspecified": 6656,
+    "beIN Sports": 732,
+    "CBS Sports": 54,
     "NBC Sports": 66,
-    "Premier Sports": 61,
+    "Premier Sports": 66,
     "Tennis Channel": 46,
-    "DAZN": 280,
+    "DAZN": 281,
     "Eurosport": 239,
     "TSN": 81,
     "TNT Sports": 168,
-    "SuperSport": 150,
-    "ITV Sport": 8,
+    "SuperSport": 151,
+    "ITV Sport": 10,
     "Sportsnet": 134,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 1865,
-  "inactive_count": 8189,
+  "auth_required_count": 1928,
+  "inactive_count": 8547,
   "review_candidates": [
     {
       "channel_id": "cowboysports_6897f0e61b",
@@ -76,6 +76,18 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "rokusportschannel_1921063423",
+      "name": "Roku Sports Channel (1080p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "sportsfishingtv_9a7bfe2d50",
+      "name": "Sports Fishing TV",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "sportstelevision_c8950c6e23",
       "name": "Sports Television (720p)",
       "score": 59.65,
@@ -102,6 +114,12 @@
     {
       "channel_id": "turkmensport_3432b5baa8",
       "name": "Turkmen Sport",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "yahoosportsnetwork_624d010fb1",
+      "name": "Yahoo! Sports Network (1080p)",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -184,6 +202,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "automotorsport_a164441e91",
+      "name": "Auto Motor Sport",
+      "score": 54.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "beinextras_9ab39e3ad4",
       "name": "Bein EXTRAS",
       "score": 54.65,
@@ -203,6 +227,16 @@
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "disneychannel_49cb230764",
+      "name": "Disney Channel",
+      "url": "http://212.5.144.156:8080/disney/index.m3u8"
+    },
+    {
+      "channel_id": "blazeuk_dc129742cc",
+      "name": "Blaze [UK]",
+      "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
     {
       "channel_id": "universaltv_9a8631905d",
       "name": "UNIVERSAL TV",
@@ -442,16 +476,6 @@
       "channel_id": "foxsports1argentina_882d03e8e3",
       "name": "FOX Sports 1 Argentina",
       "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports506au_cc5ec2cf17",
-      "name": "FOX Sports 506 AU",
-      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
-    },
-    {
-      "channel_id": "fs2_a9f80da19e",
-      "name": "FS2",
-      "url": "https://1nyaler.streamhostingcdn.top/stream/26/index.m3u8"
     }
   ],
   "inactive_channels": [
@@ -459,11 +483,6 @@
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
-    },
-    {
-      "channel_id": "vevo90s_8f5c1b692b",
-      "name": "Vevo '90s",
-      "url": "https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8"
     },
     {
       "channel_id": "tsn1_e89199a1b5",
@@ -494,16 +513,6 @@
       "channel_id": "foxsports1argentinaalt_4edf115bea",
       "name": "FOX Sports 1 Argentina (alt)",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
-    },
-    {
-      "channel_id": "skysportspremierleague_af8bf1c363",
-      "name": "Sky Sports Premier League",
-      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
-    },
-    {
-      "channel_id": "tntsports4_fad9495b4f",
-      "name": "TNT Sports 4",
-      "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19054/index.m3u8"
     },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
@@ -704,6 +713,21 @@
       "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
       "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
+    },
+    {
+      "channel_id": "1700nhlnationalhockeyleaguecolum_5a2a8ba6bf",
+      "name": "17:00  | NHL (National Hockey League) | Columbus Blue Jackets vs. Buffalo Sabres | ESPN U",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hCgth-OYCJ85TVcLg9q0J-"
+    },
+    {
+      "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
+      "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
+    },
+    {
+      "channel_id": "1700nhlnationalhockeyleaguephila_fa203487ef",
+      "name": "17:00  | NHL (National Hockey League) | Philadelphia Flyers vs. Detroit Red Wings | ESPN U",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hL-ExSWCriqMzZ6mZRnqj-"
     }
   ]
 }
