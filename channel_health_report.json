@@ -1,56 +1,50 @@
 {
-  "generated_at_utc": "2026-12-19T14:30:21.946769+00:00",
-  "total_channels": 11118,
+  "generated_at_utc": "2026-12-19T20:24:31.857337+00:00",
+  "total_channels": 11367,
   "by_verification_status": {
-    "working": 642,
-    "inactive": 8548,
-    "auth_required": 1928
+    "working": 730,
+    "inactive": 8702,
+    "auth_required": 1935
   },
   "by_sport": {
-    "Tennis": 1874,
-    "Combat Sports": 2698,
-    "Motorsport": 1891,
-    "Cricket": 438,
-    "Football": 3802,
-    "Rugby": 831,
-    "Multi-Sport": 1639
+    "Football": 4239,
+    "Tennis": 1964,
+    "Combat Sports": 2889,
+    "Motorsport": 2013,
+    "Rugby": 910,
+    "Cricket": 484,
+    "Multi-Sport": 1746
   },
   "by_language": {
-    "English": 3865,
-    "English + Other": 151,
-    "Unknown": 6868,
+    "English": 4103,
+    "English + Other": 172,
+    "Unknown": 6858,
     "Other Language": 234
   },
   "by_broadcaster": {
-    "ESPN": 1073,
+    "beIN Sports": 809,
+    "ESPN": 1081,
     "Fox Sports": 508,
-    "Willow Cricket": 70,
     "Sky Sports": 746,
-    "Unspecified": 6656,
-    "beIN Sports": 732,
-    "CBS Sports": 54,
-    "NBC Sports": 66,
-    "Premier Sports": 66,
-    "Tennis Channel": 46,
+    "Willow Cricket": 70,
     "DAZN": 281,
-    "Eurosport": 239,
+    "Tennis Channel": 46,
     "TSN": 81,
-    "TNT Sports": 168,
-    "SuperSport": 151,
+    "Unspecified": 6809,
+    "CBS Sports": 54,
+    "NBC Sports": 67,
+    "Premier Sports": 67,
+    "Eurosport": 239,
+    "TNT Sports": 172,
+    "SuperSport": 156,
     "ITV Sport": 10,
     "Sportsnet": 134,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 1928,
-  "inactive_count": 8548,
+  "auth_required_count": 1935,
+  "inactive_count": 8702,
   "review_candidates": [
-    {
-      "channel_id": "cowboysports_6897f0e61b",
-      "name": "Cowboy+ Sports",
-      "score": 59.92,
-      "language": "Unknown"
-    },
     {
       "channel_id": "shootingsportslife_a2c8830970",
       "name": "Shooting Sports Life",
@@ -118,34 +112,10 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "yahoosportsnetwork_624d010fb1",
-      "name": "Yahoo! Sports Network (1080p)",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "bicolor_b4f0c2e8f0",
       "name": "Bicolor+ (720p)",
       "score": 59.6,
       "language": "Unknown"
-    },
-    {
-      "channel_id": "clarosports_c924700147",
-      "name": "Claro Sports (1080p)",
-      "score": 58.77,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "dubairacing1_42e4d9705f",
-      "name": "DUBAI RACING 1",
-      "score": 58.65,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "equidiaracing5_7861edf5c8",
-      "name": "EQUIDIA RACING 5",
-      "score": 58.65,
-      "language": "Other Language"
     },
     {
       "channel_id": "skysporttennisgermany_0601c62c1f",
@@ -166,9 +136,33 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "tennisch3_5838f1e9ef",
+      "name": "Tennis ch3",
+      "score": 57.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "digisport31080i_027af798c8",
+      "name": "Digi Sport 3 HD (1080i)",
+      "score": 57.24,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "digisport41080i_203aef4269",
+      "name": "Digi Sport 4 (1080i)",
+      "score": 57.24,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "tycsportsusa_741148abc1",
       "name": "TyC Sports USA",
       "score": 57.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "digisport11080i_b2ab412345",
+      "name": "Digi Sport 1 HD (1080i)",
+      "score": 57.1,
       "language": "Other Language"
     },
     {
@@ -178,10 +172,10 @@
       "language": "Other Language"
     },
     {
-      "channel_id": "sport_8ab6a8a0cf",
-      "name": "Sport",
+      "channel_id": "primasportczechia_db1fd82aad",
+      "name": "Prima Sport Czechia",
       "score": 56.65,
-      "language": "Unknown"
+      "language": "Other Language"
     },
     {
       "channel_id": "tsports_84af915ec9",
@@ -202,12 +196,6 @@
       "language": "Other Language"
     },
     {
-      "channel_id": "automotorsport_a164441e91",
-      "name": "Auto Motor Sport",
-      "score": 54.65,
-      "language": "Other Language"
-    },
-    {
       "channel_id": "beinextras_9ab39e3ad4",
       "name": "Bein EXTRAS",
       "score": 54.65,
@@ -220,18 +208,13 @@
       "language": "Other Language"
     },
     {
-      "channel_id": "primasportczechia_db1fd82aad",
-      "name": "Prima Sport Czechia",
+      "channel_id": "sport_8ab6a8a0cf",
+      "name": "Sport",
       "score": 53.65,
-      "language": "Other Language"
+      "language": "Unknown"
     }
   ],
   "auth_required_channels": [
-    {
-      "channel_id": "disneychannel_49cb230764",
-      "name": "Disney Channel",
-      "url": "http://212.5.144.156:8080/disney/index.m3u8"
-    },
     {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
@@ -304,7 +287,7 @@
     },
     {
       "channel_id": "cbssportsnetwork_8c797044b8",
-      "name": "CBS SPORTS NETWORK",
+      "name": "CBS Sports Network",
       "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
     },
     {
@@ -346,6 +329,11 @@
       "channel_id": "espn4mx_3cc57ccc20",
       "name": "ESPN 4 MX",
       "url": "https://ondemand.st/papi/tv/dlhd/928/playlist.m3u8"
+    },
+    {
+      "channel_id": "espn5backup2_97654f9b70",
+      "name": "ESPN 5 (Backup 2)",
+      "url": "http://daleplaytv.vip//live/123MMM/654321/306878.ts"
     },
     {
       "channel_id": "espn7latinamerica_6f5b243b68",
@@ -433,11 +421,6 @@
       "url": "https://zekonew.newkso.ru/zeko/premium44/mono.m3u8"
     },
     {
-      "channel_id": "espnvivo_73f13f5fbc",
-      "name": "ESPN Vivo",
-      "url": "http://45.160.12.253:8000/play/212"
-    },
-    {
       "channel_id": "espn1nl_61108ab5ca",
       "name": "ESPN.1.nl",
       "url": "https://zekonew.newkso.ru/zeko/premium379/mono.m3u8"
@@ -463,11 +446,6 @@
       "url": "https://ondemand.st/papi/tv/dlhd/929/playlist.m3u8"
     },
     {
-      "channel_id": "foxsports506_ade29c128e",
-      "name": "FOX SPORTS 506",
-      "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
-    },
-    {
       "channel_id": "foxsportsnewsau_1f8999f1e2",
       "name": "FOX SPORTS NEWS (AU)",
       "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/6119/index.m3u8"
@@ -476,6 +454,16 @@
       "channel_id": "foxsports1argentina_882d03e8e3",
       "name": "FOX Sports 1 Argentina",
       "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
+    },
+    {
+      "channel_id": "foxsports506au_cc5ec2cf17",
+      "name": "FOX Sports 506 AU",
+      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
+    },
+    {
+      "channel_id": "foxsports1usa_02452e2d92",
+      "name": "Fox Sports 1 USA",
+      "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
     }
   ],
   "inactive_channels": [
@@ -485,19 +473,29 @@
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
     },
     {
-      "channel_id": "tsn1_e89199a1b5",
-      "name": "TSN 1",
-      "url": "https://tvsen5.aynaott.com/tsn1/index.m3u8"
-    },
-    {
-      "channel_id": "tsn3_c09e31a771",
-      "name": "TSN 3",
-      "url": "https://tvsen5.aynaott.com/tsn3/index.m3u8"
-    },
-    {
       "channel_id": "beinsportsusa_60e0d91ef5",
       "name": "BEIN SPORTS USA",
       "url": "https://tvsen6.aynaott.com/beinsports/index.m3u8"
+    },
+    {
+      "channel_id": "espn1brasil_364c7fdd2f",
+      "name": "ESPN 1 HD Brasil",
+      "url": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
+    },
+    {
+      "channel_id": "espn2brasil_c9315d9d44",
+      "name": "ESPN 2 HD Brasil",
+      "url": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_2/index.m3u8"
+    },
+    {
+      "channel_id": "espn5brasil_5e484b31d3",
+      "name": "ESPN 5 HD Brasil",
+      "url": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_5/index.m3u8"
+    },
+    {
+      "channel_id": "espn6brasil_f339d447c2",
+      "name": "ESPN 6 HD Brasil",
+      "url": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8"
     },
     {
       "channel_id": "espnplus_b9e6dd1842",
@@ -513,6 +511,26 @@
       "channel_id": "foxsports1argentinaalt_4edf115bea",
       "name": "FOX Sports 1 Argentina (alt)",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
+    },
+    {
+      "channel_id": "skysportspremierleague_af8bf1c363",
+      "name": "Sky Sports Premier League",
+      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
+    },
+    {
+      "channel_id": "tntsports4_fad9495b4f",
+      "name": "TNT Sports 4",
+      "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19054/index.m3u8"
+    },
+    {
+      "channel_id": "beinsportsnews_38fbf578d0",
+      "name": "beIN Sports News (1080p)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8"
+    },
+    {
+      "channel_id": "beinsports3fr_90dae54c5d",
+      "name": "beIN SPORTS HD 3 FR (1080P)",
+      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/832060.m3u8"
     },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
@@ -698,36 +716,6 @@
       "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
       "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
-      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
-    },
-    {
-      "channel_id": "1600espn_9398deed31",
-      "name": "1600 ESPN",
-      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
-    },
-    {
-      "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
-      "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguecolum_5a2a8ba6bf",
-      "name": "17:00  | NHL (National Hockey League) | Columbus Blue Jackets vs. Buffalo Sabres | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hCgth-OYCJ85TVcLg9q0J-"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
-      "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguephila_fa203487ef",
-      "name": "17:00  | NHL (National Hockey League) | Philadelphia Flyers vs. Detroit Red Wings | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hL-ExSWCriqMzZ6mZRnqj-"
     }
   ]
 }
