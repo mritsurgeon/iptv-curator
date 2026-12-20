@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-19T20:24:31.857337+00:00",
+  "generated_at_utc": "2026-12-20T05:27:40.358807+00:00",
   "total_channels": 11367,
   "by_verification_status": {
-    "working": 730,
-    "inactive": 8702,
-    "auth_required": 1935
+    "working": 725,
+    "auth_required": 1939,
+    "inactive": 8703
   },
   "by_sport": {
     "Football": 4239,
@@ -42,8 +42,8 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 1935,
-  "inactive_count": 8702,
+  "auth_required_count": 1939,
+  "inactive_count": 8703,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -215,6 +215,26 @@
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "skysportnews_6c1b06af6d",
+      "name": "Sky Sport News",
+      "url": "http://fr01.spr24.net/19077/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "skysport1_76ce71e125",
+      "name": "Sky Sport 1",
+      "url": "http://fr01.spr24.net/2036/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "skysportaustria_31b7630df2",
+      "name": "Sky Sport Austria",
+      "url": "http://fr01.spr24.net/10043/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "skysport2_8136fcbc25",
+      "name": "Sky Sport 2",
+      "url": "http://fr01.spr24.net/801/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
     {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
@@ -444,26 +464,6 @@
       "channel_id": "foxsports1mx_70cda7292d",
       "name": "FOX SPORTS 1 MX",
       "url": "https://ondemand.st/papi/tv/dlhd/929/playlist.m3u8"
-    },
-    {
-      "channel_id": "foxsportsnewsau_1f8999f1e2",
-      "name": "FOX SPORTS NEWS (AU)",
-      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/6119/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports1argentina_882d03e8e3",
-      "name": "FOX Sports 1 Argentina",
-      "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports506au_cc5ec2cf17",
-      "name": "FOX Sports 506 AU",
-      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
-    },
-    {
-      "channel_id": "foxsports1usa_02452e2d92",
-      "name": "Fox Sports 1 USA",
-      "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
     }
   ],
   "inactive_channels": [
@@ -471,6 +471,11 @@
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "ontimesport2_c7f565ada2",
+      "name": "ON TIME SPORT 2",
+      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/584467.m3u8"
     },
     {
       "channel_id": "beinsportsusa_60e0d91ef5",
@@ -711,11 +716,6 @@
       "channel_id": "1500espnkstp_e5f2b32d88",
       "name": "1500 ESPN (KSTP)",
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
-      "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
     }
   ]
 }
