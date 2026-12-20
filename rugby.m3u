@@ -1,19 +1,19 @@
 #EXTM3U url-tvg="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml" x-tvg-url="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 #PLAYLIST:Rugby
 
-#EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="SKY SPORTS ACTION" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1333.png" tvg-language="English" group-title="Rugby - International competitions",SKY SPORTS ACTION
+#EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="SKY SPORTS ACTION" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-sports-action-icon-uk.png" tvg-language="English" group-title="Rugby - International competitions",SKY SPORTS ACTION
 http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8
 
-#EXTINF:-1 tvg-id="plex.tv.Hot.Ones.plex" tvg-name="Hot Ones" tvg-logo="https://image.tmdb.org/t/p/original/4uudasFgKCVQFNGqfanD6wEGVS1.jpg" tvg-language="English" group-title="Rugby",Hot Ones
+#EXTINF:-1 tvg-id="beIN.SPORTS.3.fr" tvg-name="BEIN SPORTS 3 HD" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English" group-title="Rugby",BEIN SPORTS 3 HD
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+
+#EXTINF:-1 tvg-id="W-Sport.pt" tvg-name="W-Sport" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FWSPORT.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" tvg-language="English" group-title="Rugby - Sevens and rugby league",W-Sport
+http://88.212.7.14/live/wsport_atk/index.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6582a1316b91be4547aa153c" tvg-name="Hot Ones" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png" tvg-language="English" group-title="Rugby",Hot Ones
 https://jmp2.uk/plu-655caa815812e80008884322.m3u8
 
-#EXTINF:-1 tvg-id="Fight.Box.rs" tvg-name="FIGHT BOX HD" tvg-logo="https://mediasb2c.mts.rs/medias/2a7134fb0526dbc94734c25777003ab7.jpg?context=bWFzdGVyfGNoYW5uZWxzfDc5MTV8aW1hZ2UvanBlZ3xhR1JqTDJneVpDODROemsyTVRneE16azNOVE0wTHpKaE56RXpOR1ppTURVeU5tUmlZemswTnpNMFl6STFOemMzTURBellXSTNMbXB3Wnd8MDc2YmIyMzliMGQwYjYyZjlmYjdiMWUzMzE2NzU4YWE1OWY5MjE5ODE4M2E5OTY0NzNjNWYxYTlmMGZlZjY3Nw" tvg-language="English" group-title="Rugby - International competitions",FIGHT BOX HD
-https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
-
-#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - International competitions",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)
-http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
-
-#EXTINF:-1 tvg-id="69ae4f38e657bab5f7a9b7ec" tvg-name="Bondi Rescue" tvg-logo="https://images.pluto.tv/channels/660be37e7bcd860008793a6a/colorLogoPNG.png" tvg-language="English" group-title="Rugby - Sevens and rugby league",Bondi Rescue
+#EXTINF:-1 tvg-id="69ae4f38e657bab5f7a9b7ec" tvg-name="Bondi Rescue" tvg-logo="https://provider-static.plex.tv/epg/cms/production/91ffbeaa-df66-4074-83d6-94cacb9622fa/Plex_Totem_BondiRescue_Logo_White_-_Rowan_Williams.png" tvg-language="English" group-title="Rugby - Sevens and rugby league",Bondi Rescue
 https://jmp2.uk/plu-660d66be7bcd8600087cfee5.m3u8
 
 #EXTINF:-1 tvg-id="CANAL+.fr" tvg-name="CANAL+" tvg-logo="http://51.158.145.100/picons/logos/france/820858.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",CANAL+
@@ -22,32 +22,26 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/820858.m3u8
 #EXTINF:-1 tvg-id="Moonbug.au" tvg-name="Moonbug (1080p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2613/image" tvg-language="English" group-title="Rugby - Sevens and rugby league",Moonbug (1080p)
 https://dq2a9ghraf7sw.cloudfront.net/Moonbug.m3u8
 
-#EXTINF:-1 tvg-id="The.Repair.Shop.us2" tvg-name="The Repair Shop" tvg-logo="http://dtil.tmsimg.com/assets/s170357_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Rugby",The Repair Shop
-https://stitcher.pluto.tv/v1/stitch/embed/hls/channel/6ad7a7be43496b8a1caf7082/master.m3u8?terminate=false&sid=WEB-45961ff4-d9cc-44b0-9a73-6e39ffde45ad&deviceDNT=0&deviceModel=web&deviceVersion=web&deviceId=web&appVersion=web&deviceType=web&deviceMake=web
+#EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)" tvg-logo="https://i.imgur.com/Fx1n84p.png" tvg-language="English" group-title="Rugby - International competitions",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)
+http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6348adc71159f6a5ce819b85" tvg-name="Antiques Road Trip (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7b4ef37c-987a-4998-89a2-bc5534703b2c/Antiques_Road_Trip_logo_dark_-_Antonio_de_la_Torrerdx_big.png" tvg-language="English" group-title="Rugby",Antiques Road Trip (1080p)
+https://amg02333-pbs-amg02333c9-firetv-us-4249.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-633239caa6615514fb78ecf3" tvg-name="Unbeaten (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e98b8325-c421-44e7-81c8-0b6a2c4f7505/Unbeaten_logo_dark_-_Sam_Neazi.png" tvg-language="English" group-title="Rugby - Sevens and rugby league",Unbeaten (1080p)
+https://unbeaten-tcl.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="UTV.uk" tvg-name="UTV (720p)" tvg-language="English" group-title="Rugby - International competitions",UTV (720p)
 https://v2.tustreaming.cl/utv/index.m3u8
 
-#EXTINF:-1 tvg-id="Sky.Sport.Arena.it" tvg-name="Sky Sport Arena HD IT" tvg-logo="https://guidatv.sky.it/logo/24skysportarena_Light_Fit.png?checksum=7e3a6085-0021-4fc2-a4ca-ce8059d18ffb?tr=n-logo_80" tvg-language="English" group-title="Rugby - International competitions",Sky Sport Arena HD IT
-http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19128/index.m3u8
-
-#EXTINF:-1 tvg-id="CANAL+LIVE.1.fr" tvg-name="CANAL+ LIVE 1" tvg-logo="http://51.158.145.100/picons/logos/france/1150880.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 1
-http://44.tvdragon.com/live/852762995/ZpkJ4512/1150880.m3u8
-
-#EXTINF:-1 tvg-id="CANAL+LIVE.2.fr" tvg-name="CANAL+ LIVE 2" tvg-logo="http://51.158.145.100/picons/logos/france/1150879.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 2
-http://44.tvdragon.com/live/852762995/ZpkJ4512/1150879.m3u8
-
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="LSTV HD | TH Lạng Sơn" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Rugby - International competitions",LSTV HD | TH Lạng Sơn
 https://live.mediatech.vn/live/285c78da0c246524c90917842f8de03bd21/chunklist.m3u8
 
+#EXTINF:-1 tvg-id="Fight.Box.rs" tvg-name="FIGHT BOX HD" tvg-logo="https://mediasb2c.mts.rs/medias/2a7134fb0526dbc94734c25777003ab7.jpg?context=bWFzdGVyfGNoYW5uZWxzfDc5MTV8aW1hZ2UvanBlZ3xhR1JqTDJneVpDODROemsyTVRneE16azNOVE0wTHpKaE56RXpOR1ppTURVeU5tUmlZemswTnpNMFl6STFOemMzTURBellXSTNMbXB3Wnd8MDc2YmIyMzliMGQwYjYyZjlmYjdiMWUzMzE2NzU4YWE1OWY5MjE5ODE4M2E5OTY0NzNjNWYxYTlmMGZlZjY3Nw" tvg-language="English" group-title="Rugby - International competitions",FIGHT BOX HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="STV HD | TH Sơn La" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English" group-title="Rugby - International competitions",STV HD | TH Sơn La
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
-
-#EXTINF:-1 tvg-id="NL:.Four.in.a.Bed.be" tvg-name="Four in a Bed" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/60f9a44a-f58c-4f42-9073-d6312cb6ec25.jpeg|https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/60f9a44a-f58c-4f42-9073-d6312cb6ec25.jpeg|https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/60f9a44a-f58c-4f42-9073-d6312cb6ec25.jpeg|https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/60f9a44a-f58c-4f42-9073-d6312cb6ec25.jpeg" tvg-language="English" group-title="Rugby",Four in a Bed
-https://all3media-four-in-a-bed-1-au.samsung.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="UK:.Hotel.Inspector.be" tvg-name="Hotel Inspector" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg" tvg-language="English" group-title="Rugby",Hotel Inspector
-https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HauntTV.au" tvg-name="Haunt TV" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2412/image" tvg-language="English" group-title="Rugby",Haunt TV
 https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
@@ -55,29 +49,41 @@ https://d1ak5jijks54h1.cloudfront.net/Haunt_TV.m3u8
 #EXTINF:-1 tvg-name="Sky Sports Mix [UK]" tvg-language="English" group-title="Rugby - International competitions",Sky Sports Mix [UK]
 http://fr01.spr24.net/24241/index.m3u8?token=BQF9PmuRpcxUqR
 
+#EXTINF:-1 tvg-id="Sky.Sport.Arena.it" tvg-name="Sky Sport Arena HD IT" tvg-logo="https://guidatv.sky.it/logo/24skysportarena_Light_Fit.png?checksum=7e3a6085-0021-4fc2-a4ca-ce8059d18ffb?tr=n-logo_80" tvg-language="English" group-title="Rugby - International competitions",Sky Sport Arena HD IT
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19128/index.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66e8d7600a1c525933947792" tvg-name="Four in a Bed" tvg-logo="https://provider-static.plex.tv/epg/cms/production/25ed8833-43c9-4e98-b4e0-ffa3b0dadf89/FourInABed_Logo_Jack_ArcherRDX.png" tvg-language="English" group-title="Rugby",Four in a Bed
+https://all3media-four-in-a-bed-1-au.samsung.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-69d93af4e907240662067861" tvg-name="The Repair Shop" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1463a057-431a-4a72-b1ac-e0cfc64bc777/TheRepairShop_Logo_Dark_1500x1000.png" tvg-language="English" group-title="Rugby",The Repair Shop
+https://stitcher.pluto.tv/v1/stitch/embed/hls/channel/6ad7a7be43496b8a1caf7082/master.m3u8?terminate=false&sid=WEB-45961ff4-d9cc-44b0-9a73-6e39ffde45ad&deviceDNT=0&deviceModel=web&deviceVersion=web&deviceId=web&appVersion=web&deviceType=web&deviceMake=web
+
 #EXTINF:-1 tvg-id="543422" tvg-name="EUROSPORT 360 1" tvg-logo="http://51.158.145.100/picons/logos/france/543422.png" tvg-language="English" group-title="Rugby - Sevens and rugby league",EUROSPORT 360 1
 http://44.tvdragon.com/live/852762995/ZpkJ4512/543422.m3u8
 
 #EXTINF:-1 tvg-id="RugbyPassTV" tvg-name="Rugby Pass TV" tvg-language="English" group-title="Rugby",Rugby Pass TV
 https://jmp2.uk/plu-66f137cb483d460008ece053.m3u8
 
+#EXTINF:-1 tvg-id="UK:.Hotel.Inspector.be" tvg-name="Hotel Inspector" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg" tvg-language="English" group-title="Rugby",Hotel Inspector
+https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CANAL+LIVE.1.fr" tvg-name="CANAL+ LIVE 1" tvg-logo="http://51.158.145.100/picons/logos/france/1150880.png" tvg-language="English + Other" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 1
+http://44.tvdragon.com/live/852762995/ZpkJ4512/1150880.m3u8
+
+#EXTINF:-1 tvg-id="CANAL+LIVE.2.fr" tvg-name="CANAL+ LIVE 2" tvg-logo="http://51.158.145.100/picons/logos/france/1150879.png" tvg-language="English + Other" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 2
+http://44.tvdragon.com/live/852762995/ZpkJ4512/1150879.m3u8
+
 #EXTINF:-1 tvg-id="CANAL+LIVE.3.fr" tvg-name="CANAL+ LIVE 3" tvg-logo="http://51.158.145.100/picons/logos/france/1150878.png" tvg-language="English + Other" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 3
 http://44.tvdragon.com/live/852762995/ZpkJ4512/1150878.m3u8
 
-#EXTINF:-1 tvg-id="Eurosport.1.tr" tvg-name="EUROSPORT 1" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 1
+#EXTINF:-1 tvg-id="Eurosport.1.fr" tvg-name="EUROSPORT 1" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 1
 http://myott.top/stream/DT6QU63K5VX/176.m3u8?checkedby:iptvcat.com
 
-#EXTINF:-1 tvg-id="W-Sport.tr" tvg-name="W-Sport" tvg-logo="https://i.imgur.com/K4GDwMp.png" group-title="Rugby - Sevens and rugby league",W-Sport
-http://88.212.7.14/live/wsport_atk/index.m3u8
-
-#EXTINF:-1 tvg-id="Eurosport.2.tr" tvg-name="EUROSPORT 2" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 2
+#EXTINF:-1 tvg-id="Eurosport.2.fr" tvg-name="EUROSPORT 2" tvg-logo="https://television.telerama.frhttps://focus.telerama.fr/0000/00/01/clear-192.png" group-title="Rugby - Sevens and rugby league",EUROSPORT 2
 http://myott.top/stream/DT6QU63K5VX/192.m3u8?checkedby:iptvcat.com
 
 #EXTINF:-1 tvg-id="Ryz.Sports.Network.us2" tvg-name="RYZ Sports Network" tvg-logo="http://dtil.tmsimg.com/assets/s173352_ll_h15_aa.png?w=360&h=270" group-title="Rugby",RYZ Sports Network
 https://amg27125-amg27125c1-amgplt0001.playout.now3.amagi.tv/ryzsports/ryzspo/1080p-cc/index.m3u8
-
-#EXTINF:-1 tvg-id="SCIENCE.&.VIE.TV.be" tvg-name="SCIENCE & VIE TV" tvg-logo="https://www.programme-tv.com/imgs/site/chaines/1199.png" group-title="Rugby",SCIENCE & VIE TV
-http://44.tvdragon.com/live/852762995/ZpkJ4512/820797.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport1.fr@Czechia" tvg-name="Eurosport 1 Czechia" tvg-logo="https://i.imgur.com/olQJgm7.png" group-title="Rugby - Sevens and rugby league",Eurosport 1 Czechia
 http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8
@@ -99,6 +105,12 @@ https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-ipt
 
 #EXTINF:-1 tvg-id="Eurosport2.fr@Russia" tvg-name="Eurosport 2 Russia (1080p)" tvg-logo="https://i.imgur.com/f56dHgR.png" group-title="Rugby - Sevens and rugby league",Eurosport 2 Russia (1080p)
 https://s7.iptv-24.net/1452/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SCIENCE.&.VIE.TV.be" tvg-name="SCIENCE & VIE TV" tvg-logo="https://www.programme-tv.com/imgs/site/chaines/1199.png" group-title="Rugby",SCIENCE & VIE TV
+http://44.tvdragon.com/live/852762995/ZpkJ4512/820797.m3u8
+
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.fr" tvg-name="beIN Sports 1 (720p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="Other Language" group-title="Rugby",beIN Sports 1 (720p)
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 
 #EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT SPORTS PREMIUM 🇬🇧" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 🇬🇧
 http://190.60.46.228:8888/play/a026/index.m3u8
