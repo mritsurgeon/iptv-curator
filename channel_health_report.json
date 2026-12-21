@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-20T20:24:11.549139+00:00",
+  "generated_at_utc": "2026-12-21T06:01:25.076970+00:00",
   "total_channels": 12122,
   "by_verification_status": {
-    "working": 745,
-    "inactive": 9124,
-    "auth_required": 2253
+    "working": 734,
+    "auth_required": 2259,
+    "inactive": 9129
   },
   "by_sport": {
     "Tennis": 2105,
@@ -42,8 +42,8 @@
     "Sportsnet": 134,
     "Optus Sport": 16
   },
-  "auth_required_count": 2253,
-  "inactive_count": 9124,
+  "auth_required_count": 2259,
+  "inactive_count": 9129,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -264,6 +264,16 @@
   ],
   "auth_required_channels": [
     {
+      "channel_id": "f1channel_1c6639fe4b",
+      "name": "F1 Channel (1080p)",
+      "url": "https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8"
+    },
+    {
+      "channel_id": "fanduelracing_99e506a246",
+      "name": "FanDuel Racing",
+      "url": "https://d3ehq1uaxory6w.cloudfront.net/out/v1/35c05f080f4e49a4b4eb031b5a14e505/TVG2index_2.m3u8"
+    },
+    {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
       "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -272,6 +282,16 @@
       "channel_id": "universaltv_9a8631905d",
       "name": "UNIVERSAL TV",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8"
+    },
+    {
+      "channel_id": "alkassone_10d8160aef",
+      "name": "Alkass One (1080p)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_1/index.m3u8"
+    },
+    {
+      "channel_id": "spanishlaligadeportivolacorunavs_85acaffd5f",
+      "name": "[Spanish La Liga] Deportivo la Coruna vs Real Madrid 2 (FAWA)",
+      "url": "https://rrty-sound.hunbiad.cn/rrty/hd-en-1-4565676_gqzm.m3u8?auth_key=1797798411-0-0-8b3f8539236e06d96ed4e33e37603cae&token=8bfcc7f628d360ef&device=4&platform=rrty"
     },
     {
       "channel_id": "discoveryid_c1a2bc8707",
@@ -287,6 +307,11 @@
       "channel_id": "raipremium_d2aff08ae8",
       "name": "Rai Premium \u24bc",
       "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5"
+    },
+    {
+      "channel_id": "beinsportshaber_13d8b3fd29",
+      "name": "beIN SPORTS HABER",
+      "url": "http://fr01.spr24.net/18363/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "espn2latinamericaargentina_e6060f5623",
@@ -487,38 +512,33 @@
       "channel_id": "espnnewsus_f0f48972b4",
       "name": "ESPN.News.us",
       "url": "https://elif.eromaxe.com/zeynep/93us55espnews"
-    },
-    {
-      "channel_id": "espnnewsusa_8d57edd596",
-      "name": "Espn News HD USA",
-      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/19154/index.m3u8"
-    },
-    {
-      "channel_id": "klrzespn1003fm_20088fa44d",
-      "name": "KLRZ ESPN 100.3 FM",
-      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
-    },
-    {
-      "channel_id": "secnetworkespn_f3d037cc80",
-      "name": "SEC Network ESPN",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/23258.ts"
-    },
-    {
-      "channel_id": "skysportsactionnfl_ad5ceff005",
-      "name": "SKY SPORTS ACTION / NFL",
-      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukac"
-    },
-    {
-      "channel_id": "sportusespn1_1bc4e9838e",
-      "name": "SPORT: US: ESPN 1",
-      "url": "http://localiptv.site:85/UniversalIptvDisc/Qsfrorv45JDIJSjseZdhx/960"
     }
   ],
   "inactive_channels": [
     {
+      "channel_id": "hardknocks_7338e08bb7",
+      "name": "Hard Knocks",
+      "url": "https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-5fd115bdb7ef8d002dcf1820.m3u8"
+    },
+    {
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "racingamerica_d42c7e2d4b",
+      "name": "Racing America",
+      "url": "https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61a945156547ba4d6d238dc9.m3u8"
+    },
+    {
+      "channel_id": "newkmovies_2af620dbf3",
+      "name": "NEW K.MOVIES",
+      "url": "https://jmp2.uk/plex-6a1610bebdf296985fd95603-60d4eddab2fdec002c141131.m3u8"
+    },
+    {
+      "channel_id": "yahoosportsnetwork_624d010fb1",
+      "name": "Yahoo! Sports Network (1080p)",
+      "url": "https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8"
     },
     {
       "channel_id": "beinsports3fr_90dae54c5d",
@@ -559,6 +579,11 @@
       "channel_id": "skysportspremierleague_af8bf1c363",
       "name": "SKY SPORTS PREMIER LEAGUE HD",
       "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
+    },
+    {
+      "channel_id": "rmcsport1_ff791e2199",
+      "name": "RMC SPORT 1",
+      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/832093.m3u8"
     },
     {
       "channel_id": "tntsports4_fad9495b4f",
@@ -739,31 +764,6 @@
       "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
       "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
-      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
-    },
-    {
-      "channel_id": "1600espn_9398deed31",
-      "name": "1600 ESPN",
-      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
-    },
-    {
-      "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
-      "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleaguecolum_5a2a8ba6bf",
-      "name": "17:00  | NHL (National Hockey League) | Columbus Blue Jackets vs. Buffalo Sabres | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3hCgth-OYCJ85TVcLg9q0J-"
-    },
-    {
-      "channel_id": "1700nhlnationalhockeyleagueflori_8f83d10a7d",
-      "name": "17:00  | NHL (National Hockey League) | Florida Panthers vs. Ottawa Senators | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iALjD-dzdAitZZff7ClJn1"
     }
   ]
 }
