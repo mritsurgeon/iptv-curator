@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-21T06:01:25.076970+00:00",
-  "total_channels": 12122,
+  "generated_at_utc": "2026-12-21T18:12:26.018989+00:00",
+  "total_channels": 12452,
   "by_verification_status": {
-    "working": 734,
-    "auth_required": 2259,
-    "inactive": 9129
+    "working": 785,
+    "auth_required": 2278,
+    "inactive": 9389
   },
   "by_sport": {
-    "Tennis": 2105,
-    "Combat Sports": 3234,
-    "Motorsport": 2149,
-    "Rugby": 965,
-    "Football": 4661,
-    "Cricket": 497,
-    "Multi-Sport": 1750
+    "Tennis": 2088,
+    "Combat Sports": 3197,
+    "Motorsport": 2135,
+    "Rugby": 949,
+    "Football": 4602,
+    "Cricket": 489,
+    "Multi-Sport": 1743
   },
   "by_language": {
-    "English": 4350,
-    "English + Other": 188,
-    "Unknown": 7313,
-    "Other Language": 271
+    "English": 4254,
+    "English + Other": 192,
+    "Unknown": 7729,
+    "Other Language": 277
   },
   "by_broadcaster": {
-    "ESPN": 1170,
-    "Sky Sports": 747,
-    "beIN Sports": 813,
+    "ESPN": 1171,
+    "Sky Sports": 762,
+    "beIN Sports": 817,
     "CBS Sports": 54,
-    "DAZN": 357,
-    "Fox Sports": 511,
+    "Premier Sports": 69,
+    "Willow Cricket": 72,
+    "DAZN": 358,
+    "Fox Sports": 518,
     "Tennis Channel": 46,
-    "TSN": 81,
-    "Willow Cricket": 70,
-    "Unspecified": 7355,
-    "NBC Sports": 67,
-    "Premier Sports": 68,
+    "TSN": 82,
+    "Unspecified": 7650,
+    "NBC Sports": 68,
     "Eurosport": 273,
     "TNT Sports": 173,
-    "SuperSport": 156,
+    "SuperSport": 158,
     "ITV Sport": 10,
     "Stan Sport": 21,
     "Sportsnet": 134,
     "Optus Sport": 16
   },
-  "auth_required_count": 2259,
-  "inactive_count": 9129,
+  "auth_required_count": 2278,
+  "inactive_count": 9389,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -72,6 +72,12 @@
     {
       "channel_id": "rokusportschannel_1921063423",
       "name": "Roku Sports Channel (1080p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "slaliga_b39b7c3a36",
+      "name": "S LALIGA \ud83c\uddff\ud83c\udde6",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -190,6 +196,18 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "bareknuckle_38ad2c3f75",
+      "name": "Bare Knuckle",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "supertennis_be132bce04",
+      "name": "SuperTennis",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "tycsportsusa_741148abc1",
       "name": "TyC Sports USA",
       "score": 57.15,
@@ -210,6 +228,12 @@
     {
       "channel_id": "primasportczechia_db1fd82aad",
       "name": "Prima Sport Czechia",
+      "score": 56.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "rmcsport2_8708faa583",
+      "name": "RMC SPORT 2",
       "score": 56.65,
       "language": "Other Language"
     },
@@ -309,11 +333,6 @@
       "url": "https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746992&output=7&forceUserAgent=rainet/4.0.5"
     },
     {
-      "channel_id": "beinsportshaber_13d8b3fd29",
-      "name": "beIN SPORTS HABER",
-      "url": "http://fr01.spr24.net/18363/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
       "channel_id": "espn2latinamericaargentina_e6060f5623",
       "name": "ESPN 2 Latin America Argentina",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8"
@@ -324,19 +343,9 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8"
     },
     {
-      "channel_id": "espnlatinamerica_8ea51439f0",
-      "name": "ESPN Latin America (1080p)",
-      "url": "https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8"
-    },
-    {
       "channel_id": "espnlatinamericaargentina_62e23cc2f2",
       "name": "ESPN Latin America Argentina",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8"
-    },
-    {
-      "channel_id": "espnlatinamericamexico_794f9c0ef8",
-      "name": "ESPN Latin America Mexico",
-      "url": "https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8"
     },
     {
       "channel_id": "710espnseattlekiro_26990db803",
@@ -479,11 +488,6 @@
       "url": "https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8"
     },
     {
-      "channel_id": "espnpremiumargentina_809f28c399",
-      "name": "ESPN Premium Argentina",
-      "url": "https://windnew.newkso.ru/wind/premium387/mono.m3u8"
-    },
-    {
       "channel_id": "espnradiolasvegas_52a0dabe87",
       "name": "ESPN Radio Las Vegas",
       "url": "http://14983.live.streamtheworld.com:3690/KWWNAMAAC_SC?DIST=tradio&TGT=tradio&maxServers=2&ua=rtrtradio&ttag=rtrtradio"
@@ -512,6 +516,26 @@
       "channel_id": "espnnewsus_f0f48972b4",
       "name": "ESPN.News.us",
       "url": "https://elif.eromaxe.com/zeynep/93us55espnews"
+    },
+    {
+      "channel_id": "espnnewsusa_8d57edd596",
+      "name": "Espn News HD USA",
+      "url": "http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/19154/index.m3u8"
+    },
+    {
+      "channel_id": "klrzespn1003fm_20088fa44d",
+      "name": "KLRZ ESPN 100.3 FM",
+      "url": "https://listen.warpradio.com:8005/KLRZ?DIST=TuneIn\\u0026TGT=TuneIn\\u0026gdpr=1\\u0026gdpr_consent=CPQy434PQy434AcABBENB-CsAP_AAAAAACiQIbgAAAIEAABAAGBhAIsAAAAAAAAAACAQAAAAAAAAABgAAAAAAAAAAAAAACAAAAgAIAAAAAAAAAAABAAAAAAAAADAAAAAAA\\u0026maxServers=2\\u0026source=TuneIn\\u0026us_privacy=1YNY"
+    },
+    {
+      "channel_id": "secnetworkespn_f3d037cc80",
+      "name": "SEC Network ESPN",
+      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/23258.ts"
+    },
+    {
+      "channel_id": "skysportsactionnfl_ad5ceff005",
+      "name": "SKY SPORTS ACTION / NFL",
+      "url": "https://elif.eromaxe.com/zeynep/6974gfsd58skyukac"
     }
   ],
   "inactive_channels": [
@@ -536,9 +560,19 @@
       "url": "https://jmp2.uk/plex-6a1610bebdf296985fd95603-60d4eddab2fdec002c141131.m3u8"
     },
     {
-      "channel_id": "yahoosportsnetwork_624d010fb1",
-      "name": "Yahoo! Sports Network (1080p)",
-      "url": "https://d7vulbd7rxo7j.cloudfront.net/Yahoo_Sports_Network.m3u8"
+      "channel_id": "belgiumproleaguewesterlovsgent2f_1b4368b74c",
+      "name": "[Belgium Pro League] Westerlo vs Gent 2 (FAWA)",
+      "url": "https://pullal-ibo.njyg56.com/live/sd-6MwdqQkWGKDHk8WYEa.m3u8?auth_key=1798136281-0-0-c7624d34b80ed4738a3509f0636fcdba"
+    },
+    {
+      "channel_id": "secnetwork_b1241665f7",
+      "name": "SEC Network",
+      "url": "http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8"
+    },
+    {
+      "channel_id": "ifc_fae6b07406",
+      "name": "IFC",
+      "url": "http://23.237.104.106:8080/USA_IFC/index.m3u8"
     },
     {
       "channel_id": "beinsports3fr_90dae54c5d",
@@ -579,11 +613,6 @@
       "channel_id": "skysportspremierleague_af8bf1c363",
       "name": "SKY SPORTS PREMIER LEAGUE HD",
       "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
-    },
-    {
-      "channel_id": "rmcsport1_ff791e2199",
-      "name": "RMC SPORT 1",
-      "url": "http://44.tvdragon.com/live/852762995/ZpkJ4512/832093.m3u8"
     },
     {
       "channel_id": "tntsports4_fad9495b4f",
@@ -759,11 +788,6 @@
       "channel_id": "1500espnkstp_e5f2b32d88",
       "name": "1500 ESPN (KSTP)",
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
-      "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
     }
   ]
 }
