@@ -37,9 +37,6 @@ http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-id="SkySp.PL.HD.uk" tvg-name="28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4010.png" tvg-language="English" group-title="Football - Domestic leagues and cups",28/11 11:30 PM | Ipswich Town vs Aston Villa (UK┃ SKY SPORTS PREMIER LEAGUE HD)
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=1312036&extension=ts&play_token=Q3pYzUQRd7
 
-#EXTINF:-1 tvg-id="SkySp.Action.uk" tvg-name="SKY SPORTS ACTION" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1333.png" tvg-language="English" group-title="Football - International tournaments",SKY SPORTS ACTION
-http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/9155/index.m3u
-
 #EXTINF:-1 tvg-id="CNBC.World.us2" tvg-name="CNBC World" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002NF46H.png?w=360&h=270" tvg-language="English" group-title="Football",CNBC World
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
 
@@ -133,9 +130,6 @@ https://v2.tustreaming.cl/utv/index.m3u8
 #EXTINF:-1 tvg-id="NBC.Sports.Philadelphia.HD.us2" tvg-name="NBC Sports Philadelphia" tvg-logo="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Football - Domestic leagues and cups",NBC Sports Philadelphia
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 
-#EXTINF:-1 tvg-id="beINSports3.au" tvg-name="BEIN SPORTS 3 HD" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1850/image" tvg-language="English" group-title="Football - International tournaments",BEIN SPORTS 3 HD
-http://44.tvdragon.com/live/852762995/ZpkJ4512/987843.m3u8
-
 #EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-name="DAZN Combat (684p)" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" tvg-language="English" group-title="Football - International tournaments",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 
@@ -222,6 +216,9 @@ https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_51
 
 #EXTINF:-1 tvg-id="BBC.America.HD.us2" tvg-name="BBC America" tvg-logo="http://dtil.tmsimg.com/assets/s64492_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Football",BBC America
 http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+
+#EXTINF:-1 tvg-id="CMT.HD.us2" tvg-name="CMT" tvg-logo="http://dtil.tmsimg.com/assets/s59440_ll_h15_ad.png?w=360&h=270" tvg-language="English" group-title="Football",CMT
+http://23.237.104.106:8080/USA_CMT/index.m3u8
 
 #EXTINF:-1 tvg-id="COZI.TV.us2" tvg-name="COZI TV" tvg-logo="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Football",COZI TV
 http://173.225.32.123/Cozi-2358/index.m3u8
@@ -509,7 +506,7 @@ http://45.188.229.33:8000/play/a1di/index.m3u8
 http://190.60.46.228:8888/play/a04r/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN2.au" tvg-name="ESPN2" tvg-logo="https://imageresizer.static9.net.au/70HX-PJkHhzXVOoguiqhkJjjOIw=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F61%2F40%2F44%2F69%2F2%2F614044692.png" tvg-language="English + Other" group-title="Football - Continental club competitions",ESPN2
-http://45.167.1.136:8000/play/a06b
+http://200.10.30.241:8000/play/a01r/index.m3u8
 
 #EXTINF:-1 tvg-id="STV.HD.uk" tvg-name="beIN SPORTS XTRA Ñ (STV)" tvg-logo="https://tv.assets.pressassociation.io/89eedcf9-78ac-568a-9a48-5d5c2c6dbd23.png" tvg-language="English + Other" group-title="Football - International tournaments",beIN SPORTS XTRA Ñ (STV)
 https://jmp2.uk/stvp-US2700004DX
@@ -650,7 +647,7 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/820824.m3u8
 http://45.186.106.207:8000/play/a09h/index.m3u8
 
 #EXTINF:-1 tvg-id="uefa-champions-league" tvg-name="UEFA Champions League" tvg-logo="http://images.pluto.tv/channels/65ea8b928145cb0008509426/colorLogoPNG.png" group-title="Football - Continental club competitions",UEFA Champions League
-https://stitcher.pluto.tv/v1/stitch/embed/hls/channel/65ea8b928145cb0008509426/master.m3u8?terminate=false&sid=WEB-45961ff4-d9cc-44b0-9a73-6e39ffde45ad&deviceDNT=0&deviceModel=web&deviceVersion=web&deviceId=web&appVersion=web&deviceType=web&deviceMake=web
+https://jmp2.uk/plu-65ea8b928145cb0008509426.m3u8
 
 #EXTINF:-1 tvg-name="MLS TV" tvg-logo="N/A" group-title="Football - Domestic leagues and cups",MLS TV
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5cb626cfcaf83414128f439c/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=1c7d8272-7089-11eb-842e-ed7bad763363&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=83907acb-ee3c-4b1f-8026-c92526fccb6e&userId=&serverSideAds=true

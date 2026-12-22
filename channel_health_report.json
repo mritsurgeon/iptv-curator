@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-22T02:28:49.517466+00:00",
+  "generated_at_utc": "2026-12-22T11:57:16.504660+00:00",
   "total_channels": 12749,
   "by_verification_status": {
-    "working": 802,
-    "inactive": 9670,
-    "auth_required": 2277
+    "working": 800,
+    "inactive": 9671,
+    "auth_required": 2278
   },
   "by_sport": {
     "Tennis": 2120,
@@ -42,8 +42,8 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2277,
-  "inactive_count": 9670,
+  "auth_required_count": 2278,
+  "inactive_count": 9671,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -275,6 +275,11 @@
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "beinsports3_c282f9f33f",
+      "name": "BEIN SPORTS 3 HD",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
+    },
     {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
@@ -519,18 +524,23 @@
       "channel_id": "nbcsportscalifornia_784a5b18ea",
       "name": "NBC Sports California",
       "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
-    },
-    {
-      "channel_id": "premiersports1ireland_af49cad3ff",
-      "name": "Premier Sports 1 HD (ireland)",
-      "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     }
   ],
   "inactive_channels": [
     {
+      "channel_id": "skysportsaction_6dd06b8af7",
+      "name": "SKY SPORTS ACTION",
+      "url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/9155/index.m3u"
+    },
+    {
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "foxsportspremium_0c23116f16",
+      "name": "FOXSPORTS PREMIUM",
+      "url": "http://190.61.101.11:7050/play/a08u/index.m3u8?hls"
     },
     {
       "channel_id": "espn1brasil_364c7fdd2f",
@@ -766,16 +776,6 @@
       "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
       "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
-      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
-    },
-    {
-      "channel_id": "1600espn_9398deed31",
-      "name": "1600 ESPN",
-      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
     }
   ]
 }
