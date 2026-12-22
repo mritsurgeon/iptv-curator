@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-22T11:57:16.504660+00:00",
-  "total_channels": 12749,
+  "generated_at_utc": "2026-12-22T20:02:37.838775+00:00",
+  "total_channels": 13343,
   "by_verification_status": {
-    "working": 800,
-    "inactive": 9671,
-    "auth_required": 2278
+    "working": 804,
+    "inactive": 10243,
+    "auth_required": 2296
   },
   "by_sport": {
-    "Tennis": 2120,
-    "Combat Sports": 3338,
-    "Football": 5954,
-    "Motorsport": 2166,
-    "Rugby": 967,
-    "Cricket": 548,
-    "Multi-Sport": 1815
+    "Tennis": 2107,
+    "Combat Sports": 3299,
+    "Football": 5901,
+    "Motorsport": 2147,
+    "Rugby": 947,
+    "Cricket": 539,
+    "Multi-Sport": 1814
   },
   "by_language": {
-    "English": 4432,
-    "English + Other": 189,
-    "Unknown": 7842,
+    "English": 4378,
+    "English + Other": 190,
+    "Unknown": 8489,
     "Other Language": 286
   },
   "by_broadcaster": {
-    "ESPN": 1175,
+    "ESPN": 1302,
     "Premier Sports": 69,
-    "Sky Sports": 766,
+    "Sky Sports": 773,
     "Willow Cricket": 72,
-    "Fox Sports": 518,
-    "Unspecified": 7901,
     "CBS Sports": 54,
+    "Fox Sports": 518,
+    "Unspecified": 7970,
     "NBC Sports": 70,
-    "beIN Sports": 830,
+    "beIN Sports": 840,
     "Tennis Channel": 47,
-    "DAZN": 362,
+    "DAZN": 739,
     "TSN": 82,
     "Eurosport": 284,
-    "TNT Sports": 178,
+    "TNT Sports": 182,
     "SuperSport": 158,
     "ITV Sport": 10,
     "Sportsnet": 136,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2278,
-  "inactive_count": 9671,
+  "auth_required_count": 2296,
+  "inactive_count": 10243,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -275,11 +275,6 @@
     }
   ],
   "auth_required_channels": [
-    {
-      "channel_id": "beinsports3_c282f9f33f",
-      "name": "BEIN SPORTS 3 HD",
-      "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8"
-    },
     {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
@@ -524,14 +519,14 @@
       "channel_id": "nbcsportscalifornia_784a5b18ea",
       "name": "NBC Sports California",
       "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
+    },
+    {
+      "channel_id": "premiersports1ireland_af49cad3ff",
+      "name": "Premier Sports 1 HD (ireland)",
+      "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     }
   ],
   "inactive_channels": [
-    {
-      "channel_id": "skysportsaction_6dd06b8af7",
-      "name": "SKY SPORTS ACTION",
-      "url": "http://6zirt9yx.otttv.pw/iptv/HEGN4VXXQQSYCA/9155/index.m3u"
-    },
     {
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
@@ -581,16 +576,6 @@
       "channel_id": "fs2_a9f80da19e",
       "name": "FS2",
       "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd"
-    },
-    {
-      "channel_id": "skysportspremierleague_af8bf1c363",
-      "name": "Sky sports Premier League",
-      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
-    },
-    {
-      "channel_id": "tntsports4_fad9495b4f",
-      "name": "TNT SPORTS 4",
-      "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19054/index.m3u8"
     },
     {
       "channel_id": "28111130pmelchevsatleticomadridu_43e4827a22",
@@ -776,6 +761,21 @@
       "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
       "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
+    },
+    {
+      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
+      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
+    },
+    {
+      "channel_id": "1600espn_9398deed31",
+      "name": "1600 ESPN",
+      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
+    },
+    {
+      "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
+      "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
     }
   ]
 }
