@@ -16,6 +16,12 @@ http://186.33.40.97:8789/play/20
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 (United States)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN 2 (United States)
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
+#EXTINF:-1 tvg-id="Fight.Network.us2" tvg-name="Fight Network (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s121992_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Tennis",Fight Network (720p)
+https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TENNIS.za" tvg-name="Tennis +" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/S34.png" tvg-language="English" group-title="Tennis - Season-ending championships",Tennis +
+https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN (SATTV)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN (SATTV)
 http://streamer.sattvacabo.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
@@ -40,12 +46,6 @@ http://streamer.sattvacabo.com.br/ESPN5/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mp
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6 (SATTV)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis - Grand Slams",ESPN 6 (SATTV)
 http://streamer.sattvacabo.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
-#EXTINF:-1 tvg-id="Fight.Network.us2" tvg-name="Fight Network (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s121992_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Tennis",Fight Network (720p)
-https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="TENNIS.za" tvg-name="Tennis +" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/S34.png" tvg-language="English" group-title="Tennis - Season-ending championships",Tennis +
-https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-id="TennisChannel.us" tvg-name="T2 Tennis Channel (1080p)" tvg-language="English" group-title="Tennis - Grand Slams",T2 Tennis Channel (1080p)
 https://ttc-tennischannelus-firetv.amagi.tv/playlist.m3u8
 
@@ -58,14 +58,20 @@ https://wurltripleb.global.transmit.live/hls/6a5fb045d8950f7f33594d53/v1/eleven_
 #EXTINF:-1 tvg-id="Unbeaten.au" tvg-name="Unbeaten (1080p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2627/image" tvg-language="English" group-title="Tennis",Unbeaten (1080p)
 https://unbeaten-tcl.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="AWE.Plus.us2" tvg-name="AWE Plus (720p)" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s117260_h15_aa.png" tvg-language="English" group-title="Tennis",AWE Plus (720p)
+#EXTINF:-1 tvg-id="AWE.Plus.us2" tvg-name="AWE Plus" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s117260_h15_aa.png" tvg-language="English" group-title="Tennis",AWE Plus
 https://aweencore-vizio.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="SportsGrid.us2" tvg-name="Sports Grid" tvg-logo="http://dtil.tmsimg.com/assets/s112732_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",Sports Grid
 https://sportsgrid-tribal.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:-1 tvg-id="Fight.Box.rs" tvg-name="FIGHTBOX HD" tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Fight_Box_2013_8cd4fe8cf0.png" tvg-language="English" group-title="Tennis",FIGHTBOX HD
+#EXTINF:-1 tvg-id="Nine.au" tvg-name="Alkass Nine (1080p)" tvg-logo="https://i.imgur.com/HZmyKrS.png" tvg-language="English" group-title="Tennis - Grand Slams",Alkass Nine (1080p)
+http://edge02.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8
+
+#EXTINF:-1 tvg-id="Fight.Box.rs" tvg-name="FIGHT BOX 🇸🇰" tvg-logo="https://mimipipi22.github.io/logo/antik/fightbox.jpg" tvg-language="English" group-title="Tennis",FIGHT BOX 🇸🇰
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV MENA" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3645.png" tvg-language="English" group-title="Tennis",BabyTV MENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 
 #EXTINF:-1 tvg-id="Discovery.Family.Channel.HD.us2" tvg-name="Discovery Family Channel" tvg-logo="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",Discovery Family Channel
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
@@ -78,6 +84,9 @@ https://xumo-xumoent-vc-105-z0vpm.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-id="PBS.KIDS.HD.us2" tvg-name="PBS Kids" tvg-logo="http://dtil.tmsimg.com/assets/s101364_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Tennis",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+
+#EXTINF:-1 tvg-id="TG4.HD.ie" tvg-name="TG4 (1080p)" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1229_f_new.png" tvg-language="English" group-title="Tennis",TG4 (1080p)
+https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="NO:.Homes.Under.the.Hammer.be" tvg-name="Homes Under The Hammer (720p)" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b7a00773-1209-4355-a942-ec88ce70dbf3.jpeg|https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b7a00773-1209-4355-a942-ec88ce70dbf3.jpeg|https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b7a00773-1209-4355-a942-ec88ce70dbf3.jpeg|https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/b7a00773-1209-4355-a942-ec88ce70dbf3.jpeg" tvg-language="English" group-title="Tennis - Grand Slams",Homes Under The Hammer (720p)
 https://all3media-homes-under-the-hammer-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -97,14 +106,17 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/543422.m3u8
 #EXTINF:-1 tvg-id="AXS.TV.us2" tvg-name="AXS TV" tvg-logo="http://dtil.tmsimg.com/assets/s28506_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Tennis",AXS TV
 https://tvsen6.aynaott.com/axs/index.m3u8
 
-#EXTINF:-1 tvg-id="CBC.bb" tvg-name="CBC" tvg-logo="http://51.158.145.100/picons/logos/arabic/620253.png" tvg-language="English" group-title="Tennis",CBC
-http://44.tvdragon.com/live/852762995/ZpkJ4512/620253.m3u8
-
 #EXTINF:-1 tvg-id="UK:.Waterbear.be" tvg-name="Waterbear" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc6cafa2-2a93-432c-9e29-4e320641683f.png|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc6cafa2-2a93-432c-9e29-4e320641683f.png|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc6cafa2-2a93-432c-9e29-4e320641683f.png|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/cc6cafa2-2a93-432c-9e29-4e320641683f.png" tvg-language="English" group-title="Tennis",Waterbear
 https://waterbear-waterbear-rakuten.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="SkySportTennis.it@SD" tvg-name="Sky Sport Tennis (Italy) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" tvg-language="English" group-title="Tennis",Sky Sport Tennis (Italy) (1080p)
+http://edge02.cdn.omxx.net/live/it/it/unit/sky-sport-nba/index.m3u8
+
 #EXTINF:-1 tvg-id="plex.tv.Game.Show.Central.plex" tvg-name="Game Show Central" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s116474_dark_360w_270h.png" tvg-language="English" group-title="Tennis",Game Show Central
 https://wurlgameshownetwork.global.transmit.live/hls/68d174d50531b397b61a7797/v1/gsn_gameshowchannnel_1/lg_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MLB.us@SD" tvg-name="MLB" tvg-logo="https://i.imgur.com/ym3su2J.png" tvg-language="English" group-title="Tennis",MLB
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5e66968a70f34c0007d050be/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c29dbd3-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=0f1d3baf-2f1b-47d7-9966-3e92a98f1c8a
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Latin America Colombia (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a08q/index.m3u8
@@ -136,6 +148,9 @@ http://45.228.234.30:16000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 4 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 4 Latin America (1080p)
 http://38.250.174.39:8199/play/a03i/index.m3u8
 
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5
+http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5 Latin America (1080p)
 http://181.78.12.119:16123/play/ch19/index.m3u8
 
@@ -163,9 +178,6 @@ http://45.188.229.33:8000/play/a1di/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN Premium Chile" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN Premium Chile
 http://190.60.46.228:8888/play/a04r/index.m3u8
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_dark_360w_270h.png" tvg-language="English + Other" group-title="Tennis - Grand Slams",ESPN 5
-http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
-
 #EXTINF:-1 tvg-id="beINSports1.au" tvg-name="beIN Sports 1 (720p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/1004/image" tvg-language="English + Other" group-title="Tennis - Tour circuits",beIN Sports 1 (720p)
 https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
 
@@ -183,9 +195,6 @@ http://45.186.106.207:8000/play/a00p/index.m3u8
 
 #EXTINF:-1 tvg-id="Cartoonito.za" tvg-name="Cartoonito" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/33B.png" tvg-language="English + Other" group-title="Tennis",Cartoonito
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/CARTOONITO/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DCARTOONITO_stream_pm&_cdn_session=3547998956&_cdn_token=e6551ac560af9e5ae5e169d18eadd5c91ff2f397
-
-#EXTINF:-1 tvg-id="Golf.Channel.HD.us2" tvg-name="Golf Channel" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002RFQBE.png?w=360&h=270" tvg-language="English + Other" group-title="Tennis - Grand Slams",Golf Channel
-https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CNN.au" tvg-name="CNN" tvg-logo="https://imageresizer.static9.net.au/c60CxG7yXiIJxozrW18-aw70fyI=/120x0/smart/https%3A%2F%2Fs3-ap-southeast-2.amazonaws.com%2Fnine-tvmg-images-prod%2F18%2F29%2F23%2F66%2F76%2F1829236676.png" tvg-language="English + Other" group-title="Tennis",CNN
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE
