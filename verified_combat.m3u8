@@ -272,7 +272,7 @@ https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/in
 https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic" tvg-logo="http://dtil.tmsimg.com/assets/s49438_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",National Geographic
-http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+http://138.59.177.78:9999/play/a0n8/index.m3u8
 
 #EXTINF:-1 tvg-id="NatureTime.au" tvg-name="Nature Time (1080p)" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2411/image" tvg-language="English" group-title="Combat Sports",Nature Time (1080p)
 https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
@@ -324,9 +324,6 @@ https://amg00876-allenmedia-griocp-ono-m3jdy.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="DAZN TV" tvg-language="English" group-title="Combat Sports - MMA",DAZN TV
 https://jmp2.uk/plu-647f07e74cfc2c0008a2e557.m3u8
-
-#EXTINF:-1 tvg-name="Sky Sports Mix [UK]" tvg-language="English" group-title="Combat Sports - MMA",Sky Sports Mix [UK]
-http://fr01.spr24.net/24241/index.m3u8?token=BQF9PmuRpcxUqR
 
 #EXTINF:-1 tvg-id="Al.Rayyan.Al.Qadeem.HD.ae" tvg-name="Al Rayyan Al Qadeem" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-6109.png" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Al Rayyan Al Qadeem
 https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8
@@ -545,7 +542,7 @@ http://181.224.200.5:2277/play/a02c/index.m3u8
 http://181.78.14.26:4000/play/a02p/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 3
-http://181.78.197.59:8000/play/a081/index.m3u8
+http://45.167.1.136:8000/play/a02k
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 3 Latin America (1080p)
 http://38.250.174.39:8199/play/a01l/index.m3u8
@@ -569,7 +566,7 @@ https://cdnbarinas.tvzamora.com/espn6/index.m3u8
 http://38.250.174.39:8199/play/a01a/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 7" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 7
-http://205.235.6.29:8000/play/a0zv/index.m3u8
+http://181.78.14.26:4000/play/a042/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN CO" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN CO
 http://181.205.130.194:4000/play/a08n
@@ -642,9 +639,6 @@ http://212.5.144.156:8080/tbn/index.m3u8
 
 #EXTINF:-1 tvg-id="NBCNEWSNOW.au" tvg-name="NBC News NOW" tvg-logo="https://www.foxtel.com.au/content/dam/foxtel/shared/channel/NNN/NNN_425x243.png" tvg-language="English + Other" group-title="Combat Sports",NBC News NOW
 https://xumo-drct-nbcnn-ir8ze.fast.nbcuni.com/live/master.m3u8
-
-#EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-name="USA Network Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" tvg-language="English + Other" group-title="Combat Sports - Grappling and wrestling",USA Network Latin America (1080p)
-https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 
 #EXTINF:-1 tvg-id="FightBox.nl@Rossiya" tvg-name="FightBox Rossiya" tvg-logo="https://i.imgur.com/mRsnztA.png" tvg-language="English + Other" group-title="Combat Sports",FightBox Rossiya
 http://194.213.121.1:4321/udp/228.0.0.229:1234
@@ -882,4 +876,7 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/832154.m3u8
 
 #EXTINF:-1 tvg-id="W9.ch" tvg-name="W9" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/f85bd1d2-a3be-47ca-8369-24755b44ad4b_W90.png" tvg-language="Other Language" group-title="Combat Sports",W9
 http://44.tvdragon.com/live/852762995/ZpkJ4512/820871.m3u8
+
+#EXTINF:-1 tvg-id="RMC.Sport.1.fr" tvg-name="RMC Sport 1 (1080p)" tvg-logo="https://tvmetafiles.alteox.lu/file/tvmeta/uploads/logo-channel-18935640-1c3b-11ec-8145-03bbc8fc81cf-1668436977761-1480x740xwhite.png" tvg-language="Other Language" group-title="Combat Sports - MMA",RMC Sport 1 (1080p)
+http://44.tvdragon.com/live/852762995/ZpkJ4512/832093.m3u8
 

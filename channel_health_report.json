@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-22T20:02:37.838775+00:00",
+  "generated_at_utc": "2026-12-23T00:40:18.691787+00:00",
   "total_channels": 13343,
   "by_verification_status": {
-    "working": 804,
-    "inactive": 10243,
-    "auth_required": 2296
+    "working": 786,
+    "inactive": 10245,
+    "auth_required": 2312
   },
   "by_sport": {
     "Tennis": 2107,
@@ -42,8 +42,8 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2296,
-  "inactive_count": 10243,
+  "auth_required_count": 2312,
+  "inactive_count": 10245,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -106,12 +106,6 @@
       "language": "Other Language"
     },
     {
-      "channel_id": "tourspottv1280p_bfdb86950c",
-      "name": "Tour Spot TV (1280p)",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "turkmensport_3432b5baa8",
       "name": "Turkmen Sport",
       "score": 59.65,
@@ -164,6 +158,12 @@
       "name": "W9",
       "score": 58.15,
       "language": "Other Language"
+    },
+    {
+      "channel_id": "sports1_c21398c2f1",
+      "name": "sports 1",
+      "score": 58.15,
+      "language": "Unknown"
     },
     {
       "channel_id": "tennisch3_5838f1e9ef",
@@ -268,6 +268,18 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "rmcsport1_ff791e2199",
+      "name": "RMC Sport 1 (1080p)",
+      "score": 53.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "skysportsaction_6dd06b8af7",
+      "name": "Sky Sports Action",
+      "score": 0.0,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "vevo90s_8f5c1b692b",
       "name": "Vevo '90s",
       "score": 0.0,
@@ -275,6 +287,11 @@
     }
   ],
   "auth_required_channels": [
+    {
+      "channel_id": "alkassnine_8f007cc9d6",
+      "name": "Alkass Nine (1080p)",
+      "url": "http://edge01.cdn.omxx.net/live/ar/qa/alkass/alkass_9/index.m3u8"
+    },
     {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
@@ -519,11 +536,6 @@
       "channel_id": "nbcsportscalifornia_784a5b18ea",
       "name": "NBC Sports California",
       "url": "https://windnew.newkso.ru/wind/premium755/mono.m3u8"
-    },
-    {
-      "channel_id": "premiersports1ireland_af49cad3ff",
-      "name": "Premier Sports 1 HD (ireland)",
-      "url": "https://elif.eromaxe.com/zeynep/pi925s6sds00ps1"
     }
   ],
   "inactive_channels": [
@@ -601,6 +613,16 @@
       "channel_id": "29110300amrealmadriddeportivoala_3d738113da",
       "name": "29/11 03:00 AM | Real Madrid - Deportivo Alav\u00e9s (USA\u2503 ESPN HD)",
       "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858554&extension=ts&play_token=EDeBF3AWLY"
+    },
+    {
+      "channel_id": "tsntelesondrionews_a9a3427f03",
+      "name": "TSN Tele Sondrio News",
+      "url": "https://189790-castr.akamaized.net/633d685a281cd401ae82c2f7/live_bc04bf70449f11ed80952100db9e5fd9/tracks-v1a1/rewind-3600.m3u8"
+    },
+    {
+      "channel_id": "tntsport1_95d5251b5b",
+      "name": "TNT Sport 1",
+      "url": "https://tvsen5.aynaott.com/asdfadsf/index.m3u8"
     },
     {
       "channel_id": "espnunitedstates432p_c5e84c6389",
@@ -766,16 +788,6 @@
       "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
       "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
-    },
-    {
-      "channel_id": "1600espn_9398deed31",
-      "name": "1600 ESPN",
-      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
-    },
-    {
-      "channel_id": "1645nhlnationalhockeyleaguetoron_01ede98979",
-      "name": "16:45  | NHL (National Hockey League) | Toronto Maple Leafs vs. New York Islanders | ESPN U",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3h_EWDeN7QwkwtNYZhiLT0t"
     }
   ]
 }

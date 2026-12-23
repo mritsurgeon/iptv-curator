@@ -1,17 +1,17 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-22T20:02:41.578015+00:00`
+Generated (UTC): `2026-12-23T00:40:21.872288+00:00`
 
 ## Summary
-- **Total sources scanned**: 13
-- **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 804 (delta vs previous: +4)
-- **Channels failing playback (inactive)**: 10243
-- **Channels requiring authentication**: 2296
+- **Total sources scanned**: 14
+- **New candidate streams discovered**: 0
+- **Channels successfully verified (working)**: 786 (delta vs previous: -18)
+- **Channels failing playback (inactive)**: 10245
+- **Channels requiring authentication**: 2312
 - **English / English + Other channels**: 4568
 - **Channels with matched EPG**: 2256
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 2
-- **Restored in health check**: 10
+- **Deactivated in health check**: 31
+- **Restored in health check**: 14
 
 ## Channels by Sport
 - Football: 5901
@@ -46,18 +46,18 @@ Generated (UTC): `2026-12-22T20:02:41.578015+00:00`
 - English Premier League: 720
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `558`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `19059`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `6828`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2196`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
 
-## Borderline Candidates Requiring Review (38)
+## Borderline Candidates Requiring Review (40)
 - Shooting Sports Life (score: 59.92, lang: Unknown)
 - Prima Sport 2 (576p) (score: 59.65, lang: Other Language)
 - Prime (1080p) (score: 59.65, lang: Unknown)
@@ -68,11 +68,11 @@ Generated (UTC): `2026-12-22T20:02:41.578015+00:00`
 - Sports Television (720p) (score: 59.65, lang: Unknown)
 - TVR Sport (Romania) (score: 59.65, lang: Unknown)
 - Tigo Sports (1080p) (score: 59.65, lang: Other Language)
-- Tour Spot TV (1280p) (score: 59.65, lang: Unknown)
 - Turkmen Sport (score: 59.65, lang: Unknown)
 - WC┃ SPORTS 18 HD (score: 59.65, lang: Other Language)
 - Bicolor+ (720p) (score: 59.6, lang: Unknown)
 - Africa 24 Sport (1080p) (score: 59.1, lang: Unknown)
+- Claro Sports (1080p) (score: 58.77, lang: Other Language)
 
 ## Proposed New Competitions (Pending Review)
 - Premier League (seen 9x)
@@ -88,20 +88,20 @@ Generated (UTC): `2026-12-22T20:02:41.578015+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 1150 working / 236516 unique (verify: 2.1%, dup: 40%, rej: 39%)
-- `iptv_org_api_channels`: 745 working / 21217 unique (verify: 39.5%, dup: 6%, rej: 14%)
-- `iptv_org_sports`: 268 working / 702 unique (verify: 41.2%, dup: 8%, rej: 46%)
-- `google_dork_discovery`: 42 working / 3822 unique (verify: 23.5%, dup: 72%, rej: 7%)
-- `free_tv_iptv`: 28 working / 2184 unique (verify: 32.9%, dup: 45%, rej: 9%)
+- `github_code_search`: 1130 working / 236516 unique (verify: 2.0%, dup: 40%, rej: 39%)
+- `iptv_org_api_channels`: 731 working / 21217 unique (verify: 38.8%, dup: 6%, rej: 14%)
+- `iptv_org_sports`: 254 working / 702 unique (verify: 39.1%, dup: 8%, rej: 46%)
+- `google_dork_discovery`: 41 working / 3822 unique (verify: 22.9%, dup: 72%, rej: 7%)
+- `free_tv_iptv`: 27 working / 2184 unique (verify: 31.8%, dup: 45%, rej: 9%)
 
 ### Top Contributing Repositories
-- `iptv-org/iptv`: 327 working / 475 channels (verify: 38.1%)
-- `devxhasu/my-iptv-playlist`: 215 working / 366 channels (verify: 50.9%)
-- `AdeelWajid/iptv_validated_list`: 192 working / 294 channels (verify: 60.6%)
+- `iptv-org/iptv`: 315 working / 475 channels (verify: 36.7%)
+- `devxhasu/my-iptv-playlist`: 212 working / 366 channels (verify: 50.2%)
+- `AdeelWajid/iptv_validated_list`: 190 working / 294 channels (verify: 59.9%)
 - `kilirushi/iptv`: 156 working / 235 channels (verify: 40.9%)
-- `iqbal8846/sports-iptv`: 148 working / 158 channels (verify: 35.8%)
+- `iqbal8846/sports-iptv`: 144 working / 158 channels (verify: 34.9%)
 
-- **Channels with multiple independent origins**: 6900
+- **Channels with multiple independent origins**: 6899
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
