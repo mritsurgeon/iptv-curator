@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="IPTV-Curator-2.0" date="20261223115612 +0000">
+<tv generator-info-name="IPTV-Curator-2.0" date="20261223191608 +0000">
   <channel id="ESPN.HD.us2">
     <display-name>ESPN</display-name>
     <icon src="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&amp;h=270" />
@@ -259488,6 +259488,18 @@
     <display-name>beIN Sports 9</display-name>
     <icon src="http://51.158.145.100/picons/logos/bein/987837.png" />
   </channel>
+  <channel id="Sky.Sport.24.it">
+    <display-name>Sky Sport 24 HD IT</display-name>
+    <icon src="https://abc.doas.top/picons/sky-sport24-it.png" />
+  </channel>
+  <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="Sky.Sport.24.it">
+    <title lang="en">Il Calcio e' Servito</title>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="Sky.Sport.24.it">
+    <title lang="en">Il Calcio e' Servito</title>
+    <category lang="en">Football</category>
+  </programme>
   <channel id="6a1610bebdf296985fd95603-66b133a8a9ef8c41ec0841aa">
     <display-name>Mythbusters (1080p)</display-name>
     <icon src="https://provider-static.plex.tv/epg/cms/production/4245d0b2-eef5-4dd5-b0c2-307eb7ec97f3/MythBusters_plex_dark_1500x1000.png" />
@@ -280308,6 +280320,14 @@
     <display-name>Sky Sport Moto GP (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" />
   </channel>
+  <channel id="Sky.Sport.Golf.de">
+    <display-name>Sky Sport Golf HD DE</display-name>
+  </channel>
+  <programme start="20261220030000 +0000" stop="20261220040000 +0000" channel="Sky.Sport.Golf.de">
+    <title lang="en">Golf: US Open</title>
+    <desc lang="en">Golf der Extraklasse: Der offizielle Film von der US Open 2026. (Senderinfo).</desc>
+    <category lang="en">Tennis</category>
+  </programme>
   <channel id="foxsports3.ar">
     <display-name>Fox Sports Internacional</display-name>
     <icon src="https://i.postimg.cc/WzxNF6Hv/Fox-International-Channels-logo-20130122.png" />
@@ -291096,6 +291116,26 @@
     <display-name>Fox Sports 501</display-name>
     <icon src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fox-sports.png" />
   </channel>
+  <channel id="Sky.Sport.2.de">
+    <display-name>Sky Sport 2 HD DE</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FBEKP.png?w=360&amp;h=270" />
+  </channel>
+  <channel id="Sky.Sport.3.de">
+    <display-name>Sky Sport 3 HD DE</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FC2FX.png?w=360&amp;h=270" />
+  </channel>
+  <channel id="Sky.Sport.4.de">
+    <display-name>Sky Sport 4 HD DE</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FCHBQ.png?w=360&amp;h=270" />
+  </channel>
+  <channel id="Sky.Sport.5.de">
+    <display-name>Sky Sport 5 HD DE</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FCHE8.png?w=360&amp;h=270" />
+  </channel>
+  <channel id="Sky.Sport.Austria.2.HD.de">
+    <display-name>Sky Sport Austria 2 HD DE</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s111209_ll_h15_ab.png?w=360&amp;h=270" />
+  </channel>
   <channel id="skysportlaliga_3f0077a087">
     <display-name>SKY SPORT LALIGA 🇲🇽</display-name>
   </channel>
@@ -292694,15 +292734,6 @@
     <desc lang="en">Show Celebrating remarkable football goals from local leagues and international tournaments, highlighting skill, passion, and unforgettable moments.</desc>
     <category lang="en">Football</category>
   </programme>
-  <channel id="beinsportsbdix1_e7fb64f442">
-    <display-name>Bein Sports BDIX 1</display-name>
-  </channel>
-  <channel id="beinsportsbdix2_08151a24ba">
-    <display-name>Bein Sports BDIX 2</display-name>
-  </channel>
-  <channel id="beinsportsbdix3_ec875eea66">
-    <display-name>Bein Sports BDIX 3</display-name>
-  </channel>
   <channel id="DAZN1.uk@Spain">
     <display-name>DAZN 1 Spain</display-name>
     <icon src="https://i.imgur.com/2Z2EmZF.png" />
@@ -306322,6 +306353,15 @@
     <desc lang="en">A paralyzed stroke patient watches in horror as his wife and his two girlfriends fight over him.</desc>
     <category lang="en">Combat Sports</category>
   </programme>
+  <channel id="foxsportsmx_0a2d83d58b">
+    <display-name>Fox Sports HD MX</display-name>
+  </channel>
+  <channel id="skysportsgolf50uk_3e9a632fcb">
+    <display-name>Sky Sports Golf HD 50 UK</display-name>
+  </channel>
+  <channel id="skysportsnews50uk_5898642684">
+    <display-name>Sky Sports News HD 50 UK</display-name>
+  </channel>
   <channel id="Starz.Encore.Family.SD.us2">
     <display-name>Starz Encore Family</display-name>
     <icon src="http://dtil.tmsimg.com/assets/s102903_ll_h15_aa.png?w=360&amp;h=270" />
@@ -337341,10 +337381,6 @@
   <channel id="CanalPlusFoot.fr@SD">
     <display-name>Canal+ Foot (1080p)</display-name>
     <icon src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" />
-  </channel>
-  <channel id="ColimdoTV.do@SD">
-    <display-name>Colimdo TV (1080p)</display-name>
-    <icon src="https://i.imgur.com/ZeUgLCa.png" />
   </channel>
   <channel id="FBTV.tr@SD">
     <display-name>FB TV (720p)</display-name>

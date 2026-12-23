@@ -106,11 +106,8 @@ http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 (SATTV)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",ESPN 5 (SATTV)
 http://streamer.sattvacabo.com.br/ESPN5/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 5 Latin America (1080p)
-http://181.78.12.119:16123/play/ch19/index.m3u8
-
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 6
-https://cdnbarinas.tvzamora.com/espn6/index.m3u8
+http://45.167.1.136:8000/play/a06d
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6 (SATTV)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",ESPN 6 (SATTV)
 http://streamer.sattvacabo.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
@@ -153,9 +150,6 @@ https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
 
 #EXTINF:-1 tvg-id="Animal.Planet.HD.us2" tvg-name="Animal Planet" tvg-logo="http://dtil.tmsimg.com/assets/s57394_ll_h9_ad.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN (Brazil) HD (720p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN (Brazil) HD (720p)
-http://181.78.197.59:8000/play/a07z/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 Latin America Colombia (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
@@ -200,7 +194,7 @@ http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/9155/index.m3u8
 
 #EXTINF:-1 tvg-id="HellsKitchen.au" tvg-name="Hell's Kitchen" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2606/image" tvg-language="English" group-title="Multi-Sport",Hell's Kitchen
-https://jmp2.uk/plu-61c1871dac860c0007684974.m3u8
+https://jmp2.uk/plu-644257fe7cb4b100081ed874.m3u8
 
 #EXTINF:-1 tvg-id="History.HD.us2" tvg-name="History" tvg-logo="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",History
 http://45.186.106.207:8000/play/a00p/index.m3u8
@@ -290,7 +284,7 @@ https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/chunklist.m3u8
 
 #EXTINF:-1 tvg-id="Channel.4.HD.uk" tvg-name="Channel 4" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb4075.png" tvg-language="English" group-title="Multi-Sport",Channel 4
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8
 
 #EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-name="BeIN Sports XTRA en Espanol (1080p)" tvg-logo="https://i.imgur.com/V562tpO.png" tvg-language="English + Other" group-title="Multi-Sport",BeIN Sports XTRA en Espanol (1080p)
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
@@ -592,6 +586,21 @@ http://45.171.64.30:2000/play/a08m/index.m3u8
 #EXTINF:-1 tvg-id="Fox.501.uk" tvg-name="Fox Sports 501" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/fox-sports.png" tvg-language="English" group-title="Multi-Sport",Fox Sports 501
 https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
 
+#EXTINF:-1 tvg-id="Sky.Sport.2.de" tvg-name="Sky Sport 2 HD DE" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003FBEKP.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Sky Sport 2 HD DE
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/2479/index.m3u8
+
+#EXTINF:-1 tvg-id="Sky.Sport.3.de" tvg-name="Sky Sport 3 HD DE" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003FC2FX.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Sky Sport 3 HD DE
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19030/index.m3u8
+
+#EXTINF:-1 tvg-id="Sky.Sport.4.de" tvg-name="Sky Sport 4 HD DE" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003FCHBQ.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Sky Sport 4 HD DE
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19031/index.m3u8
+
+#EXTINF:-1 tvg-id="Sky.Sport.5.de" tvg-name="Sky Sport 5 HD DE" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003FCHE8.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Sky Sport 5 HD DE
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19032/index.m3u8
+
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.2.HD.de" tvg-name="Sky Sport Austria 2 HD DE" tvg-logo="http://dtil.tmsimg.com/assets/s111209_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",Sky Sport Austria 2 HD DE
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/6113/index.m3u8
+
 #EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-name="DAZN F1 (1080p)" tvg-logo="https://i.imgur.com/yFCr5XX.png" tvg-language="Other Language" group-title="Multi-Sport",DAZN F1 (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 
@@ -609,15 +618,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
 
 #EXTINF:-1 tvg-id="beINSportsNews.qa@SD" tvg-name="beIN Sports News (1080p)" tvg-logo="https://i.imgur.com/ZNjQzR5.png" tvg-language="Other Language" group-title="Multi-Sport",beIN Sports News (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sports_news/index.m3u8
-
-#EXTINF:-1 tvg-name="Bein Sports BDIX 1" group-title="Multi-Sport",Bein Sports BDIX 1
-http://27.124.71.27/beIN_Sports_1/index.m3u8
-
-#EXTINF:-1 tvg-name="Bein Sports BDIX 2" group-title="Multi-Sport",Bein Sports BDIX 2
-http://27.124.71.27/beIN_Sports_2/index.m3u8
-
-#EXTINF:-1 tvg-name="Bein Sports BDIX 3" group-title="Multi-Sport",Bein Sports BDIX 3
-http://27.124.71.27/beIN_Sports_3/index.m3u8
 
 #EXTINF:-1 tvg-id="DAZN1.uk@Spain" tvg-name="DAZN 1 Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png" tvg-language="Other Language" group-title="Multi-Sport",DAZN 1 Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
@@ -716,7 +716,7 @@ https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es@HD" tvg-name="Real Madrid TV English HD (1080p)" tvg-logo="https://i.imgur.com/5pMo7dL.png" tvg-language="English" group-title="Multi-Sport",Real Madrid TV English HD (1080p)
-http://88.212.15.50/live/real_madrid_tv/index.m3u8
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
 
 #EXTINF:-1 tvg-id="RedBullTV.at@EUMENA" tvg-name="Red Bull TV (1080p)" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" tvg-language="English" group-title="Multi-Sport",Red Bull TV (1080p)
 https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
@@ -780,6 +780,15 @@ https://jmp2.uk/plu-686e74c777ed3360cb6908bf.m3u8
 
 #EXTINF:-1 tvg-id="66a2d97c94b6a49cb5054d77" tvg-name="RigTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cab375d6-3971-46c5-bd2e-66dc640879d2/RIGTV_Logo_White_1500X1000_.png" tvg-language="English" group-title="Multi-Sport",RigTV
 https://jmp2.uk/plu-681b196b896dcc617f8558fe.m3u8
+
+#EXTINF:-1 tvg-name="Fox Sports HD MX" tvg-language="English" group-title="Multi-Sport",Fox Sports HD MX
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19139/index.m3u8
+
+#EXTINF:-1 tvg-name="Sky Sports Golf HD 50 UK" tvg-language="English" group-title="Multi-Sport",Sky Sports Golf HD 50 UK
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/9293/index.m3u8
+
+#EXTINF:-1 tvg-name="Sky Sports News HD 50 UK" tvg-language="English" group-title="Multi-Sport",Sky Sports News HD 50 UK
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/9314/index.m3u8
 
 #EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 5" tvg-language="Other Language" group-title="Multi-Sport",TNT SPORTS PREMIUM 5
 http://45.232.210.1:18000/play/a05l/index.m3u8
@@ -888,9 +897,6 @@ https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 
 #EXTINF:-1 tvg-id="CanalPlusFoot.fr@SD" tvg-name="Canal+ Foot (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Canal%2BFoot.png" group-title="Multi-Sport",Canal+ Foot (1080p)
 http://44.tvdragon.com/live/852762995/ZpkJ4512/832106.m3u8
-
-#EXTINF:-1 tvg-id="ColimdoTV.do@SD" tvg-name="Colimdo TV (1080p)" tvg-logo="https://i.imgur.com/ZeUgLCa.png" group-title="Multi-Sport",Colimdo TV (1080p)
-https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 
 #EXTINF:-1 tvg-id="FBTV.tr@SD" tvg-name="FB TV (720p)" tvg-logo="https://i.imgur.com/qBVqtYd.png" group-title="Multi-Sport",FB TV (720p)
 http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
