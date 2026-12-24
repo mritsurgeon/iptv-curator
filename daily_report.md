@@ -1,17 +1,17 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-24T12:01:14.676667+00:00`
+Generated (UTC): `2026-12-24T19:04:58.713293+00:00`
 
 ## Summary
 - **Total sources scanned**: 14
-- **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 974 (delta vs previous: +59)
+- **New candidate streams discovered**: 0
+- **Channels successfully verified (working)**: 974 (delta vs previous: +0)
 - **Channels failing playback (inactive)**: 11109
 - **Channels requiring authentication**: 2374
 - **English / English + Other channels**: 4941
 - **Channels with matched EPG**: 2488
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 9
-- **Restored in health check**: 3
+- **Deactivated in health check**: 5
+- **Restored in health check**: 14
 
 ## Channels by Sport
 - Football: 6663
@@ -46,16 +46,16 @@ Generated (UTC): `2026-12-24T12:01:14.676667+00:00`
 - The Ring: 824
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `546`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `18714`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `8345`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2196`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
 
 ## Borderline Candidates Requiring Review (42)
 - Shooting Sports Life (score: 59.92, lang: Unknown)
@@ -88,20 +88,20 @@ Generated (UTC): `2026-12-24T12:01:14.676667+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 1407 working / 241648 unique (verify: 2.3%, dup: 41%, rej: 41%)
-- `iptv_org_api_channels`: 918 working / 21413 unique (verify: 41.5%, dup: 6%, rej: 15%)
+- `github_code_search`: 1415 working / 241648 unique (verify: 2.3%, dup: 41%, rej: 41%)
+- `iptv_org_api_channels`: 917 working / 21413 unique (verify: 41.5%, dup: 6%, rej: 15%)
 - `iptv_org_sports`: 305 working / 757 unique (verify: 42.9%, dup: 8%, rej: 44%)
 - `google_dork_discovery`: 47 working / 3822 unique (verify: 24.2%, dup: 72%, rej: 8%)
 - `free_tv_iptv`: 31 working / 2184 unique (verify: 34.1%, dup: 45%, rej: 10%)
 
 ### Top Contributing Repositories
-- `iptv-org/iptv`: 453 working / 580 channels (verify: 30.9%)
+- `iptv-org/iptv`: 452 working / 580 channels (verify: 30.9%)
 - `kilirushi/iptv`: 223 working / 294 channels (verify: 46.4%)
 - `devxhasu/my-iptv-playlist`: 217 working / 369 channels (verify: 50.7%)
 - `AdeelWajid/iptv_validated_list`: 195 working / 297 channels (verify: 60.7%)
-- `bugsfreeweb/LiveTVCollector`: 179 working / 281 channels (verify: 61.3%)
+- `bugsfreeweb/LiveTVCollector`: 178 working / 281 channels (verify: 61.0%)
 
-- **Channels with multiple independent origins**: 7372
+- **Channels with multiple independent origins**: 7373
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
