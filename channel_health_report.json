@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-24T00:45:30.746619+00:00",
-  "total_channels": 14220,
+  "generated_at_utc": "2026-12-24T12:01:11.309240+00:00",
+  "total_channels": 14457,
   "by_verification_status": {
-    "working": 915,
-    "inactive": 10980,
-    "auth_required": 2325
+    "working": 974,
+    "inactive": 11109,
+    "auth_required": 2374
   },
   "by_sport": {
-    "Tennis": 2249,
-    "Combat Sports": 3864,
-    "Football": 6593,
-    "Motorsport": 2292,
+    "Tennis": 2272,
+    "Combat Sports": 3958,
+    "Football": 6663,
+    "Motorsport": 2322,
     "Rugby": 1017,
-    "Cricket": 561,
-    "Multi-Sport": 1900
+    "Cricket": 569,
+    "Multi-Sport": 2295
   },
   "by_language": {
-    "English": 4629,
-    "English + Other": 185,
-    "Unknown": 9104,
-    "Other Language": 302
+    "English": 4757,
+    "English + Other": 184,
+    "Unknown": 9205,
+    "Other Language": 311
   },
   "by_broadcaster": {
     "ESPN": 1302,
     "Premier Sports": 69,
     "Sky Sports": 780,
     "Willow Cricket": 73,
-    "CBS Sports": 57,
-    "Fox Sports": 522,
-    "Unspecified": 8755,
     "beIN Sports": 874,
+    "Fox Sports": 522,
+    "Unspecified": 8986,
+    "CBS Sports": 57,
     "NBC Sports": 72,
     "Tennis Channel": 50,
     "DAZN": 740,
     "Eurosport": 284,
     "TNT Sports": 182,
     "SuperSport": 168,
-    "ITV Sport": 10,
-    "Sportsnet": 162,
+    "ITV Sport": 12,
+    "Sportsnet": 166,
     "TSN": 83,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2325,
-  "inactive_count": 10980,
+  "auth_required_count": 2374,
+  "inactive_count": 11109,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -82,6 +82,12 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "rmcsport2_8708faa583",
+      "name": "RMC SPORT 2",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "realmadridtv_8f9716643d",
       "name": "Real Madrid TV (1080p)",
       "score": 59.65,
@@ -90,12 +96,6 @@
     {
       "channel_id": "rokusportschannel_1921063423",
       "name": "Roku Sports Channel (1080p)",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "slaliga_b39b7c3a36",
-      "name": "S LALIGA \ud83c\uddff\ud83c\udde6",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -148,27 +148,21 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "automoto_94000022d9",
-      "name": "AUTOMOTO HD",
-      "score": 59.15,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "motorvision_8e96c4cc90",
-      "name": "MotorVision+ HD",
-      "score": 59.15,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "africa24sport_521ee31d09",
-      "name": "Africa 24 Sport (1080p)",
-      "score": 59.1,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "clarosports_c924700147",
       "name": "Claro Sports (1080p)",
       "score": 58.85,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "skysport3de_38a1f4acbf",
+      "name": "Sky Sport 3 HD DE",
+      "score": 58.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "skysport5de_c003419976",
+      "name": "Sky Sport 5 HD DE",
+      "score": 58.65,
       "language": "Other Language"
     },
     {
@@ -176,6 +170,12 @@
       "name": "A SPOR",
       "score": 58.15,
       "language": "Unknown"
+    },
+    {
+      "channel_id": "einengelauferden_7bcb394c4b",
+      "name": "Ein Engel auf Erden",
+      "score": 58.15,
+      "language": "Other Language"
     },
     {
       "channel_id": "w9_ed6ee239b8",
@@ -193,12 +193,6 @@
       "channel_id": "sportscottishprofessionalfootbal_3e3e98ded8",
       "name": "[Sport] Scottish Professional Football League",
       "score": 58.15,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "tennisch3_5838f1e9ef",
-      "name": "Tennis ch3",
-      "score": 57.65,
       "language": "Unknown"
     },
     {
@@ -241,12 +235,6 @@
       "channel_id": "sportivnyy_b140dcc7da",
       "name": "Sportivnyy (1080p)",
       "score": 57.1,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "rmcsport2_8708faa583",
-      "name": "RMC SPORT 2",
-      "score": 56.65,
       "language": "Other Language"
     },
     {
@@ -492,6 +480,11 @@
       "url": "https://ddy6new.newkso.ru/ddy6/premium149/mono.m3u8"
     },
     {
+      "channel_id": "espnuusa_ae7e664aed",
+      "name": "ESPN U USA",
+      "url": "https://zekonew.newkso.ru/zeko/premium316/mono.m3u8"
+    },
+    {
       "channel_id": "espnusa_ea7e140501",
       "name": "ESPN USA",
       "url": "https://zekonew.newkso.ru/zeko/premium44/mono.m3u8"
@@ -527,11 +520,6 @@
       "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
     },
     {
-      "channel_id": "foxsports506au_cc5ec2cf17",
-      "name": "FOX Sports 506 AU",
-      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
-    },
-    {
       "channel_id": "foxsports1usa_02452e2d92",
       "name": "Fox Sports 1 USA",
       "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
@@ -540,6 +528,11 @@
       "channel_id": "foxsports506_ade29c128e",
       "name": "Fox Sports 506",
       "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
+    },
+    {
+      "channel_id": "foxsports506au_cc5ec2cf17",
+      "name": "Fox Sports 506 AU",
+      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
     },
     {
       "channel_id": "hkfoxsports1asia_e56f23448e",
@@ -555,11 +548,6 @@
       "channel_id": "irevirginmediaoneuk_f3f8865100",
       "name": "IRE  Virgin Media One [UK]",
       "url": "http://fr01.spr24.net/24705/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "itv41uk_9a8c04907d",
-      "name": "ITV4 +1 UK",
-      "url": "http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/19188/index.m3u8"
     }
   ],
   "inactive_channels": [
@@ -567,11 +555,6 @@
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
-    },
-    {
-      "channel_id": "foxsportsinternacional_eddc2430d3",
-      "name": "Fox Sports Internacional",
-      "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls"
     },
     {
       "channel_id": "espn1brasil_364c7fdd2f",
@@ -657,21 +640,6 @@
       "channel_id": "espnunitedstates432p_c5e84c6389",
       "name": "ESPN (United States) (432p)",
       "url": "http://tvsen7.aynascope.net/espn/index.m3u8"
-    },
-    {
-      "channel_id": "skysport6de_d8d6acd7e8",
-      "name": "Sky Sport 6 HD DE",
-      "url": "http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19033/index.m3u8"
-    },
-    {
-      "channel_id": "skysport7de_a23221a8e4",
-      "name": "Sky Sport 7 HD DE",
-      "url": "http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19034/index.m3u8"
-    },
-    {
-      "channel_id": "skysport8de_ba4eb78d48",
-      "name": "Sky Sport 8 HD DE",
-      "url": "http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/19035/index.m3u8"
     },
     {
       "channel_id": "ukbtsportespn_c3edcd3b0c",
@@ -812,6 +780,26 @@
       "channel_id": "1460espnyakima_fdf87035df",
       "name": "1460 ESPN Yakima",
       "url": "https://live.amperwave.net/manifest/townsquare-kutiamaac-hlsc3.m3u8"
+    },
+    {
+      "channel_id": "1500espn_077f025615",
+      "name": "1500 ESPN",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAM.mp3?DIST=tradio&TGT=tradio&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTY3OTE2MTk1NywiaXNzIjoidGlzcnYifQ"
+    },
+    {
+      "channel_id": "1500espnkstp_e5f2b32d88",
+      "name": "1500 ESPN (KSTP)",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
+    },
+    {
+      "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
+      "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
+    },
+    {
+      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
+      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
     }
   ]
 }
