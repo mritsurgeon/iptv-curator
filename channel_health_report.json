@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-23T19:16:10.612440+00:00",
-  "total_channels": 13776,
+  "generated_at_utc": "2026-12-24T00:45:30.746619+00:00",
+  "total_channels": 14220,
   "by_verification_status": {
-    "working": 871,
-    "inactive": 10598,
-    "auth_required": 2307
+    "working": 915,
+    "inactive": 10980,
+    "auth_required": 2325
   },
   "by_sport": {
-    "Tennis": 2256,
-    "Combat Sports": 3893,
-    "Football": 6637,
-    "Motorsport": 2314,
-    "Rugby": 1026,
-    "Cricket": 565,
-    "Multi-Sport": 1919
+    "Tennis": 2249,
+    "Combat Sports": 3864,
+    "Football": 6593,
+    "Motorsport": 2292,
+    "Rugby": 1017,
+    "Cricket": 561,
+    "Multi-Sport": 1900
   },
   "by_language": {
-    "English": 4653,
-    "English + Other": 186,
-    "Unknown": 8641,
-    "Other Language": 296
+    "English": 4629,
+    "English + Other": 185,
+    "Unknown": 9104,
+    "Other Language": 302
   },
   "by_broadcaster": {
     "ESPN": 1302,
     "Premier Sports": 69,
-    "Sky Sports": 778,
-    "Willow Cricket": 72,
-    "Fox Sports": 521,
-    "Unspecified": 8325,
-    "CBS Sports": 55,
-    "NBC Sports": 70,
-    "beIN Sports": 873,
-    "Tennis Channel": 47,
+    "Sky Sports": 780,
+    "Willow Cricket": 73,
+    "CBS Sports": 57,
+    "Fox Sports": 522,
+    "Unspecified": 8755,
+    "beIN Sports": 874,
+    "NBC Sports": 72,
+    "Tennis Channel": 50,
     "DAZN": 740,
-    "TSN": 82,
     "Eurosport": 284,
     "TNT Sports": 182,
     "SuperSport": 168,
     "ITV Sport": 10,
-    "Sportsnet": 161,
+    "Sportsnet": 162,
+    "TSN": 83,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2307,
-  "inactive_count": 10598,
+  "auth_required_count": 2325,
+  "inactive_count": 10980,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -54,6 +54,12 @@
     {
       "channel_id": "bandsports_1afc774847",
       "name": "Band Sports (720p)",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "goaltv_6254ee3f87",
+      "name": "Goal TV",
       "score": 59.65,
       "language": "Other Language"
     },
@@ -112,12 +118,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "tsports_84af915ec9",
-      "name": "T Sports HD",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "tvrsportromania_4a264bb0bd",
       "name": "TVR Sport (Romania)",
       "score": 59.65,
@@ -148,6 +148,18 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "automoto_94000022d9",
+      "name": "AUTOMOTO HD",
+      "score": 59.15,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "motorvision_8e96c4cc90",
+      "name": "MotorVision+ HD",
+      "score": 59.15,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "africa24sport_521ee31d09",
       "name": "Africa 24 Sport (1080p)",
       "score": 59.1,
@@ -157,12 +169,6 @@
       "channel_id": "clarosports_c924700147",
       "name": "Claro Sports (1080p)",
       "score": 58.85,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "skysporttennisgermany_0601c62c1f",
-      "name": "SKY Sport Tennis Germany",
-      "score": 58.65,
       "language": "Other Language"
     },
     {
@@ -184,28 +190,34 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "sportscottishprofessionalfootbal_3e3e98ded8",
+      "name": "[Sport] Scottish Professional Football League",
+      "score": 58.15,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "tennisch3_5838f1e9ef",
       "name": "Tennis ch3",
       "score": 57.65,
       "language": "Unknown"
     },
     {
+      "channel_id": "calciorbn_be1d55fab9",
+      "name": "[Calcio] RBN",
+      "score": 57.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "calciosportitalia_58305f35bd",
+      "name": "[Calcio] Sportitalia",
+      "score": 57.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "moviehub_4c148abd1d",
       "name": "Movie Hub",
       "score": 57.38,
       "language": "English"
-    },
-    {
-      "channel_id": "digisport31080i_027af798c8",
-      "name": "Digi Sport 3 HD (1080i)",
-      "score": 57.24,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "digisport41080i_203aef4269",
-      "name": "Digi Sport 4 (1080i)",
-      "score": 57.24,
-      "language": "Other Language"
     },
     {
       "channel_id": "bareknuckle_38ad2c3f75",
@@ -223,12 +235,6 @@
       "channel_id": "tycsportsusa_741148abc1",
       "name": "TyC Sports USA",
       "score": 57.15,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "digisport11080i_b2ab412345",
-      "name": "Digi Sport 1 HD (1080i)",
-      "score": 57.1,
       "language": "Other Language"
     },
     {
@@ -277,6 +283,24 @@
       "channel_id": "gefast_44b9426813",
       "name": "ge Fast (1080p)",
       "score": 54.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "deporterugbychallenge_3303689bf1",
+      "name": "[Deporte] Rugby Challenge",
+      "score": 53.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "latinocgmmaenespaol_0b421846a2",
+      "name": "[Latino] CG MMA En Espa\u00f1ol",
+      "score": 53.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "sportsoutdoorscgmmaenespaol_aa6af41797",
+      "name": "[Sports & Outdoors] CG MMA En Espa\u00f1ol",
+      "score": 53.15,
       "language": "Other Language"
     },
     {
@@ -545,9 +569,9 @@
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
     },
     {
-      "channel_id": "tsn2_86e59f3fe7",
-      "name": "TSN 2",
-      "url": "https://tvsen5.aynaott.com/tsn2/index.m3u8"
+      "channel_id": "foxsportsinternacional_eddc2430d3",
+      "name": "Fox Sports Internacional",
+      "url": "http://190.61.101.11:7050/play/a08t/index.m3u8?hls"
     },
     {
       "channel_id": "espn1brasil_364c7fdd2f",
