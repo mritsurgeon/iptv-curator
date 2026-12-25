@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-25T11:55:08.660669+00:00",
+  "generated_at_utc": "2026-12-25T18:58:16.787041+00:00",
   "total_channels": 15416,
   "by_verification_status": {
-    "working": 1049,
-    "inactive": 11943,
-    "auth_required": 2424
+    "working": 1042,
+    "inactive": 11946,
+    "auth_required": 2428
   },
   "by_sport": {
     "Football": 6870,
@@ -42,8 +42,8 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2424,
-  "inactive_count": 11943,
+  "auth_required_count": 2428,
+  "inactive_count": 11946,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -503,6 +503,11 @@
       "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
+      "channel_id": "skysportsmixuk_44b10f5f78",
+      "name": "Sky Sports Mix [UK]",
+      "url": "http://fr01.spr24.net/24240/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
       "channel_id": "discoveryid_c1a2bc8707",
       "name": "Discovery ID",
       "url": "http://fr01.spr24.net/22326/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -741,11 +746,6 @@
       "channel_id": "hkfoxsports1asia_e56f23448e",
       "name": "HK | Fox Sports 1 Asia",
       "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
-    },
-    {
-      "channel_id": "historychannel_a8c5edcbc9",
-      "name": "History Channel",
-      "url": "http://212.5.144.156:8080/history/index.m3u8"
     }
   ],
   "inactive_channels": [
