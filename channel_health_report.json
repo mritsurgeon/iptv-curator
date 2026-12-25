@@ -1,34 +1,34 @@
 {
-  "generated_at_utc": "2026-12-24T19:04:54.819052+00:00",
-  "total_channels": 14457,
+  "generated_at_utc": "2026-12-25T00:37:08.002666+00:00",
+  "total_channels": 14995,
   "by_verification_status": {
-    "working": 974,
-    "inactive": 11109,
-    "auth_required": 2374
+    "working": 1003,
+    "inactive": 11571,
+    "auth_required": 2421
   },
   "by_sport": {
-    "Tennis": 2272,
-    "Combat Sports": 3958,
-    "Football": 6663,
-    "Motorsport": 2322,
-    "Rugby": 1017,
-    "Cricket": 569,
-    "Multi-Sport": 2295
+    "Tennis": 2263,
+    "Combat Sports": 3945,
+    "Football": 6628,
+    "Motorsport": 2311,
+    "Rugby": 1008,
+    "Cricket": 568,
+    "Multi-Sport": 2284
   },
   "by_language": {
-    "English": 4757,
+    "English": 4741,
     "English + Other": 184,
-    "Unknown": 9205,
-    "Other Language": 311
+    "Unknown": 9756,
+    "Other Language": 314
   },
   "by_broadcaster": {
-    "ESPN": 1302,
+    "ESPN": 1305,
     "Premier Sports": 69,
     "Sky Sports": 780,
     "Willow Cricket": 73,
     "beIN Sports": 874,
     "Fox Sports": 522,
-    "Unspecified": 8986,
+    "Unspecified": 9521,
     "CBS Sports": 57,
     "NBC Sports": 72,
     "Tennis Channel": 50,
@@ -42,8 +42,8 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2374,
-  "inactive_count": 11109,
+  "auth_required_count": 2421,
+  "inactive_count": 11571,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -56,6 +56,12 @@
       "name": "Band Sports (720p)",
       "score": 59.65,
       "language": "Other Language"
+    },
+    {
+      "channel_id": "extremesports_1f4f18e45b",
+      "name": "Extreme Sports",
+      "score": 59.65,
+      "language": "Unknown"
     },
     {
       "channel_id": "goaltv_6254ee3f87",
@@ -100,6 +106,24 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "sport1baltic_10bbe80776",
+      "name": "Sport 1 Baltic",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "sport1_f7edc26307",
+      "name": "Sport 1 HD",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "sport2_17402b5377",
+      "name": "Sport 2",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "sportitaliasolocalcio_05bbbb95b7",
       "name": "Sportitalia Solocalcio (1080p)",
       "score": 59.65,
@@ -114,6 +138,12 @@
     {
       "channel_id": "sportstelevision_c8950c6e23",
       "name": "Sports Television (720p)",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "tv3sportlt_0790c10ee3",
+      "name": "TV 3 Sport HD LT",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -136,15 +166,33 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "viasatsport_a251bf5c6e",
+      "name": "Viasat Sport HD",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "wcsports18_f08fc23288",
       "name": "WC\u2503 SPORTS 18 HD",
       "score": 59.65,
       "language": "Other Language"
     },
     {
+      "channel_id": "xsportplus_e63191b561",
+      "name": "X Sport Plus HD",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "bicolor_b4f0c2e8f0",
       "name": "Bicolor+ (720p)",
       "score": 59.6,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "morethansportstv_a18c01df65",
+      "name": "More Than Sports TV (1080p)",
+      "score": 59.15,
       "language": "Unknown"
     },
     {
@@ -238,6 +286,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "30agolfkingdom_04d1509ff6",
+      "name": "30A Golf Kingdom",
+      "score": 56.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "sport_8ab6a8a0cf",
       "name": "Sport",
       "score": 56.65,
@@ -274,6 +328,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "rusport_f880c935e6",
+      "name": "\u0410\u0441\u0442\u0440\u0430\u0445\u0430\u043d\u044c.Ru Sport",
+      "score": 54.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "deporterugbychallenge_3303689bf1",
       "name": "[Deporte] Rugby Challenge",
       "score": 53.15,
@@ -289,6 +349,18 @@
       "channel_id": "sportsoutdoorscgmmaenespaol_aa6af41797",
       "name": "[Sports & Outdoors] CG MMA En Espa\u00f1ol",
       "score": 53.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "unknown_50d8b4a941",
+      "name": "\u041c\u0430\u0442\u0447! \u0422\u0412",
+      "score": 51.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "73_35e995c107",
+      "name": "\u0420\u0435\u043f\u043e\u0440\u0442\u0435\u0440 73 (\u0423\u043b\u044c\u044f\u043d\u043e\u0432\u0441\u043a)",
+      "score": 51.65,
       "language": "Other Language"
     },
     {
@@ -557,6 +629,11 @@
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
     },
     {
+      "channel_id": "nesnnewenglandsportsnetwork_0e622e0c2a",
+      "name": "NESN (New England Sports Network)",
+      "url": "http://23.237.104.106:8080/USA_NESN/index.m3u8"
+    },
+    {
       "channel_id": "espn1brasil_364c7fdd2f",
       "name": "ESPN 1 HD Brasil",
       "url": "https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8"
@@ -795,11 +872,6 @@
       "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
       "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
-      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
     }
   ]
 }
