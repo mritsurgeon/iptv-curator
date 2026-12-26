@@ -221,7 +221,7 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 http://38.250.174.39:8199/play/a01l/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Multi-Sport",ESPN 5
-http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
+http://45.167.1.136:8000/play/a04g
 
 #EXTINF:-1 tvg-id="NBC.Sports.Boston.HD.us2" tvg-name="NBC Sports Boston (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s49198_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Multi-Sport",NBC Sports Boston (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
@@ -755,7 +755,7 @@ https://2-fss-2.streamhoster.com/pl_120/201950-2724904-1/playlist.m3u8
 https://amg18477-mycode-amg18477c1-vizio-us-9644.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="JustforLaughsGags.us@SD" tvg-name="Just for Laughs GAGS (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a3d02bc9-13e3-4263-aff8-6a8512501b80/1500x1500_Just_for_laughs_CARLOS_PACHECO.png" tvg-language="English" group-title="Multi-Sport",Just for Laughs GAGS (720p)
-https://distributionsjustepourrire-justforlaughsgags-1-nl.samsung.wurl.tv/playlist.m3u8
+https://distributionsjustepourrire-justforlaughsgags-1-fi.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="5d40855b3fb0855028c99b6f" tvg-name="Making the Team" tvg-logo="https://images.pluto.tv/channels/5d40855b3fb0855028c99b6f/colorLogoPNG.png" tvg-language="English" group-title="Multi-Sport",Making the Team
 https://jmp2.uk/plu-5d40855b3fb0855028c99b6f.m3u8
@@ -1132,6 +1132,12 @@ http://edge02.cdn.omxx.net/live/se/se/unit/c_more_live_4/index.m3u8
 #EXTINF:-1 tvg-id="TV4Sportkanalen.se@SD" tvg-name="TV4 Sportkanalen" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/TV4_Sportkanalen_Logo_2023.svg/960px-TV4_Sportkanalen_Logo_2023.svg.png" group-title="Multi-Sport",TV4 Sportkanalen
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_sportkanalen/index.m3u8
 
+#EXTINF:-1 tvg-id="TVSBowlingNetwork.us@SD" tvg-name="TVS Bowling Network (720p)" tvg-logo="https://www.watchyour.tv/channels/logo/tvs-bowling-network.jpg" group-title="Multi-Sport",TVS Bowling Network (720p)
+https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSTurbo.us@SD" tvg-name="TVS Turbo (360p)" tvg-logo="https://i.imgur.com/7zYIbU1.png" group-title="Multi-Sport",TVS Turbo (360p)
+https://rpn.bozztv.com/gusa/gusa-tvsturbo/index.m3u8
+
 #EXTINF:-1 tvg-id="TigoSports.bo@SD" tvg-name="Tigo Sports (Bolivia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="Multi-Sport",Tigo Sports (Bolivia) (1080p)
 http://186.33.57.100:8000/play/a27r/index.m3u8
 
@@ -1236,6 +1242,15 @@ http://s.only4.tv/5593/index.m3u8
 
 #EXTINF:-1 tvg-id="simpleTVFakeEpgId" tvg-name="BeIN Sport 2 HD Serbia" tvg-logo="https://ip-tv.dev/images/ico/bein-sport-2.png" group-title="Multi-Sport",BeIN Sport 2 HD Serbia
 http://ua.online24.pm/play/1102/350B326FB34F4B8/video.m3u8
+
+#EXTINF:-1 tvg-id="TVSClassicSports.us@SD" tvg-name="TVS Classic Sports (360p)" tvg-logo="https://i.imgur.com/auR0Mi6.png" group-title="Multi-Sport",TVS Classic Sports (360p)
+https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSSports.us@SD" tvg-name="TVS Sports (720p)" tvg-logo="https://i.imgur.com/Lwwq62E.png" group-title="Multi-Sport",TVS Sports (720p)
+https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSWomenSports.us@SD" tvg-name="TVS Women Sports (720p)" tvg-logo="https://i.imgur.com/8hC4PfF.png" group-title="Multi-Sport",TVS Women Sports (720p)
+https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 
 #EXTINF:-1 tvg-name="ACTION SPORTS" tvg-logo="N/A" group-title="Multi-Sport",ACTION SPORTS
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5db867744f229f0009266784/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=bff334c2-6307-11eb-b3fa-019cb96f121b&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=dffc36b9-57c6-4973-9903-2f83d465ac40&userId=&serverSideAds=true
@@ -1389,6 +1404,9 @@ http://194.213.121.1:4321/udp/228.0.0.19:1234
 
 #EXTINF:-1 tvg-id="MatchPremier.ru@SD" tvg-name="Match! Premier (576p)" tvg-logo="https://i.imgur.com/GQPyHYK.png" tvg-language="Other Language" group-title="Multi-Sport",Match! Premier (576p)
 http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+
+#EXTINF:-1 tvg-id="TVSSportsBureau.us@SD" tvg-name="TVS Sports Bureau (720p)" group-title="Multi-Sport",TVS Sports Bureau (720p)
+https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8
 
 #EXTINF:-1 tvg-id="TivibuSpor.tr@SD" tvg-name="Tivibu Spor (1080p)" tvg-logo="https://i.imgur.com/qvrKQY3.png" tvg-language="Other Language" group-title="Multi-Sport",Tivibu Spor (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8

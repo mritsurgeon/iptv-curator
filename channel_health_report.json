@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T15:13:53.583001+00:00",
+  "generated_at_utc": "2026-12-26T20:20:17.156669+00:00",
   "total_channels": 16246,
   "by_verification_status": {
-    "working": 1250,
-    "inactive": 12303,
+    "working": 1242,
+    "inactive": 12311,
     "auth_required": 2693
   },
   "by_sport": {
@@ -43,7 +43,7 @@
     "Optus Sport": 16
   },
   "auth_required_count": 2693,
-  "inactive_count": 12303,
+  "inactive_count": 12311,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -1818,9 +1818,29 @@
   ],
   "inactive_channels": [
     {
+      "channel_id": "espn5latinamerica_ec4d9b3a58",
+      "name": "ESPN 5 Latin America (1080p)",
+      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8"
+    },
+    {
+      "channel_id": "espnbrazil_80f203522a",
+      "name": "ESPN (Brazil) HD (720p)",
+      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
+    },
+    {
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "mgm_2683d4407a",
+      "name": "MGM+",
+      "url": "https://epix.live.epix.services/out/v1/9e8d7f463c10401da4c78387a627e184/index.mpd"
+    },
+    {
+      "channel_id": "sundancetv_136e55d9d8",
+      "name": "Sundance TV",
+      "url": "https://otte.live.fly.ww.aiv-cdn.net/PDX/clients/dash/enc/a2x5qulu66/out/v1/b7749a4e6d41479ca533f4d7c01d7675/cenc.mpd"
     },
     {
       "channel_id": "espn1brasil_364c7fdd2f",
@@ -2046,26 +2066,6 @@
       "channel_id": "1460espnyakima_fdf87035df",
       "name": "1460 ESPN Yakima",
       "url": "https://live.amperwave.net/manifest/townsquare-kutiamaac-hlsc3.m3u8"
-    },
-    {
-      "channel_id": "1500espn_077f025615",
-      "name": "1500 ESPN",
-      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAM.mp3?DIST=tradio&TGT=tradio&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTY3OTE2MTk1NywiaXNzIjoidGlzcnYifQ"
-    },
-    {
-      "channel_id": "1500espnkstp_e5f2b32d88",
-      "name": "1500 ESPN (KSTP)",
-      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
-      "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
-    },
-    {
-      "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
-      "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
-      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
     }
   ]
 }
