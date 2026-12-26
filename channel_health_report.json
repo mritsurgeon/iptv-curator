@@ -1,9 +1,9 @@
 {
-  "generated_at_utc": "2026-12-26T20:20:17.156669+00:00",
+  "generated_at_utc": "2026-12-26T23:56:33.722916+00:00",
   "total_channels": 16246,
   "by_verification_status": {
-    "working": 1242,
-    "inactive": 12311,
+    "working": 1238,
+    "inactive": 12315,
     "auth_required": 2693
   },
   "by_sport": {
@@ -43,7 +43,7 @@
     "Optus Sport": 16
   },
   "auth_required_count": 2693,
-  "inactive_count": 12311,
+  "inactive_count": 12315,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -1838,6 +1838,11 @@
       "url": "https://epix.live.epix.services/out/v1/9e8d7f463c10401da4c78387a627e184/index.mpd"
     },
     {
+      "channel_id": "animation_a6b8b600c2",
+      "name": "Animation+",
+      "url": "https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-674f6a6cf44561420465f9f3.m3u8"
+    },
+    {
       "channel_id": "sundancetv_136e55d9d8",
       "name": "Sundance TV",
       "url": "https://otte.live.fly.ww.aiv-cdn.net/PDX/clients/dash/enc/a2x5qulu66/out/v1/b7749a4e6d41479ca533f4d7c01d7675/cenc.mpd"
@@ -1916,6 +1921,11 @@
       "channel_id": "29110300amrealmadriddeportivoala_3d738113da",
       "name": "29/11 03:00 AM | Real Madrid - Deportivo Alav\u00e9s (USA\u2503 ESPN HD)",
       "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:B3:2E:5D&stream=858554&extension=ts&play_token=EDeBF3AWLY"
+    },
+    {
+      "channel_id": "eurosport1turkiye_626545c87c",
+      "name": "Eurosport 1 Turkiye (1080p)",
+      "url": "https://vavoo.alwaysdata.net/resolver.php?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F207886293750ec015d3e85"
     },
     {
       "channel_id": "espnunitedstates_1b9b3d8671",
@@ -2056,16 +2066,6 @@
       "channel_id": "1250uefaeuropaconferenceleagueue_0cbfe8d02c",
       "name": "12:50  | UEFA Europa-Conference League | UEL and UECL al Instante | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3iJLyOTmAjOTMusDtDBrDmp"
-    },
-    {
-      "channel_id": "1460espn_50fb8ecc48",
-      "name": "1460 ESPN",
-      "url": "http://oom-radiohio.streamguys1.com/cols/wbnsam.mp3"
-    },
-    {
-      "channel_id": "1460espnyakima_fdf87035df",
-      "name": "1460 ESPN Yakima",
-      "url": "https://live.amperwave.net/manifest/townsquare-kutiamaac-hlsc3.m3u8"
     }
   ]
 }

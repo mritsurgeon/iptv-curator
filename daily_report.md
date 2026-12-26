@@ -1,17 +1,17 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-26T20:20:21.541845+00:00`
+Generated (UTC): `2026-12-26T23:56:38.215975+00:00`
 
 ## Summary
 - **Total sources scanned**: 14
 - **New candidate streams discovered**: 0
-- **Channels successfully verified (working)**: 1242 (delta vs previous: -8)
-- **Channels failing playback (inactive)**: 12311
+- **Channels successfully verified (working)**: 1238 (delta vs previous: -4)
+- **Channels failing playback (inactive)**: 12315
 - **Channels requiring authentication**: 2693
 - **English / English + Other channels**: 5055
 - **Channels with matched EPG**: 2544
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 11
-- **Restored in health check**: 17
+- **Deactivated in health check**: 7
+- **Restored in health check**: 7
 
 ## Channels by Sport
 - Football: 6939
@@ -89,8 +89,8 @@ Generated (UTC): `2026-12-26T20:20:21.541845+00:00`
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
 - `github_code_search`: 1871 working / 254341 unique (verify: 2.7%, dup: 44%, rej: 45%)
-- `iptv_org_api_channels`: 937 working / 21576 unique (verify: 40.0%, dup: 6%, rej: 16%)
-- `iptv_org_sports`: 310 working / 780 unique (verify: 42.5%, dup: 9%, rej: 42%)
+- `iptv_org_api_channels`: 935 working / 21576 unique (verify: 40.0%, dup: 6%, rej: 16%)
+- `iptv_org_sports`: 308 working / 780 unique (verify: 42.2%, dup: 9%, rej: 42%)
 - `google_dork_discovery`: 66 working / 4041 unique (verify: 25.8%, dup: 68%, rej: 8%)
 - `free_tv_iptv`: 46 working / 2184 unique (verify: 39.0%, dup: 45%, rej: 11%)
 
@@ -98,7 +98,7 @@ Generated (UTC): `2026-12-26T20:20:21.541845+00:00`
 - `iptv-org/iptv`: 465 working / 599 channels (verify: 30.5%)
 - `kilirushi/iptv`: 231 working / 305 channels (verify: 45.7%)
 - `devxhasu/my-iptv-playlist`: 212 working / 370 channels (verify: 49.3%)
-- `AdeelWajid/iptv_validated_list`: 192 working / 299 channels (verify: 59.4%)
+- `AdeelWajid/iptv_validated_list`: 191 working / 299 channels (verify: 59.1%)
 - `bugsfreeweb/LiveTVCollector`: 182 working / 286 channels (verify: 61.3%)
 
 - **Channels with multiple independent origins**: 8293
@@ -106,8 +106,8 @@ Generated (UTC): `2026-12-26T20:20:21.541845+00:00`
 - **Stopped / disabled sources**: 4
 
 ### Contributing EPG Sources
-- EPGShare01 UK1 XMLTV Feed: 6249 programmes across 487 channels (`active`)
+- EPGShare01 UK1 XMLTV Feed: 6314 programmes across 487 channels (`active`)
 - EPGShare01 IE1 XMLTV Feed: 2917 programmes across 175 channels (`active`)
-- EPGShare01 ZA1 XMLTV Feed: 3489 programmes across 146 channels (`active`)
-- EPGShare01 US2 XMLTV Feed: 21311 programmes across 793 channels (`active`)
+- EPGShare01 ZA1 XMLTV Feed: 3294 programmes across 146 channels (`active`)
+- EPGShare01 US2 XMLTV Feed: 21435 programmes across 793 channels (`active`)
 - EPGShare01 AU1 XMLTV Feed: 9250 programmes across 345 channels (`active`)
