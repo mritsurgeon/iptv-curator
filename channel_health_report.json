@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-26T06:24:01.531111+00:00",
-  "total_channels": 15868,
+  "generated_at_utc": "2026-12-26T15:13:53.583001+00:00",
+  "total_channels": 16246,
   "by_verification_status": {
-    "working": 1205,
-    "inactive": 12130,
-    "auth_required": 2533
+    "working": 1250,
+    "inactive": 12303,
+    "auth_required": 2693
   },
   "by_sport": {
-    "Football": 6826,
-    "Tennis": 2322,
-    "Combat Sports": 4030,
-    "Motorsport": 2354,
-    "Rugby": 1035,
-    "Cricket": 571,
-    "Multi-Sport": 2701
+    "Combat Sports": 4080,
+    "Football": 6939,
+    "Rugby": 1053,
+    "Tennis": 2359,
+    "Motorsport": 2399,
+    "Cricket": 598,
+    "Multi-Sport": 3065
   },
   "by_language": {
-    "English": 4784,
-    "English + Other": 197,
-    "Unknown": 10550,
-    "Other Language": 337
+    "English": 4856,
+    "English + Other": 199,
+    "Unknown": 10828,
+    "Other Language": 363
   },
   "by_broadcaster": {
+    "NBC Sports": 76,
+    "beIN Sports": 915,
     "CBS Sports": 57,
     "ESPN": 1341,
     "Premier Sports": 69,
     "Sky Sports": 782,
     "Willow Cricket": 75,
-    "beIN Sports": 915,
-    "NBC Sports": 76,
     "Fox Sports": 532,
-    "Unspecified": 10227,
+    "Unspecified": 10605,
     "Tennis Channel": 50,
     "DAZN": 768,
     "Eurosport": 302,
+    "TNT Sports": 195,
     "SuperSport": 168,
     "ITV Sport": 12,
     "Sportsnet": 173,
-    "TNT Sports": 195,
     "TSN": 89,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2533,
-  "inactive_count": 12130,
+  "auth_required_count": 2693,
+  "inactive_count": 12303,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -52,14 +52,26 @@
       "language": "Unknown"
     },
     {
+      "channel_id": "abudhabisport2_54f04e857e",
+      "name": "ABU DHABI SPORT 2",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "arenasport1rs_23e12c59ff",
-      "name": "Arena Sport 1 RS",
+      "name": "Arena Sport 1 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "arenasport1x2rs_6028b28d09",
-      "name": "Arena Sport 1x2 RS",
+      "name": "Arena Sport 1x2 HD RS",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "arenasport3rs_d7a640b2c8",
+      "name": "Arena Sport 3 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -70,26 +82,20 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "arenasport3rs_d7a640b2c8",
-      "name": "Arena Sport 3 RS",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "arenasport4rs_2c3473f00d",
-      "name": "Arena Sport 4 RS",
+      "name": "Arena Sport 4 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "arenasport5rs_fec6a10240",
-      "name": "Arena Sport 5 RS",
+      "name": "Arena Sport 5 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "arenasport6rs_835803e140",
-      "name": "Arena Sport 6 RS",
+      "name": "Arena Sport 6 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -101,19 +107,13 @@
     },
     {
       "channel_id": "arenasport8rs_d1b9dd0461",
-      "name": "Arena Sport 8 RS",
+      "name": "Arena Sport 8 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "arenasport9rs_5eb313f359",
-      "name": "Arena Sport 9 RS",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "automotorsport_a164441e91",
-      "name": "Auto Motor Sport HD",
+      "name": "Arena Sport 9 HD RS",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -298,6 +298,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "bandsportsbr_8f892c81d0",
+      "name": "Band Sports BR",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "boxsrsporthdr_57e49f68c1",
       "name": "Box SR Sport 4K HDR",
       "score": 59.65,
@@ -322,56 +328,26 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "canalsportfr_73fa5a4441",
-      "name": "Canal+ Sport HD FR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "cosmotesport1gr_cf2029f2cb",
-      "name": "Cosmote Sport 1 GR",
+      "name": "Cosmote Sport 1 HD GR",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "cosmotesport2gr_1e052cfa7c",
-      "name": "Cosmote Sport 2 GR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "cosmotesport3gr_3e3e91f6eb",
-      "name": "Cosmote Sport 3 GR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "cosmotesport4gr_6e8815ad77",
-      "name": "Cosmote Sport 4 GR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "cosmotesport5gr_217f21627d",
-      "name": "Cosmote Sport 5 GR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "cosmotesport6gr_454b9765b0",
-      "name": "Cosmote Sport 6 GR",
+      "name": "Cosmote Sport 2 HD GR",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "cosmotesport7gr_46d73376a8",
-      "name": "Cosmote Sport 7 GR",
+      "name": "Cosmote Sport 7 HD GR",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "cosmotesport8gr_d81865cdc2",
-      "name": "Cosmote Sport 8 GR",
+      "name": "Cosmote Sport 8 HD GR",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -383,7 +359,7 @@
     },
     {
       "channel_id": "cosmotesporthighlightsgr_f613098790",
-      "name": "Cosmote Sport Highlights GR",
+      "name": "Cosmote Sport Highlights HD GR",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -424,18 +400,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "digisport1ro_71b72a3384",
-      "name": "DIGI Sport 1 HD RO",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "digisport2ro_5d0443f75c",
-      "name": "DIGI Sport 2 HD RO",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "digisport3ro_04d8eb6b30",
       "name": "DIGI Sport 3 HD RO",
       "score": 59.65,
@@ -450,6 +414,12 @@
     {
       "channel_id": "diemasport3bg_6b88c3ce7c",
       "name": "Diema Sport 3 HD BG",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "divisport_857ee9431b",
+      "name": "Divi Sport",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -587,27 +557,21 @@
     },
     {
       "channel_id": "novasport3cz_396a4e93bf",
-      "name": "Nova Sport 3 CZ",
+      "name": "Nova Sport 3 HD CZ",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "novasport4cz_3c0363acbf",
-      "name": "Nova Sport 4 CZ",
+      "name": "Nova Sport 4 HD CZ",
       "score": 59.65,
       "language": "Unknown"
     },
     {
-      "channel_id": "primasport2576p_e8a0cf87e8",
-      "name": "Prima Sport 2 (576p)",
+      "channel_id": "onsport1eg_3a15b982f0",
+      "name": "ON Sport 1 HD EG",
       "score": 59.65,
-      "language": "Other Language"
-    },
-    {
-      "channel_id": "primasportczechia_db1fd82aad",
-      "name": "Prima Sport Czechia",
-      "score": 59.65,
-      "language": "Other Language"
+      "language": "Unknown"
     },
     {
       "channel_id": "prime_ea756c3ad1",
@@ -640,12 +604,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "rmcsport1fr_2c409a452a",
-      "name": "RMC Sport 1 HD FR",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "rmcsport2fr_b1b77f1e99",
       "name": "RMC Sport 2 HD FR",
       "score": 59.65,
@@ -660,12 +618,6 @@
     {
       "channel_id": "rtvsportsanmarino_0dd2bf34b5",
       "name": "RTV Sport (San Marino)",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "raisport_1cd4dde261",
-      "name": "Rai Sport + HD",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -706,40 +658,34 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "sporttv1pt_d60105df33",
-      "name": "SPORT TV 1 HD PT",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sporttv2pt_dc0309b094",
-      "name": "SPORT TV 2 HD PT",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sporttv3pt_215ac9eb1e",
-      "name": "SPORT TV 3 HD PT",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sporttv4pt_936cc7bc9f",
-      "name": "SPORT TV 4 PT",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sporttv5pt_3ffb80b534",
-      "name": "SPORT TV 5 PT",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "sporttvdk_00ed5a2712",
       "name": "SPORT TV+ DK",
       "score": 59.65,
       "language": "Unknown"
+    },
+    {
+      "channel_id": "starzplayadsport2_b6853ce9a5",
+      "name": "STARZPLAY / AD SPORT 2",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "starzplayadsport4_481f66b241",
+      "name": "STARZPLAY / AD SPORT 4",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "starzplayadsport5_0a25df1a8c",
+      "name": "STARZPLAY / AD SPORT 5",
+      "score": 59.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "starzplayadsports2_18ddad650e",
+      "name": "STARZPLAY / AD SPORTS 2",
+      "score": 59.65,
+      "language": "Other Language"
     },
     {
       "channel_id": "skyuhdsports1_eaf40db14a",
@@ -750,12 +696,6 @@
     {
       "channel_id": "skyuhdsports2_d0629515a6",
       "name": "Sky UHD Sports 2",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sport1_f7edc26307",
-      "name": "Sport 1",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -784,12 +724,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "sport2_17402b5377",
-      "name": "Sport 2",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "sport2cz_164d731e41",
       "name": "Sport 2 HD CZ",
       "score": 59.65,
@@ -798,12 +732,6 @@
     {
       "channel_id": "sport2hu_888dd16f58",
       "name": "Sport 2 HD HU",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sport3_997b9a008d",
-      "name": "Sport 3 HD",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -845,7 +773,7 @@
     },
     {
       "channel_id": "sportextraro_e6b9047b7c",
-      "name": "Sport Extra RO",
+      "name": "Sport Extra HD RO",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -870,12 +798,6 @@
     {
       "channel_id": "sporttvaz_fed81f39bd",
       "name": "Sport TV HD AZ",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
-      "channel_id": "sporttvpt_47b09b3639",
-      "name": "Sport TV+ FHD PT",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -934,6 +856,168 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "trvpnsport1_229631c2aa",
+      "name": "Tr VPN SPORT 1",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport10_1839b002d0",
+      "name": "Tr VPN SPORT 10",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport11_31773f13ba",
+      "name": "Tr VPN SPORT 11",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport12_4d2787cec8",
+      "name": "Tr VPN SPORT 12",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport13_024f5d9c72",
+      "name": "Tr VPN SPORT 13",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport14_c9f42de9be",
+      "name": "Tr VPN SPORT 14",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport15_eb3db7db2d",
+      "name": "Tr VPN SPORT 15",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport16_c8efc40445",
+      "name": "Tr VPN SPORT 16",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport17_b115523b03",
+      "name": "Tr VPN SPORT 17",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport18_4a8ab868c6",
+      "name": "Tr VPN SPORT 18",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport19_4414158d0c",
+      "name": "Tr VPN SPORT 19",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport2_a33ad44195",
+      "name": "Tr VPN SPORT 2",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport20_6732d17b61",
+      "name": "Tr VPN SPORT 20",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport21_7c1fcd5d72",
+      "name": "Tr VPN SPORT 21",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport22_5dd5f28882",
+      "name": "Tr VPN SPORT 22",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport23_9633a05b77",
+      "name": "Tr VPN SPORT 23",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport24_9674382569",
+      "name": "Tr VPN SPORT 24",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport26_182fbbd99a",
+      "name": "Tr VPN SPORT 26",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport28_ef9e55a896",
+      "name": "Tr VPN SPORT 28",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport29_e4d639a398",
+      "name": "Tr VPN SPORT 29",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport3_0ee4a8ef73",
+      "name": "Tr VPN SPORT 3",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport4_231b9e1781",
+      "name": "Tr VPN SPORT 4",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport5_36eb560f64",
+      "name": "Tr VPN SPORT 5",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport6_7235c76531",
+      "name": "Tr VPN SPORT 6",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport7_ce1cdd6e4d",
+      "name": "Tr VPN SPORT 7",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport8_9afb8f6fc8",
+      "name": "Tr VPN SPORT 8",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport9_14a32331b8",
+      "name": "Tr VPN SPORT 9",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "tringsport1al_999eb9691d",
       "name": "Tring Sport 1 AL",
       "score": 59.65,
@@ -941,13 +1025,13 @@
     },
     {
       "channel_id": "tringsport2al_36596b648f",
-      "name": "Tring Sport 2 AL",
+      "name": "Tring Sport 2 HD AL",
       "score": 59.65,
       "language": "Unknown"
     },
     {
       "channel_id": "tringsport3al_8c18575347",
-      "name": "Tring Sport 3 AL",
+      "name": "Tring Sport 3 HD AL",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -1084,12 +1168,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "viasatsport_a251bf5c6e",
-      "name": "Viasat Sport HD",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "viasatsportultradk_ed1f3a86dd",
       "name": "Viasat Sport Ultra HD DK",
       "score": 59.65,
@@ -1144,12 +1222,6 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "wsport_adb4221d15",
-      "name": "W-Sport HD",
-      "score": 59.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "wcsports18_f08fc23288",
       "name": "WC\u2503 SPORTS 18 HD",
       "score": 59.65,
@@ -1164,6 +1236,12 @@
     {
       "channel_id": "xsportplus_e63191b561",
       "name": "X Sport Plus HD",
+      "score": 59.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "yassportsae_2c0b06dfbe",
+      "name": "YAS Sports AE",
       "score": 59.65,
       "language": "Unknown"
     },
@@ -1252,6 +1330,12 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "motorsportrevue_881a33c16d",
+      "name": "Motorsport revue HD",
+      "score": 57.82,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "calciorbn_be1d55fab9",
       "name": "[Calcio] RBN",
       "score": 57.65,
@@ -1272,6 +1356,24 @@
     {
       "channel_id": "bareknuckle_38ad2c3f75",
       "name": "Bare Knuckle",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "dubaisport1_62a14aad7c",
+      "name": "DUBAI SPORT 1",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "dubaisport2_89b9abd6ca",
+      "name": "DUBAI SPORT 2",
+      "score": 57.15,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "sharjahsport_f5f61b15c9",
+      "name": "SHARJAH SPORT",
       "score": 57.15,
       "language": "Other Language"
     },
@@ -1300,22 +1402,22 @@
       "language": "Unknown"
     },
     {
-      "channel_id": "divisport_857ee9431b",
-      "name": "Divi Sport",
+      "channel_id": "abudhabisport1_b9fb12344f",
+      "name": "ABU DHABI SPORT 1",
       "score": 56.65,
-      "language": "Unknown"
+      "language": "Other Language"
     },
     {
-      "channel_id": "onsport1eg_3a15b982f0",
-      "name": "ON Sport 1 HD EG",
+      "channel_id": "primasportczechia_db1fd82aad",
+      "name": "Prima Sport Czechia",
       "score": 56.65,
-      "language": "Unknown"
+      "language": "Other Language"
     },
     {
-      "channel_id": "sport_8ab6a8a0cf",
-      "name": "Sport",
+      "channel_id": "rmcsport3_504a748211",
+      "name": "RMC SPORT 3",
       "score": 56.65,
-      "language": "Unknown"
+      "language": "Other Language"
     },
     {
       "channel_id": "sporttv_497400b89b",
@@ -1324,16 +1426,28 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "trvpnsport25_89dc81a947",
+      "name": "Tr VPN SPORT 25",
+      "score": 56.65,
+      "language": "Unknown"
+    },
+    {
+      "channel_id": "trvpnsport27_42d50c25e6",
+      "name": "Tr VPN SPORT 27",
+      "score": 56.65,
+      "language": "Unknown"
+    },
+    {
       "channel_id": "volleyball_9c758f0687",
       "name": "Volleyball (1080p)",
       "score": 56.65,
       "language": "Other Language"
     },
     {
-      "channel_id": "yassportsae_2c0b06dfbe",
-      "name": "YAS Sports AE",
-      "score": 56.65,
-      "language": "Unknown"
+      "channel_id": "primasport2576p_e8a0cf87e8",
+      "name": "Prima Sport 2 (576p)",
+      "score": 56.32,
+      "language": "Other Language"
     },
     {
       "channel_id": "saudiaarabia_f1f437664c",
@@ -1354,8 +1468,20 @@
       "language": "Other Language"
     },
     {
+      "channel_id": "o2c_56ab84afcc",
+      "name": "o2 C\u043f\u043e\u0440\u0442",
+      "score": 54.65,
+      "language": "Other Language"
+    },
+    {
       "channel_id": "rusport_f880c935e6",
       "name": "\u0410\u0441\u0442\u0440\u0430\u0445\u0430\u043d\u044c.Ru Sport",
+      "score": 54.65,
+      "language": "Other Language"
+    },
+    {
+      "channel_id": "3_77de68daec",
+      "name": "\u0424\u0443\u0442\u0431\u043e\u043b 3",
       "score": 54.65,
       "language": "Other Language"
     },
@@ -1366,22 +1492,16 @@
       "language": "Other Language"
     },
     {
-      "channel_id": "bandsportsbr_8f892c81d0",
-      "name": "BAND SPORTS HD BR",
-      "score": 53.65,
-      "language": "Unknown"
-    },
-    {
       "channel_id": "sport2il_c314221e0c",
       "name": "SPORT 2 HD IL",
       "score": 53.65,
       "language": "Unknown"
     },
     {
-      "channel_id": "sport1de_afd72d7067",
-      "name": "Sport 1 HD DE",
+      "channel_id": "sport_8ab6a8a0cf",
+      "name": "Sport \u0627\u0644\u0648\u0637\u0646\u064a\u0651\u0629",
       "score": 53.65,
-      "language": "Unknown"
+      "language": "Other Language"
     },
     {
       "channel_id": "magentamssport_c3906238a9",
@@ -1449,11 +1569,6 @@
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
       "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "skysportsmixuk_44b10f5f78",
-      "name": "Sky Sports Mix [UK]",
-      "url": "http://fr01.spr24.net/24240/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "discoveryid_c1a2bc8707",
@@ -1694,6 +1809,11 @@
       "channel_id": "hkfoxsports1asia_e56f23448e",
       "name": "HK | Fox Sports 1 Asia",
       "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
+    },
+    {
+      "channel_id": "historychannel_a8c5edcbc9",
+      "name": "History Channel",
+      "url": "http://212.5.144.156:8080/history/index.m3u8"
     }
   ],
   "inactive_channels": [
@@ -1741,6 +1861,11 @@
       "channel_id": "fs2_a9f80da19e",
       "name": "FS2",
       "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd"
+    },
+    {
+      "channel_id": "tntsports4_fad9495b4f",
+      "name": "TNT Sports 4",
+      "url": "http://75be7132.rostelekom.xyz/iptv/R3A7B6MZZFDCUL/19054/index.m3u8"
     },
     {
       "channel_id": "skysportspremierleague_af8bf1c363",
@@ -1941,11 +2066,6 @@
       "channel_id": "1545conmebollibertadoresuniversi_39336a654d",
       "name": "15:45  | CONMEBOL Libertadores | Universidad Central (VEN) vs. Libertad (PAR) | ESPN",
       "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jLCEAi8oh__6uu8-SBY2He"
-    },
-    {
-      "channel_id": "1600espn_9398deed31",
-      "name": "1600 ESPN",
-      "url": "https://live.amperwave.net/manifest/kziainc-kgymamaac-imc"
     }
   ]
 }

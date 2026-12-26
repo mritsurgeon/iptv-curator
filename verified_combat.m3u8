@@ -1,6 +1,9 @@
 #EXTM3U url-tvg="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml" x-tvg-url="https://gist.githubusercontent.com/mritsurgeon/d6f9d772966e4ead4aac90331c6a6d9c/raw/sports_epg.xml"
 #PLAYLIST:Combat Sports
 
+#EXTINF:-1 tvg-id="NBC.Sports.California.Plus.us2" tvg-name="NBC Sports California Plus (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s92393_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",NBC Sports California Plus (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - MMA",ESPN
 http://bantel-cdn3.iptvperu.tv:1935/btnscrtn/espn-mux/playlist.m3u8
 
@@ -34,9 +37,6 @@ http://186.33.40.97:8789/play/22
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN S2" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - MMA",ESPN S2
 http://186.33.40.97:8789/play/20
 
-#EXTINF:-1 tvg-id="NBC.Sports.California.Plus.us2" tvg-name="NBC Sports California Plus (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s92393_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",NBC Sports California Plus (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
-
 #EXTINF:-1 tvg-id="beIN.Sports.USA.HD.us2" tvg-name="beIN Sports USA (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s76950_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",beIN Sports USA (1080p)
 https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
 
@@ -61,17 +61,17 @@ https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 tvg-id="Animal.Planet.HD.us2" tvg-name="Animal Planet" tvg-logo="http://dtil.tmsimg.com/assets/s57394_ll_h9_ad.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Animal Planet
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",USA Network (1080p)
-http://177.234.218.66:8084/play/a084/index.m3u8
-
-#EXTINF:-1 tvg-id="Bravo.HD.us2" tvg-name="Bravo" tvg-logo="http://dtil.tmsimg.com/assets/s58625_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Bravo
-http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
-
 #EXTINF:-1 tvg-id="Sky.Cinema.Comedy.ie" tvg-name="Sky Cinema Comedy (1080p)" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Sky Cinema Comedy (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8
 
 #EXTINF:-1 tvg-id="Sky.Documentaries.ie" tvg-name="Sky Documentaries (1080p)" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Sky Documentaries (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8
+
+#EXTINF:-1 tvg-id="MLB.Network.HD.us2" tvg-name="MLB Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s62081_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Boxing",MLB Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
+
+#EXTINF:-1 tvg-id="Bravo.HD.us2" tvg-name="Bravo" tvg-logo="http://dtil.tmsimg.com/assets/s58625_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",Bravo
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
 
 #EXTINF:-1 tvg-id="Euronews.pt" tvg-name="Euronews" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FEURON.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" tvg-language="English" group-title="Combat Sports - Boxing",Euronews
 https://jmp2.uk/plu-61de8e502c8e9400077e5de7.m3u8
@@ -157,9 +157,6 @@ http://23.237.104.106:8080/USA_REVOLT/index.m3u8
 #EXTINF:-1 tvg-id="Newsmax.TV.HD.us2" tvg-name="Newsmax TV" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87925_dark_360w_270h.png" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",Newsmax TV
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 
-#EXTINF:-1 tvg-id="MLB.Network.HD.us2" tvg-name="MLB Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s62081_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports - Boxing",MLB Network (1080p)
-http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
-
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-62d15f16001c04178f555e40" tvg-name="FUEL TV" tvg-logo="https://provider-static.plex.tv/6/epg/channels/logos/gracenote/6d37acb509ed72b6cc59cdb32828cbc0.png" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",FUEL TV
 https://amg01074-fueltv-amg01074c1-stirr-us-4214.playouts.now.amagi.tv/playlist.m3u8
 
@@ -193,14 +190,14 @@ https://aweencore-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Cartoon.Network.HD.us2" tvg-name="Cartoon Network" tvg-logo="http://dtil.tmsimg.com/assets/s60048_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Cartoon Network
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
 
+#EXTINF:-1 tvg-id="NHL.Network.HD.us2" tvg-name="NHL Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s58690_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",NHL Network (1080p)
+https://nhl-firetv.amagi.tv/playlist1080p.m3u8
+
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="YES Network" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",YES Network
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="3ABN.International.Network.us2" tvg-name="3ABN International Network" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",3ABN International Network
 https://3abn.bozztv.com/3abn2/Int_live/smil:Int_live.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="NHL.Network.HD.us2" tvg-name="NHL Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s58690_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",NHL Network (1080p)
-https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 
 #EXTINF:-1 tvg-id="InTravel.au" tvg-name="InTravel" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2611/image" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",InTravel
 https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
@@ -234,6 +231,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3
 
 #EXTINF:-1 tvg-id="CuriosityStream.us2" tvg-name="Curiosity Stream HD" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG003RM3XF.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Curiosity Stream HD
 http://s.only4.tv/9670/index.m3u8?token=zoCHqBtVEo
+
+#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports",NAT GEO WILD
+http://hlsstr04.svc.iptv.rt.ru/hls/CH_NATGEOWILD/variant.m3u8?version=2
 
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.us2" tvg-name="National Geographic Wild HD" tvg-logo="http://dtil.tmsimg.com/assets/s67331_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",National Geographic Wild HD
 http://s.only4.tv/20101/index.m3u8?token=zoCHqBtVEo
@@ -288,6 +288,12 @@ https://a-cdn.klowdtv.com/live2/comedytv_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Curiosity.NOW.us2" tvg-name="Curiosity Now (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s123667_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Curiosity Now (1080p)
 https://amg00170-amg00170c4-samsung-gb-4232.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Discovery.Family.Channel.HD.us2" tvg-name="Discovery Family Channel" tvg-logo="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Discovery Family Channel
+https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
+
+#EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="FXX" tvg-logo="http://dtil.tmsimg.com/assets/s66379_ll_h9_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",FXX
+http://23.237.104.27:8080/USA_FXX/index.m3u8
 
 #EXTINF:-1 tvg-id="Fuse.HD.us2" tvg-name="Fuse" tvg-logo="http://dtil.tmsimg.com/assets/s59116_ll_h15_ac.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
@@ -391,6 +397,9 @@ https://jmp2.uk/plu-660d66be7bcd8600087cfee5.m3u8
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6616cbcc0360e123d9f3f366" tvg-name="Highway Thru Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d8e643e3-b9ca-4fd8-bcd2-1321a1f91df5/HighwayThruHell_Logo_White_1500x1000_-_Harry_Marshall.png" tvg-language="English" group-title="Combat Sports",Highway Thru Hell
 https://amg00627-amg00627c15-rakuten-uk-4803.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="6996296087742204bff43147" tvg-name="Ridiculousness" tvg-logo="https://images.pluto.tv/channels/6996296087742204bff43147/colorLogoPNG_1772645176417.png" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",Ridiculousness
+https://jmp2.uk/plu-5f8eb8a8b2619a000710605c.m3u8
+
 #EXTINF:-1 tvg-id="American.Heroes.Channel.HD.us2" tvg-name="American Heroes Channel" tvg-logo="http://dtil.tmsimg.com/assets/s78808_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",American Heroes Channel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 
@@ -457,20 +466,14 @@ https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_356
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6954299e3ea890246dc21520" tvg-name="DAZN Ringside" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a80e755e-06ee-438a-9b24-628f0ebb1c81/PLEX-Channel_Logos-1500x1000WHITE.png" tvg-language="English" group-title="Combat Sports - MMA",DAZN Ringside
 https://jmp2.uk/plu-65b14aae0cb1a100087a216e.m3u8
 
-#EXTINF:-1 tvg-id="NatGeo.Wild.za" tvg-name="NAT GEO WILD" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/N26.png" tvg-language="English" group-title="Combat Sports",NAT GEO WILD
-http://hlsstr04.svc.iptv.rt.ru/hls/CH_NATGEOWILD/variant.m3u8?version=2
+#EXTINF:-1 tvg-id="Outdoor.Channel.HD.us2" tvg-name="Outdoor Channel" tvg-logo="http://dtil.tmsimg.com/assets/s46737_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Outdoor Channel
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-66b133a8a9ef8c41ec0841aa" tvg-name="Mythbusters (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4245d0b2-eef5-4dd5-b0c2-307eb7ec97f3/MythBusters_plex_dark_1500x1000.png" tvg-language="English" group-title="Combat Sports",Mythbusters (1080p)
 https://d1cgf0ptrv4t22.cloudfront.net/Mythbusters_GB.m3u8
 
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-5fc705e2a2236e002d69f3ba" tvg-name="Stories by AMC (1080p)" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/dc11bbe6b65b5884a0af6702f6b61c61.png" tvg-language="English" group-title="Combat Sports",Stories by AMC (1080p)
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-id="Outdoor.Channel.HD.us2" tvg-name="Outdoor Channel" tvg-logo="http://dtil.tmsimg.com/assets/s46737_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Outdoor Channel
-http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
-
-#EXTINF:-1 tvg-id="Discovery.Family.Channel.HD.us2" tvg-name="Discovery Family Channel" tvg-logo="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",Discovery Family Channel
-https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
 #EXTINF:-1 tvg-id="Filmrise.Mysteries.us2" tvg-name="FilmRise Mysteries" tvg-logo="http://dtil.tmsimg.com/assets/s147879_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Combat Sports",FilmRise Mysteries
 https://jmp2.uk/rok-16722bc43ef05012afa2297def830266.m3u8
@@ -492,9 +495,6 @@ https://jmp2.uk/plu-69dd5d7bfcb9bf5e3063cb16.m3u8
 
 #EXTINF:-1 tvg-id="UK:.History.Hunters.be" tvg-name="History Hunters" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d4879b34-baf5-4e9a-bd89-294645e60a75.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d4879b34-baf5-4e9a-bd89-294645e60a75.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d4879b34-baf5-4e9a-bd89-294645e60a75.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/d4879b34-baf5-4e9a-bd89-294645e60a75.jpeg" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",History Hunters
 https://jmp2.uk/plu-65819fc1b9adc4000813f37d.m3u8
-
-#EXTINF:-1 tvg-id="6996296087742204bff43147" tvg-name="Ridiculousness" tvg-logo="https://images.pluto.tv/channels/6996296087742204bff43147/colorLogoPNG_1772645176417.png" tvg-language="English" group-title="Combat Sports - Grappling and wrestling",Ridiculousness
-https://jmp2.uk/plu-5f8eb8a8b2619a000710605c.m3u8
 
 #EXTINF:-1 tvg-id="ThatsRock.au" tvg-name="That's Rock" tvg-logo="https://www.fetchtv.com.au/v2/epg/channels/2415/image" tvg-language="English" group-title="Combat Sports - Kickboxing and Muay Thai",That's Rock
 https://jmp2.uk/plu-69ef5682980899a9edf1a884.m3u8
@@ -544,6 +544,9 @@ https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-id="Al.Maaref.TV.ae" tvg-name="Al Maaref TV" tvg-logo="https://www.sat.tv/wp-content/themes/twentytwenty-child/data_lineups/nilesat/images1/ecl-226435.png" tvg-language="English" group-title="Combat Sports",Al Maaref TV
 https://bucharest.zeuscdn724.com/lb0/CH-AL-MA/index.m3u8
 
+#EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News (1080p)" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d300a0c0dd6ffb82aca554ff87e8a364.png" tvg-language="English" group-title="Combat Sports",CBC News (1080p)
+https://jmp2.uk/plu-6536725167bd1a00084481bc.m3u8
+
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-64704596e536e0faaf10be9b" tvg-name="Great British Menu" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3c0c4e91-aeeb-473d-99b2-fbcc208bbcb9/GBM_Logo_Ashleigh_Dark_and_Light.png" tvg-language="English" group-title="Combat Sports",Great British Menu
 https://all3media-great-british-menu-1-gb.rakuten.wurl.tv/playlist.m3u8
 
@@ -555,9 +558,6 @@ https://wtfn-lifedownunder-1-au.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVAction.us@US" tvg-name="Pluto TV Action" tvg-logo="https://i.imgur.com/tDapGal.png" tvg-language="English" group-title="Combat Sports",Pluto TV Action
 https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8
-
-#EXTINF:-1 tvg-id="PlutoTVParanormal.us@US" tvg-name="Pluto TV Paranormal" tvg-logo="https://i.imgur.com/ApN6nfw.png" tvg-language="English" group-title="Combat Sports",Pluto TV Paranormal
-https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8
 
 #EXTINF:-1 tvg-id="SmithsonianChannelSelects.us@SD" tvg-name="Smithsonian Channel Selects" tvg-logo="https://i.imgur.com/Kt5j8Vr.png" tvg-language="English" group-title="Combat Sports",Smithsonian Channel Selects
 https://jmp2.uk/plu-61fb988e032c0100077d5252.m3u8
@@ -582,9 +582,6 @@ https://pb-amiq9wz02dhco.akamaized.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="690549d77a3fc35d95153b9e" tvg-name="America's Funniest Home Videos (720p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/50b23a80-df7b-4181-96f0-58c3a9406fa0/PLEX__LOGO_HOLIDAYEDITION_1500X1000_-_Ariana_Levi.png" tvg-language="English" group-title="Combat Sports",America's Funniest Home Videos (720p)
 https://jmp2.uk/plu-69143e7b0d121b44adfa1ff9.m3u8
-
-#EXTINF:-1 tvg-id="BETPlutoTV.us@US" tvg-name="BET Pluto TV" tvg-logo="https://i.imgur.com/Kq9WKZg.png" tvg-language="English" group-title="Combat Sports",BET Pluto TV
-https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
 
 #EXTINF:-1 tvg-id="666b265722acab000885c6aa" tvg-name="BET x Tyler Perry Comedy" tvg-logo="https://images.pluto.tv/channels/666b265722acab000885c6aa/colorLogoPNG.png" tvg-language="English" group-title="Combat Sports",BET x Tyler Perry Comedy
 https://jmp2.uk/plu-666b265722acab000885c6aa.m3u8
@@ -643,12 +640,6 @@ https://amg02333-pbs-amg02333c11-firetv-us-4242.playouts.now.amagi.tv/playlist.m
 #EXTINF:-1 tvg-id="PlutoTVCrimeDrama.us@SD" tvg-name="Pluto TV Crime Drama" tvg-logo="https://i.imgur.com/9j1njE3.png" tvg-language="English" group-title="Combat Sports",Pluto TV Crime Drama
 https://jmp2.uk/plu-65a6a7a00c7ff50008cba07b.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVHistory.us@US" tvg-name="Pluto TV History" tvg-logo="https://i.imgur.com/XkQD5kM.png" tvg-language="English" group-title="Combat Sports",Pluto TV History
-https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8
-
-#EXTINF:-1 tvg-id="PlutoTVSciFi.us@US" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://i.imgur.com/vSzd5m7.png" tvg-language="English" group-title="Combat Sports",Pluto TV Sci-Fi
-https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8
-
 #EXTINF:-1 tvg-id="RetroCrush.us@SD" tvg-name="RetroCrush (1080p)" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1fbecdfb-fdb9-4b5c-b490-0ce30557533c/Plex_RetroCrush_Logo_Light_X_Dark_BG_-_Souharddya_Basu__2_.png" tvg-language="English" group-title="Combat Sports",RetroCrush (1080p)
 https://d2nqmwm1ndpgi2.cloudfront.net/playlist.m3u8
 
@@ -703,9 +694,6 @@ https://tg-tg-xumo.otteravision.com/tg/tg/tg.m3u8
 #EXTINF:-1 tvg-name="[Live] ONE Vs ONE - ONE FIGHT - AQ" tvg-logo="http://img.sofascore.com/api/v1/unique-tournament/20269/image/dark" tvg-language="English" group-title="Combat Sports",[Live] ONE Vs ONE - ONE FIGHT - AQ
 https://fastly.live.brightcove.com/1870589077269940904/ap-northeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoidTBzYTJxLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NzA1ODkwNzcyNjk5NDA5MDQifQ.lXj1GmSg6qP5Vr089nM3lEvwAspkJUicfhIX0htOsRk/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News (1080p)" tvg-logo="https://provider-static.plex.tv/d/epg/channels/logos/gracenote/d300a0c0dd6ffb82aca554ff87e8a364.png" tvg-language="English" group-title="Combat Sports",CBC News (1080p)
-https://jmp2.uk/plu-6536725167bd1a00084481bc.m3u8
-
 #EXTINF:-1 tvg-id="NL:.Hercules:.The.Legendary.Journeys.be" tvg-name="Hercules: The Legendary Journeys" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/3d6fcc62-a16c-46e7-9e0b-1875071c10de.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/3d6fcc62-a16c-46e7-9e0b-1875071c10de.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/3d6fcc62-a16c-46e7-9e0b-1875071c10de.jpeg|https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/3d6fcc62-a16c-46e7-9e0b-1875071c10de.jpeg" tvg-language="English" group-title="Combat Sports",Hercules: The Legendary Journeys
 https://jmp2.uk/plu-68e38aaf8082ad3760def7bc.m3u8
 
@@ -715,8 +703,14 @@ https://jmp2.uk/plu-686e74c777ed3360cb6908bf.m3u8
 #EXTINF:-1 tvg-id="66a2d97c94b6a49cb5054d77" tvg-name="RigTV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cab375d6-3971-46c5-bd2e-66dc640879d2/RIGTV_Logo_White_1500X1000_.png" tvg-language="English" group-title="Combat Sports",RigTV
 https://jmp2.uk/plu-681b196b896dcc617f8558fe.m3u8
 
+#EXTINF:-1 tvg-id="BETPlutoTV.us@US" tvg-name="BET Pluto TV" tvg-logo="https://i.imgur.com/Kq9WKZg.png" tvg-language="English" group-title="Combat Sports",BET Pluto TV
+https://jmp2.uk/plu-604f8f8622166000071a929f.m3u8
+
 #EXTINF:-1 tvg-id="5d14fb6c84dd37df3b4290c5" tvg-name="Peppa Pig" tvg-logo="https://images.pluto.tv/channels/5d14fb6c84dd37df3b4290c5/colorLogoPNG_1730733871298.png" tvg-language="English" group-title="Combat Sports",Peppa Pig
 https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVHistory.us@US" tvg-name="Pluto TV History" tvg-logo="https://i.imgur.com/XkQD5kM.png" tvg-language="English" group-title="Combat Sports",Pluto TV History
+https://jmp2.uk/plu-5d4af1803e7983b391d73b13.m3u8
 
 #EXTINF:-1 tvg-id="5f24662bebe0f0000767de32" tvg-name="Supernatural Drama" tvg-logo="https://images.pluto.tv/channels/5f24662bebe0f0000767de32/colorLogoPNG.png" tvg-language="English" group-title="Combat Sports",Supernatural Drama
 https://jmp2.uk/plu-5f24662bebe0f0000767de32.m3u8
@@ -757,9 +751,6 @@ http://181.78.14.26:4000/play/a02p/index.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 3
 http://45.167.1.136:8000/play/a02k
 
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 3 Latin America (1080p)
-http://38.250.174.39:8199/play/a01l/index.m3u8
-
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 4" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 4
 http://45.167.1.136:8000/play/a02l
 
@@ -768,9 +759,6 @@ http://45.228.234.30:16000/play/a03i/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 4 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 4 Latin America (1080p)
 http://38.250.174.39:8199/play/a03i/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 5
-http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 6" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 6
 http://45.167.1.136:8000/play/a06d
@@ -805,6 +793,15 @@ https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 2 Latin America Colombia (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 2 Latin America Colombia (1080p)
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 
+#EXTINF:-1 tvg-id="USA.Network.HD.us2" tvg-name="USA Network (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - Grappling and wrestling",USA Network (1080p)
+http://177.234.218.66:8084/play/a084/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 3 Latin America (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 3 Latin America (1080p)
+http://38.250.174.39:8199/play/a01l/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.HD.us2" tvg-name="ESPN 5" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - MMA",ESPN 5
+http://miotv.cc:8080/live/CarlosVelasquez/CarlosVelasquez/369711.m3u8
+
 #EXTINF:-1 tvg-id="History.HD.us2" tvg-name="History" tvg-logo="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports - Boxing",History
 http://45.186.106.207:8000/play/a00p/index.m3u8
 
@@ -834,9 +831,6 @@ https://jmp2.uk/plu-5caf325764025859afdd6c4d.m3u8
 
 #EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV Netherlands" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3645.png" tvg-language="English + Other" group-title="Combat Sports",BabyTV Netherlands
 http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
-
-#EXTINF:-1 tvg-id="BabyTV.uk" tvg-name="BabyTV Spain" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3645.png" tvg-language="English + Other" group-title="Combat Sports",BabyTV Spain
-http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
 
 #EXTINF:-1 tvg-id="Cinemax.HD.us2" tvg-name="Cinemax" tvg-logo="http://dtil.tmsimg.com/assets/s34933_ll_h15_ab.png?w=360&h=270" tvg-language="English + Other" group-title="Combat Sports",Cinemax
 http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
@@ -880,14 +874,20 @@ https://jmp2.uk/plu-69fcaaa1853a01a827bcd056.m3u8
 #EXTINF:-1 tvg-id="MissionImpossible.us@SD" tvg-name="Mission Impossible" tvg-logo="https://i.imgur.com/QS5lg0t.png" tvg-language="English + Other" group-title="Combat Sports",Mission Impossible
 https://jmp2.uk/plu-6671b21ffc3a46000857fe75.m3u8
 
-#EXTINF:-1 tvg-id="PlutoTVAnime.us@US" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" tvg-language="English + Other" group-title="Combat Sports",Pluto TV Anime
-https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
+#EXTINF:-1 tvg-id="PlutoTVParanormal.us@US" tvg-name="Pluto TV Paranormal" tvg-logo="https://i.imgur.com/ApN6nfw.png" tvg-language="English + Other" group-title="Combat Sports",Pluto TV Paranormal
+https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVSciFi.us@US" tvg-name="Pluto TV Sci-Fi" tvg-logo="https://i.imgur.com/vSzd5m7.png" tvg-language="English + Other" group-title="Combat Sports",Pluto TV Sci-Fi
+https://jmp2.uk/plu-61728bb9ee3773000840c1fa.m3u8
 
 #EXTINF:-1 tvg-id="TeenMom.us@SD" tvg-name="Teen Mom" tvg-logo="https://i.imgur.com/8o3ClCV.png" tvg-language="English + Other" group-title="Combat Sports",Teen Mom
 https://jmp2.uk/plu-62e7fc8c0d061100083946a9.m3u8
 
 #EXTINF:-1 tvg-id="iCarly.us@East" tvg-name="iCarly TV" tvg-logo="https://i.imgur.com/R6jWcqz.png" tvg-language="English + Other" group-title="Combat Sports",iCarly TV
 https://jmp2.uk/plu-5f8ecc7aa44d9c00081fca29.m3u8
+
+#EXTINF:-1 tvg-id="PlutoTVAnime.us@US" tvg-name="Pluto TV Anime" tvg-logo="https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png" tvg-language="English + Other" group-title="Combat Sports",Pluto TV Anime
+https://jmp2.uk/plu-608181d420fc8500075f612a.m3u8
 
 #EXTINF:-1 tvg-id="637e55347427a40007fac703" tvg-name="Sailor Moon" tvg-logo="https://images.pluto.tv/channels/637e55347427a40007fac703/colorLogoPNG.png" tvg-language="English + Other" group-title="Combat Sports",Sailor Moon
 https://jmp2.uk/plu-637e55347427a40007fac703.m3u8
@@ -907,8 +907,20 @@ https://live.radio.sonlife.olympusatmedia.com/index.m3u8?n=472e932db1ab27da2ff7
 #EXTINF:-1 tvg-id="WWE.Network.us2" tvg-name="WWE Network (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png" group-title="Combat Sports - Grappling and wrestling",WWE Network (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 
+#EXTINF:-1 tvg-id="COSMOTE.Sport.6.HD.gr" tvg-name="Cosmote Sport 6 GR" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/greece/cosmote-sport-6-gr.png?raw=true" group-title="Combat Sports - MMA",Cosmote Sport 6 GR
+http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/31584/index.m3u8
+
 #EXTINF:-1 tvg-id="E!.nl" tvg-name="E" tvg-logo="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/intent/NL_000061_019331/channelLogo?type=channel" group-title="Combat Sports - MMA",E
 http://44.tvdragon.com/live/852762995/ZpkJ4512/724267.m3u8
+
+#EXTINF:-1 tvg-id="SPORT.TV2.HD.pt" tvg-name="Sport TV 2 HD PT" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSPTV_2HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="Combat Sports - Kickboxing and Muay Thai",Sport TV 2 HD PT
+http://5hjadiez.russtv.net/iptv/EMNSBD5Y59KY2Z/2526/index.m3u8
+
+#EXTINF:-1 tvg-id="SPORT.TV3.HD.pt" tvg-name="Sport TV 3 HD PT" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSPTV_3HD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="Combat Sports - Kickboxing and Muay Thai",Sport TV 3 HD PT
+http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/31944/index.m3u8
+
+#EXTINF:-1 tvg-id="SPORT.TV+.HD.pt" tvg-name="Sport TV+ HD PT" tvg-logo="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.repositories.local.internal%2FRepositories.EPG%2FOttChannelIcons%2FSPTVMAISHD.png&profile=ott_16_220x64&client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI&format=image/png.pt" group-title="Combat Sports - MMA",Sport TV+ HD PT
+http://weqcffv8.vexiumis.top/iptv/B3VXS594EX7ZAW/31590/index.m3u8
 
 #EXTINF:-1 tvg-id="TVP.Sport.pl" tvg-name="TVP Sport (720p)" tvg-logo="https://i.imgur.com/JUZDOCO.png" group-title="Combat Sports - Boxing",TVP Sport (720p)
 http://91.226.96.110:5555/tvpsport/index.m3u8
@@ -940,8 +952,14 @@ http://antm.dynu.net:14285/rtp/232.84.1.208:9222
 #EXTINF:-1 tvg-id="Estrella.TV.us2" tvg-name="Estrella TV (1080p)" tvg-logo="http://dtil.tmsimg.com/assets/s65064_ll_h15_af.png?w=360&h=270" group-title="Combat Sports",Estrella TV (1080p)
 https://estrellatv-xumo.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RMC.Sport.1.fr" tvg-name="RMC Sport 1 HD FR" group-title="Combat Sports - MMA",RMC Sport 1 HD FR
+http://zuvi6jfp.klaipedalt.org/iptv/9EEMQ96NEYM85HPTWGXHEBV7/2545/index.m3u8
+
 #EXTINF:-1 tvg-id="e46ac8cd0299b4c5f1403d999a432561" tvg-name="PFL MMA" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/e46ac8cd0299b4c5f1403d999a432561/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1746567430962_PFL_260x147_Logo_Center.png" group-title="Combat Sports - MMA",PFL MMA
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/654a299cab05240008a12639/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+
+#EXTINF:-1 tvg-id="Sport.1.pl" tvg-name="Sport 1" tvg-logo="https://i.imgur.com/X5X3tKC.png" group-title="Combat Sports",Sport 1
+http://88.212.7.14/live/sport1_cz_avc_25p/playlist.m3u8
 
 #EXTINF:-1 tvg-id="no_epg" tvg-name="UFC Fight Pass HD" tvg-logo="http://1lot.tv/ch/7913.png" group-title="Combat Sports - MMA",UFC Fight Pass HD
 http://s.only4.tv/7913/index.m3u8?token=zoCHqBtVEo
@@ -985,9 +1003,6 @@ http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5417a212ff9fba68282
 #EXTINF:-1 tvg-id="HisGloryTV.us@SD" tvg-name="His Glory TV (1080p)" group-title="Combat Sports - Kickboxing and Muay Thai",His Glory TV (1080p)
 https://customer-6itfaqopbksp5p0q.cloudflarestream.com/3972e89fb79bf6d6dd2a16c75455087a/manifest/video.m3u8
 
-#EXTINF:-1 tvg-name="NETFLIX MOVIES 4" tvg-logo="http://logo.protv.cc/stalker_portal/misc/logos/320/90.png" group-title="Combat Sports - Grappling and wrestling",NETFLIX MOVIES 4
-http://44.tvdragon.com/live/852762995/ZpkJ4512/587710.m3u8
-
 #EXTINF:-1 tvg-id="TNTSports5.uk" tvg-name="WWE TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgI2t8o1M7IZNMm3bvhTpE_w9Bsp42idQYKR92YdM16tRYgfKlVgMUcUcy&s=10" group-title="Combat Sports - Grappling and wrestling",WWE TV
 http://line.tvdsz.cc:80/play/live.php?mac=00:1A:79:AB:E8:88&stream=1121785&extension=ts
 
@@ -1020,6 +1035,9 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_c
 
 #EXTINF:-1 tvg-name="WWE Superstar Central (1080p)" group-title="Combat Sports - Grappling and wrestling",WWE Superstar Central (1080p)
 https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NETFLIX MOVIES 4" tvg-logo="http://logo.protv.cc/stalker_portal/misc/logos/320/90.png" group-title="Combat Sports - Grappling and wrestling",NETFLIX MOVIES 4
+http://44.tvdragon.com/live/852762995/ZpkJ4512/587710.m3u8
 
 #EXTINF:-1 tvg-name="[Sports & Outdoors] Bellator MMA" group-title="Combat Sports - MMA",[Sports & Outdoors] Bellator MMA
 https://jmp2.uk/stvp-US1000006HT
@@ -1069,6 +1087,9 @@ http://190.60.46.228:8888/play/a026/index.m3u8
 #EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-name="Zona DAZN (1080p)" tvg-logo="https://i.imgur.com/Jop3Vip.png" tvg-language="Other Language" group-title="Combat Sports - MMA",Zona DAZN (1080p)
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 
+#EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport + HD" tvg-logo="https://jurijnota.github.io/iptv-italy/logos/raisport.png" tvg-language="Other Language" group-title="Combat Sports - Boxing",Rai Sport + HD
+http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
+
 #EXTINF:-1 tvg-id="13eme.Rue.ch" tvg-name="13EME RUE" tvg-logo="https://services.sg101.prd.sctv.ch/content/images/tv/channel/57310d81-702d-4a0d-98e0-7fc1005bc02f_W90.png" tvg-language="Other Language" group-title="Combat Sports",13EME RUE
 http://44.tvdragon.com/live/852762995/ZpkJ4512/820835.m3u8
 
@@ -1083,9 +1104,6 @@ http://90.183.52.46:4000/play/a06v/index.m3u8
 
 #EXTINF:-1 tvg-id="Eurosport4KCzechia.cz@UHD" tvg-name="Eurosport 4K Czechia" tvg-logo="https://web02.antik.sk/assets/img/channels/645a85b97a8257d6702639d6e540fe5b.svg" tvg-language="Other Language" group-title="Combat Sports - Grappling and wrestling",Eurosport 4K Czechia
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-
-#EXTINF:-1 tvg-id="DAZN2.Spain" tvg-name="DAZN 2 🇪🇸 PPV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-2-es.png?raw=true" tvg-language="Other Language" group-title="Combat Sports - MMA",DAZN 2 🇪🇸 PPV
-http://013tv.com:8080/F24657/f44540b5/64712
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.cl@ArgentinaHD" tvg-name="TNT Sports Premium ArgentinaHD (1080p)" tvg-language="Other Language" group-title="Combat Sports - MMA",TNT Sports Premium ArgentinaHD (1080p)
 http://181.78.79.131:8000/play/a0q9
@@ -1104,6 +1122,9 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/820804.m3u8
 
 #EXTINF:-1 tvg-id="Toute.l’Histoire.lu" tvg-name="TOUTE L'HISTOIRE" tvg-logo="https://tvmetafiles.alteox.lu/file/tvmeta/uploads/logo-channel-e07cf4e0-77f1-11e9-b5ca-f345a2ed0fbe.svg" tvg-language="Other Language" group-title="Combat Sports",TOUTE L'HISTOIRE
 http://44.tvdragon.com/live/852762995/ZpkJ4512/820798.m3u8
+
+#EXTINF:-1 tvg-id="DAZN2.Spain" tvg-name="DAZN 2 🇪🇸 PPV" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-2-es.png?raw=true" tvg-language="Other Language" group-title="Combat Sports - MMA",DAZN 2 🇪🇸 PPV
+http://013tv.com:8080/F24657/f44540b5/64712
 
 #EXTINF:-1 tvg-id="CSTAR.lu" tvg-name="CSTAR" tvg-logo="https://tvmetafiles.alteox.lu/file/tvmeta/uploads/logo-channel-f0373e00-8097-11e9-b5ca-f345a2ed0fbe.svg" tvg-language="Other Language" group-title="Combat Sports",CSTAR
 http://44.tvdragon.com/live/852762995/ZpkJ4512/820864.m3u8
