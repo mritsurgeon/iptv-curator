@@ -1,17 +1,17 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-26T00:32:15.803025+00:00`
+Generated (UTC): `2026-12-26T06:24:05.605922+00:00`
 
 ## Summary
-- **Total sources scanned**: 13
-- **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 1206 (delta vs previous: +164)
-- **Channels failing playback (inactive)**: 12129
+- **Total sources scanned**: 14
+- **New candidate streams discovered**: 0
+- **Channels successfully verified (working)**: 1205 (delta vs previous: -1)
+- **Channels failing playback (inactive)**: 12130
 - **Channels requiring authentication**: 2533
 - **English / English + Other channels**: 4981
 - **Channels with matched EPG**: 2496
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 6
-- **Restored in health check**: 6
+- **Deactivated in health check**: 3
+- **Restored in health check**: 9
 
 ## Channels by Sport
 - Football: 6826
@@ -46,18 +46,18 @@ Generated (UTC): `2026-12-26T00:32:15.803025+00:00`
 - The Ring: 850
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `546`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `18719`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `3639`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2196`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
 
-## Borderline Candidates Requiring Review (234)
+## Borderline Candidates Requiring Review (233)
 - Shooting Sports Life (score: 59.92, lang: Unknown)
 - Arena Sport 1 RS (score: 59.65, lang: Unknown)
 - Arena Sport 1x2 RS (score: 59.65, lang: Unknown)
@@ -88,8 +88,8 @@ Generated (UTC): `2026-12-26T00:32:15.803025+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 1767 working / 252217 unique (verify: 2.7%, dup: 42%, rej: 43%)
-- `iptv_org_api_channels`: 945 working / 21533 unique (verify: 40.9%, dup: 6%, rej: 16%)
+- `github_code_search`: 1770 working / 252217 unique (verify: 2.7%, dup: 42%, rej: 43%)
+- `iptv_org_api_channels`: 944 working / 21533 unique (verify: 40.8%, dup: 6%, rej: 16%)
 - `iptv_org_sports`: 318 working / 775 unique (verify: 43.6%, dup: 8%, rej: 43%)
 - `google_dork_discovery`: 66 working / 4034 unique (verify: 26.4%, dup: 68%, rej: 8%)
 - `free_tv_iptv`: 46 working / 2184 unique (verify: 39.7%, dup: 45%, rej: 10%)
@@ -101,7 +101,7 @@ Generated (UTC): `2026-12-26T00:32:15.803025+00:00`
 - `AdeelWajid/iptv_validated_list`: 194 working / 299 channels (verify: 60.1%)
 - `bugsfreeweb/LiveTVCollector`: 183 working / 286 channels (verify: 61.6%)
 
-- **Channels with multiple independent origins**: 8034
+- **Channels with multiple independent origins**: 8035
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
