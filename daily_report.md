@@ -1,17 +1,17 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-27T15:44:06.478627+00:00`
+Generated (UTC): `2026-12-27T20:53:44.967399+00:00`
 
 ## Summary
 - **Total sources scanned**: 14
-- **New candidate streams discovered**: 5000
-- **Channels successfully verified (working)**: 1285 (delta vs previous: +47)
+- **New candidate streams discovered**: 0
+- **Channels successfully verified (working)**: 1267 (delta vs previous: -18)
 - **Channels failing playback (inactive)**: 12503
-- **Channels requiring authentication**: 2697
+- **Channels requiring authentication**: 2715
 - **English / English + Other channels**: 5192
 - **Channels with matched EPG**: 2643
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 5
-- **Restored in health check**: 18
+- **Deactivated in health check**: 22
+- **Restored in health check**: 6
 
 ## Channels by Sport
 - Football: 7129
@@ -46,16 +46,16 @@ Generated (UTC): `2026-12-27T15:44:06.478627+00:00`
 - The Ring: 896
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `540`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `18670`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `8440`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2196`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
 
 ## Borderline Candidates Requiring Review (251)
 - Shooting Sports Life (score: 59.92, lang: Unknown)
@@ -88,17 +88,17 @@ Generated (UTC): `2026-12-27T15:44:06.478627+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 1985 working / 255979 unique (verify: 2.8%, dup: 44%, rej: 45%)
-- `iptv_org_api_channels`: 933 working / 21616 unique (verify: 39.4%, dup: 6%, rej: 16%)
-- `iptv_org_sports`: 307 working / 784 unique (verify: 42.1%, dup: 9%, rej: 42%)
+- `github_code_search`: 1976 working / 255979 unique (verify: 2.8%, dup: 44%, rej: 45%)
+- `iptv_org_api_channels`: 914 working / 21616 unique (verify: 38.6%, dup: 6%, rej: 16%)
+- `iptv_org_sports`: 292 working / 784 unique (verify: 40.0%, dup: 9%, rej: 42%)
 - `google_dork_discovery`: 67 working / 4041 unique (verify: 25.6%, dup: 68%, rej: 9%)
 - `free_tv_iptv`: 47 working / 2184 unique (verify: 37.9%, dup: 45%, rej: 11%)
 
 ### Top Contributing Repositories
-- `iptv-org/iptv`: 465 working / 601 channels (verify: 30.0%)
-- `kilirushi/iptv`: 231 working / 306 channels (verify: 44.2%)
+- `iptv-org/iptv`: 461 working / 601 channels (verify: 29.8%)
+- `kilirushi/iptv`: 230 working / 306 channels (verify: 44.0%)
 - `devxhasu/my-iptv-playlist`: 212 working / 370 channels (verify: 49.3%)
-- `AdeelWajid/iptv_validated_list`: 193 working / 301 channels (verify: 58.8%)
+- `AdeelWajid/iptv_validated_list`: 192 working / 301 channels (verify: 58.5%)
 - `bugsfreeweb/LiveTVCollector`: 182 working / 286 channels (verify: 61.3%)
 
 - **Channels with multiple independent origins**: 8356

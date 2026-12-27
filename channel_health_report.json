@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-27T15:44:03.143200+00:00",
+  "generated_at_utc": "2026-12-27T20:53:40.474461+00:00",
   "total_channels": 16485,
   "by_verification_status": {
-    "working": 1285,
-    "inactive": 12503,
-    "auth_required": 2697
+    "working": 1267,
+    "auth_required": 2715,
+    "inactive": 12503
   },
   "by_sport": {
     "Combat Sports": 4252,
@@ -42,7 +42,7 @@
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2697,
+  "auth_required_count": 2715,
   "inactive_count": 12503,
   "review_candidates": [
     {
@@ -1554,6 +1554,21 @@
   ],
   "auth_required_channels": [
     {
+      "channel_id": "premiersports2ireland_270a3c035f",
+      "name": "Premier Sports 2 (Ireland) (720p)",
+      "url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8"
+    },
+    {
+      "channel_id": "skydocumentaries_44fdc74119",
+      "name": "Sky Documentaries (1080p)",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8"
+    },
+    {
+      "channel_id": "skycrime_8439db07d3",
+      "name": "Sky Crime (1080p)",
+      "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8"
+    },
+    {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
       "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
@@ -1567,6 +1582,11 @@
       "channel_id": "natgeowilduk_95637eebbf",
       "name": "Nat Geo Wild [UK]",
       "url": "http://fr01.spr24.net/24178/index.m3u8?token=BQF9PmuRpcxUqR"
+    },
+    {
+      "channel_id": "beinsportshaber_13d8b3fd29",
+      "name": "beIN Sports Haber",
+      "url": "http://fr01.spr24.net/18363/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "now70s_146dd21356",
@@ -1587,6 +1607,11 @@
       "channel_id": "espnlatinamericaargentina_62e23cc2f2",
       "name": "ESPN Latin America Argentina",
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8"
+    },
+    {
+      "channel_id": "daznf1_bc082d4e9f",
+      "name": "DAZN F1 (1080p)",
+      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/158.m3u8"
     },
     {
       "channel_id": "710espnseattlekiro_26990db803",
@@ -1777,31 +1802,6 @@
       "channel_id": "foxsports1argentina_882d03e8e3",
       "name": "FOX Sports 1 Argentina",
       "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
-    },
-    {
-      "channel_id": "foxsports1usa_02452e2d92",
-      "name": "Fox Sports 1 USA",
-      "url": "https://zekonew.newkso.ru/zeko/premium39/mono.m3u8"
-    },
-    {
-      "channel_id": "foxsports506_ade29c128e",
-      "name": "Fox Sports 506",
-      "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
-    },
-    {
-      "channel_id": "foxsports506au_cc5ec2cf17",
-      "name": "Fox Sports 506 AU",
-      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
-    },
-    {
-      "channel_id": "hkfoxsports1asia_e56f23448e",
-      "name": "HK | Fox Sports 1 Asia",
-      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
-    },
-    {
-      "channel_id": "historychannel_a8c5edcbc9",
-      "name": "History Channel",
-      "url": "http://212.5.144.156:8080/history/index.m3u8"
     }
   ],
   "inactive_channels": [
