@@ -1,49 +1,49 @@
 {
-  "generated_at_utc": "2026-12-27T20:53:40.474461+00:00",
-  "total_channels": 16485,
+  "generated_at_utc": "2026-12-28T07:18:50.226414+00:00",
+  "total_channels": 16713,
   "by_verification_status": {
-    "working": 1267,
-    "auth_required": 2715,
-    "inactive": 12503
+    "working": 1307,
+    "auth_required": 2741,
+    "inactive": 12665
   },
   "by_sport": {
-    "Combat Sports": 4252,
-    "Football": 7129,
-    "Tennis": 2457,
-    "Motorsport": 2505,
-    "Rugby": 1107,
-    "Cricket": 630,
-    "Multi-Sport": 3063
+    "Combat Sports": 4224,
+    "Football": 7062,
+    "Tennis": 2436,
+    "Motorsport": 2481,
+    "Rugby": 1086,
+    "Cricket": 622,
+    "Multi-Sport": 3042
   },
   "by_language": {
-    "English": 4992,
-    "English + Other": 200,
-    "Unknown": 10925,
-    "Other Language": 368
+    "English": 4867,
+    "English + Other": 206,
+    "Unknown": 11256,
+    "Other Language": 384
   },
   "by_broadcaster": {
-    "NBC Sports": 76,
-    "CBS Sports": 57,
-    "ESPN": 1404,
-    "Premier Sports": 71,
-    "Sky Sports": 801,
-    "Willow Cricket": 75,
-    "beIN Sports": 945,
-    "Fox Sports": 536,
-    "Unspecified": 10653,
+    "NBC Sports": 83,
+    "CBS Sports": 58,
+    "ESPN": 1412,
+    "Premier Sports": 80,
+    "Sky Sports": 822,
+    "Willow Cricket": 86,
+    "beIN Sports": 946,
+    "Fox Sports": 542,
+    "Unspecified": 10759,
     "Tennis Channel": 50,
-    "TNT Sports": 220,
-    "DAZN": 809,
-    "Eurosport": 307,
-    "SuperSport": 168,
+    "TNT Sports": 231,
+    "DAZN": 822,
+    "Eurosport": 316,
+    "SuperSport": 177,
     "ITV Sport": 14,
-    "Sportsnet": 173,
-    "TSN": 89,
+    "Sportsnet": 181,
+    "TSN": 97,
     "Stan Sport": 21,
     "Optus Sport": 16
   },
-  "auth_required_count": 2715,
-  "inactive_count": 12503,
+  "auth_required_count": 2741,
+  "inactive_count": 12665,
   "review_candidates": [
     {
       "channel_id": "shootingsportslife_a2c8830970",
@@ -1564,19 +1564,24 @@
       "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-documentaries/index.m3u8"
     },
     {
+      "channel_id": "nbcsportsboston_c1d773f6a8",
+      "name": "NBC Sports Boston (1080p)",
+      "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8"
+    },
+    {
       "channel_id": "skycrime_8439db07d3",
       "name": "Sky Crime (1080p)",
       "url": "http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8"
     },
     {
+      "channel_id": "babytvmena_7fc3d3857e",
+      "name": "BabyTV MENA",
+      "url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8"
+    },
+    {
       "channel_id": "blazeuk_dc129742cc",
       "name": "Blaze [UK]",
       "url": "http://fr01.spr24.net/24160/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "discoveryid_c1a2bc8707",
-      "name": "Discovery ID",
-      "url": "http://fr01.spr24.net/22326/index.m3u8?token=BQF9PmuRpcxUqR"
     },
     {
       "channel_id": "natgeowilduk_95637eebbf",
@@ -1609,11 +1614,6 @@
       "url": "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8"
     },
     {
-      "channel_id": "daznf1_bc082d4e9f",
-      "name": "DAZN F1 (1080p)",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/158.m3u8"
-    },
-    {
       "channel_id": "710espnseattlekiro_26990db803",
       "name": "710 ESPN Seattle \u2013 KIRO",
       "url": "http://14013.live.streamtheworld.com:80/KIROAM_SC"
@@ -1637,11 +1637,6 @@
       "channel_id": "btsportespnuk_befea68bf7",
       "name": "BT SPORT ESPN FHD UK",
       "url": "http://fr01.spr24.net/24251/index.m3u8?token=BQF9PmuRpcxUqR"
-    },
-    {
-      "channel_id": "cbssportsnetwork_8c797044b8",
-      "name": "CBS Sports Network",
-      "url": "http://kstv.us:8080/live/tH300gvHff/8606073792/48538.ts"
     },
     {
       "channel_id": "espn1us_52e9173492",
@@ -1687,11 +1682,6 @@
       "channel_id": "espn7latinamerica_6f5b243b68",
       "name": "ESPN 7 Latin America (1080p)",
       "url": "https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8"
-    },
-    {
-      "channel_id": "espn7hd_8487d1deab",
-      "name": "ESPN 7HD",
-      "url": "http://181.188.216.5:18000/play/a0i6/index.m3u8"
     },
     {
       "channel_id": "espnargentina_0d12596b70",
@@ -1774,16 +1764,6 @@
       "url": "https://zekonew.newkso.ru/zeko/premium44/mono.m3u8"
     },
     {
-      "channel_id": "espn1nl_61108ab5ca",
-      "name": "ESPN.1.nl",
-      "url": "https://zekonew.newkso.ru/zeko/premium379/mono.m3u8"
-    },
-    {
-      "channel_id": "espn2nl_bf4288c47a",
-      "name": "ESPN.2.nl",
-      "url": "https://zekonew.newkso.ru/zeko/premium386/mono.m3u8"
-    },
-    {
       "channel_id": "espnnewsus_f0f48972b4",
       "name": "ESPN.News.us",
       "url": "https://elif.eromaxe.com/zeynep/93us55espnews"
@@ -1802,6 +1782,26 @@
       "channel_id": "foxsports1argentina_882d03e8e3",
       "name": "FOX Sports 1 Argentina",
       "url": "http://45.134.141.161:2200/ARG/FOX_Sports_1_Argentina_HD/index.m3u8"
+    },
+    {
+      "channel_id": "foxsports506_ade29c128e",
+      "name": "Fox Sports 506",
+      "url": "https://elif.eromaxe.com/zeynep/941usg66635sdfs6"
+    },
+    {
+      "channel_id": "foxsports506au_cc5ec2cf17",
+      "name": "Fox Sports 506 AU",
+      "url": "https://windnew.newkso.ru/wind/premium824/mono.m3u8"
+    },
+    {
+      "channel_id": "hkfoxsports1asia_e56f23448e",
+      "name": "HK | Fox Sports 1 Asia",
+      "url": "https://livecdn.fptplay.net/qnetlive/foxsports_2000.stream/chunklist.m3u8"
+    },
+    {
+      "channel_id": "historychannel_a8c5edcbc9",
+      "name": "History Channel",
+      "url": "http://212.5.144.156:8080/history/index.m3u8"
     }
   ],
   "inactive_channels": [
@@ -1809,6 +1809,11 @@
       "channel_id": "impactnetwork_b76381a31c",
       "name": "Impact Network (720p)",
       "url": "https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8"
+    },
+    {
+      "channel_id": "espn3latinamerica_8ae60b78f0",
+      "name": "ESPN 3 Latin America (1080p)",
+      "url": "http://38.250.174.39:8199/play/a01l/index.m3u8"
     },
     {
       "channel_id": "espn1brasil_364c7fdd2f",
@@ -1849,16 +1854,6 @@
       "channel_id": "foxsports1argentinaalt_4edf115bea",
       "name": "FOX Sports 1 Argentina (alt)",
       "url": "http://cdn-zapster-ros.trapemn.tv:1935/zapster_hls1126/FoxSports1.stream/playlist.m3u8"
-    },
-    {
-      "channel_id": "fs2_a9f80da19e",
-      "name": "FS2",
-      "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd"
-    },
-    {
-      "channel_id": "skysportspremierleague_af8bf1c363",
-      "name": "SKY SPORTS PREMIER LEAGUE SD \u02b0\u1d49\u1d5b\u1d9c",
-      "url": "http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8"
     },
     {
       "channel_id": "tntsports4_fad9495b4f",
@@ -2054,6 +2049,11 @@
       "channel_id": "1500espnkstp_e5f2b32d88",
       "name": "1500 ESPN (KSTP)",
       "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/KSTPAMAAC.aac"
+    },
+    {
+      "channel_id": "1545conmebollibertadoresrosarioc_dd1a8cd7c4",
+      "name": "15:45  | CONMEBOL Libertadores | Rosario Central (ARG) vs. Independiente Del Valle (ECU) | ESPN",
+      "url": "http://vivamax.space:80/play/0uCvFLp98vJ3WvGN2epRyoKF8HhZhrtVQOmDyZ6QL3jwlvMsa6vWhtg3WJiByJ5-"
     }
   ]
 }

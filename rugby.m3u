@@ -2,13 +2,16 @@
 #PLAYLIST:Rugby
 
 #EXTINF:-1 tvg-id="Premier.Sports.1.HD.uk" tvg-name="Premier Sports 1 (1080p)" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/02fe4bd6-cea9-5696-8025-d81cdb571639/logo.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",Premier Sports 1 (1080p)
-http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
+http://czrb8vng.ottclub.xyz/iptv/AHMQNVLWUTM5PW/6555/index.m3u8
 
 #EXTINF:-1 tvg-id="Cape.Town.TV.za" tvg-name="Cape Town TV" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/CTV.png" tvg-language="English" group-title="Rugby",Cape Town TV
 https://cdn.freevisiontv.co.za/sttv/smil:ctv.stream.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Ryz.Sports.Network.us2" tvg-name="RYZ Sports Network" tvg-logo="http://dtil.tmsimg.com/assets/s173352_ll_h15_aa.png?w=360&h=270" tvg-language="English" group-title="Rugby",RYZ Sports Network
 https://amg27125-amg27125c1-amgplt0001.playout.now3.amagi.tv/ryzsports/ryzspo/1080p-cc/index.m3u8
+
+#EXTINF:-1 tvg-id="GOLF.za" tvg-name="GOLF HD" tvg-logo="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/channel/EDH.png" tvg-language="English" group-title="Rugby",GOLF HD
+http://49.0.64.96:8007/GOLF
 
 #EXTINF:-1 tvg-id="Premier.Sports.2.HD.uk" tvg-name="28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)" tvg-logo="https://cdn.tv-guide.future.sensi.link/images/channel/3ea27dc2-561b-5932-8aad-cc26b53ae3f8/logo.png" tvg-language="English" group-title="Rugby - Club and provincial competitions",28/11 11:30 PM | Elche vs Atletico Madrid (UK┃ PREMIER SPORTS 2 8K)
 http://line.mag7070.eu:80/play/live.php?mac=00:1B:79:39:03:73&stream=827989&extension=ts&play_token=KvF8uOlf6L
@@ -85,11 +88,20 @@ https://all3media-four-in-a-bed-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UK:.Hotel.Inspector.be" tvg-name="Hotel Inspector" tvg-logo="https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg|https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e04839b0-62fd-4fbe-8127-e51ea4d3f244.jpeg" tvg-language="English" group-title="Rugby",Hotel Inspector
 https://amg00654-itv-amg00654c4-rakuten-uk-5263.playouts.now.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="TV5.ie" tvg-name="TV5" tvg-logo="https://staticqbr-prod-ie.gnp.cloud.virginmediatv.ie/image-service/ImagesEPG/EventImages/IESVC1065_f.png" tvg-language="English + Other" group-title="Rugby - International competitions",TV5
+http://115.42.65.142:8000/play/a04m/index.m3u8
+
 #EXTINF:-1 tvg-id="6a1610bebdf296985fd95603-6582a1316b91be4547aa153c" tvg-name="Hot Ones" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5f489abb-a71e-425f-b276-16d6614f6601/FilmRiseHotOnes_Logo_Color.png" tvg-language="English + Other" group-title="Rugby",Hot Ones
 https://jmp2.uk/plu-65a803b607e03a0008925118.m3u8
 
 #EXTINF:-1 tvg-id="eurosport2.de" tvg-name="┃DE┃ EUROSPORT 2 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/Eurosport-logo.png" tvg-language="English + Other" group-title="Rugby - Sevens and rugby league",┃DE┃ EUROSPORT 2 HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:C0:A2:E3&stream=1126&extension=ts&play_token=iYkR81xVbX
+
+#EXTINF:-1 tvg-name="Eurosport 1 Poland HD" tvg-language="English + Other" group-title="Rugby - Sevens and rugby league",Eurosport 1 Poland HD
+http://119.155.143.222:4600/play/a040/index.m3u8
+
+#EXTINF:-1 tvg-name="Eurosport 2 Poland HD" tvg-language="English + Other" group-title="Rugby - Sevens and rugby league",Eurosport 2 Poland HD
+http://119.155.143.222:4600/play/a012/index.m3u8
 
 #EXTINF:-1 tvg-id="CANAL+LIVE.2.fr" tvg-name="CANAL+ LIVE 2" tvg-logo="http://51.158.145.100/picons/logos/france/1150879.png" tvg-language="English + Other" group-title="Rugby - Club and provincial competitions",CANAL+ LIVE 2
 http://44.tvdragon.com/live/852762995/ZpkJ4512/1150879.m3u8
@@ -154,9 +166,6 @@ http://44.tvdragon.com/live/852762995/ZpkJ4512/820797.m3u8
 #EXTINF:-1 tvg-name="Rugby Zone" tvg-logo="https://picserve.netplus.ch/channels/fast_rugbyzone.png" group-title="Rugby",Rugby Zone
 https://streams2.sofast.tv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/3d98c73d-ddae-4260-a640-e2e443a0b6ce/27173802-f7ef-4e18-ab7e-f4c2e3da9326/2.m3u8
 
-#EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT SPORTS PREMIUM 🇬🇧" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 🇬🇧
-http://190.60.46.228:8888/play/a026/index.m3u8
-
 #EXTINF:-1 tvg-id="RaiSport.it" tvg-name="Rai Sport + HD" tvg-logo="https://jurijnota.github.io/iptv-italy/logos/raisport.png" tvg-language="Other Language" group-title="Rugby",Rai Sport + HD
 http://edge02.cdn.omxx.net/live/it/it/unit/rai-sport/index.m3u8
 
@@ -180,6 +189,18 @@ http://181.205.130.194:4000/play/a0e4
 
 #EXTINF:-1 tvg-name="TNT SPORTS PREMIUM 8" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT SPORTS PREMIUM 8
 http://181.79.87.130:8000/play/a0cl/index.m3u8
+
+#EXTINF:-1 tvg-id="PublicDirect.475329883c23116340a88ef6" tvg-name="TNT Sports Premium [45.185.163.75:8000]" tvg-logo="https://i.imgur.com/sqeIrMo.jpeg" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports Premium [45.185.163.75:8000]
+http://190.60.46.228:8888/play/a026/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT Sports Premiun HD [190.108.83.69:8000]" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports Premiun HD [190.108.83.69:8000]
+http://190.108.83.69:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT Sports Premiun HD [45.185.163.75:8000]" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports Premiun HD [45.185.163.75:8000]
+http://45.185.163.75:8000/play/a02y/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-name="TNT Sports [45.185.163.75:8000]" tvg-logo="https://raw.githubusercontent.com/masterentertainment/listas/refs/heads/main/logos/TNTSP.png" tvg-language="Other Language" group-title="Rugby - Club and provincial competitions",TNT Sports [45.185.163.75:8000]
+http://45.185.163.75:8000/play/a06e/index.m3u8
 
 #EXTINF:-1 tvg-id="eurosport1.de" tvg-name="┃DE┃ EUROSPORT 1 HD" tvg-logo="http://picon.tivi-ott.net:25461/picon/SPAIN/Eurosport-logo.png" tvg-language="Other Language" group-title="Rugby - Sevens and rugby league",┃DE┃ EUROSPORT 1 HD
 http://line.mag7070.eu:80/play/live.php?mac=00:1A:79:C0:A2:E3&stream=1127&extension=ts&play_token=2RcB0XJ8eu
