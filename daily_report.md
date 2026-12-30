@@ -1,63 +1,63 @@
 # IPTV Curator 2.0 — Daily Curation Report
-Generated (UTC): `2026-12-30T06:59:50.339754+00:00`
+Generated (UTC): `2026-12-30T17:56:16.834927+00:00`
 
 ## Summary
-- **Total sources scanned**: 14
-- **New candidate streams discovered**: 0
-- **Channels successfully verified (working)**: 1462 (delta vs previous: -2)
-- **Channels failing playback (inactive)**: 13111
-- **Channels requiring authentication**: 2739
-- **English / English + Other channels**: 5360
-- **Channels with matched EPG**: 2718
+- **Total sources scanned**: 13
+- **New candidate streams discovered**: 5000
+- **Channels successfully verified (working)**: 1473 (delta vs previous: +11)
+- **Channels failing playback (inactive)**: 13402
+- **Channels requiring authentication**: 2874
+- **English / English + Other channels**: 5300
+- **Channels with matched EPG**: 2682
 - **Stale EPG sources**: 0
-- **Deactivated in health check**: 10
-- **Restored in health check**: 7
+- **Deactivated in health check**: 3
+- **Restored in health check**: 11
 
 ## Channels by Sport
-- Football: 7255
-- Combat Sports: 4295
-- Multi-Sport: 3424
-- Motorsport: 2534
-- Tennis: 2449
-- Rugby: 1129
-- Cricket: 680
+- Football: 7197
+- Combat Sports: 4249
+- Multi-Sport: 3377
+- Motorsport: 2498
+- Tennis: 2416
+- Rugby: 1118
+- Cricket: 678
 
 ## Channels by Language
-- Unknown: 11564
-- English: 5157
-- Other Language: 388
+- Unknown: 12063
+- English: 5097
+- Other Language: 386
 - English + Other: 203
 
 ## Top Competitions
-- WBC: 2551
-- WBA: 2546
-- IBF: 2346
-- WBO: 2345
-- PFL: 2275
-- Australian Open: 1787
-- UFC: 1760
-- Formula 1: 1651
-- Top Rank: 1514
-- Wimbledon: 1500
-- US Open: 1455
-- UEFA Champions League: 1093
-- Queensberry Promotions: 1035
-- GLORY Kickboxing: 993
-- The Ring: 904
+- WBC: 2528
+- WBA: 2524
+- IBF: 2324
+- WBO: 2323
+- PFL: 2253
+- Australian Open: 1763
+- UFC: 1739
+- Formula 1: 1630
+- Top Rank: 1495
+- Wimbledon: 1480
+- US Open: 1434
+- UEFA Champions League: 1084
+- Queensberry Promotions: 1032
+- GLORY Kickboxing: 988
+- The Ring: 901
 
 ## Most Reliable Sources
-- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
-- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
-- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.95`, discovered `0`
-- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.94`, discovered `0`
-- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.93`, discovered `0`
+- **EPGShare01 UK1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
+- **EPGShare01 IE1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
+- **EPGShare01 ZA1 XMLTV Feed** (`epg_source`): score `0.955`, discovered `0`
+- **EPGShare01 US2 XMLTV Feed** (`epg_source`): score `0.946`, discovered `0`
+- **EPGShare01 AU1 XMLTV Feed** (`epg_source`): score `0.937`, discovered `0`
 - **EPGShare01 Global XMLTV Repository** (`epg_source`): score `0.92`, discovered `0`
-- **iptv-org Sports Category Feed** (`public_dataset`): score `0.9`, discovered `0`
-- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.88`, discovered `0`
-- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.85`, discovered `0`
-- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.85`, discovered `0`
+- **iptv-org Sports Category Feed** (`public_dataset`): score `0.91`, discovered `466`
+- **iptv-org Public Channel & Stream Metadata API** (`public_dataset`): score `0.892`, discovered `18351`
+- **GitHub Public Repositories & Code Search** (`git_hosting`): score `0.865`, discovered `10436`
+- **Free-TV Community IPTV Playlist** (`public_dataset`): score `0.865`, discovered `2196`
 
-## Borderline Candidates Requiring Review (352)
+## Borderline Candidates Requiring Review (355)
 - 00s Replay (score: 59.94, lang: English)
 - Shooting Sports Life (score: 59.92, lang: Unknown)
 - Sketchy AF (score: 59.82, lang: English)
@@ -88,26 +88,26 @@ Generated (UTC): `2026-12-30T06:59:50.339754+00:00`
 
 ## Source Provenance & Discovery Intelligence
 ### Top Contributing Providers
-- `github_code_search`: 2534 working / 273894 unique (verify: 3.2%, dup: 45%, rej: 45%)
-- `iptv_org_api_channels`: 896 working / 21733 unique (verify: 35.4%, dup: 6%, rej: 18%)
-- `iptv_org_sports`: 282 working / 795 unique (verify: 38.5%, dup: 9%, rej: 42%)
-- `google_dork_discovery`: 71 working / 4041 unique (verify: 16.0%, dup: 68%, rej: 14%)
-- `free_tv_iptv`: 47 working / 2184 unique (verify: 35.9%, dup: 45%, rej: 12%)
+- `github_code_search`: 2561 working / 276540 unique (verify: 3.2%, dup: 45%, rej: 46%)
+- `iptv_org_api_channels`: 909 working / 21855 unique (verify: 34.8%, dup: 6%, rej: 19%)
+- `iptv_org_sports`: 283 working / 806 unique (verify: 38.2%, dup: 9%, rej: 42%)
+- `google_dork_discovery`: 71 working / 4041 unique (verify: 15.9%, dup: 68%, rej: 14%)
+- `free_tv_iptv`: 47 working / 2184 unique (verify: 35.3%, dup: 45%, rej: 12%)
 
 ### Top Contributing Repositories
-- `iptv-org/iptv`: 456 working / 616 channels (verify: 29.0%)
-- `kilirushi/iptv`: 228 working / 313 channels (verify: 42.1%)
-- `devxhasu/my-iptv-playlist`: 215 working / 374 channels (verify: 49.5%)
-- `AdeelWajid/iptv_validated_list`: 192 working / 301 channels (verify: 58.5%)
-- `arquerido/mych`: 191 working / 1071 channels (verify: 15.4%)
+- `iptv-org/iptv`: 459 working / 621 channels (verify: 29.0%)
+- `kilirushi/iptv`: 228 working / 326 channels (verify: 40.4%)
+- `devxhasu/my-iptv-playlist`: 217 working / 377 channels (verify: 49.5%)
+- `AdeelWajid/iptv_validated_list`: 200 working / 316 channels (verify: 57.8%)
+- `hoyittvggfh45/moytv`: 194 working / 332 channels (verify: 25.1%)
 
-- **Channels with multiple independent origins**: 8730
+- **Channels with multiple independent origins**: 9100
 - **Channels with unknown stream provenance**: 1
 - **Stopped / disabled sources**: 4
 
 ### Contributing EPG Sources
-- EPGShare01 UK1 XMLTV Feed: 5756 programmes across 487 channels (`active`)
+- EPGShare01 UK1 XMLTV Feed: 5688 programmes across 487 channels (`active`)
 - EPGShare01 IE1 XMLTV Feed: 3105 programmes across 175 channels (`active`)
 - EPGShare01 ZA1 XMLTV Feed: 4148 programmes across 146 channels (`active`)
-- EPGShare01 US2 XMLTV Feed: 21182 programmes across 793 channels (`active`)
+- EPGShare01 US2 XMLTV Feed: 21111 programmes across 793 channels (`active`)
 - EPGShare01 AU1 XMLTV Feed: 8771 programmes across 345 channels (`active`)
